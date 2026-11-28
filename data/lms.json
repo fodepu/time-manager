@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:33:38.738Z",
+  "generatedAt": "2026-11-28T20:39:45.352Z",
   "source": "canvas",
   "user": "김주함(2025####72)",
   "courseFiles": {
@@ -839,6 +839,12 @@
             "title": "Core_note_timeseries2_2026",
             "indent": 0,
             "url": "https://khcanvas.khu.ac.kr/courses/95551/modules/items/4836270"
+          },
+          {
+            "type": "ExternalTool",
+            "title": "Core_note_probit_logit_2026",
+            "indent": 0,
+            "url": "https://khcanvas.khu.ac.kr/courses/95551/modules/items/4838294"
           }
         ]
       },
@@ -2530,25 +2536,6 @@
     }
   ],
   "notices": [
-    {
-      "id": "n495986",
-      "course": "거시경제학",
-      "title": "Concerning Academic Advising and Counseling on Campus",
-      "date": "2026-11-13T22:25:03Z",
-      "summary": "Dear Students, If you need advising or counseling on campus, please see the attached PDF. Cheers,",
-      "body": "Dear Students, If you need advising or counseling on campus, please see the attached PDF. Cheers,",
-      "url": "https://khcanvas.khu.ac.kr/courses/95555/discussion_topics/495986",
-      "files": [
-        {
-          "id": "10032820",
-          "name": "Advising_Couseling_미래혁신단 상담 유형별 맞춤형 컨설팅 통합 안내문.pdf",
-          "url": "https://khcanvas.khu.ac.kr/files/10032820/download?download_frd=1&verifier=hKs8d0wJ49feIwnICF3XDLJBtWCpe2Ll2MMCd06p",
-          "type": "application/pdf",
-          "size": 2907074,
-          "text": ""
-        }
-      ]
-    },
     {
       "id": "n496533",
       "course": "모두를위한물리학",
