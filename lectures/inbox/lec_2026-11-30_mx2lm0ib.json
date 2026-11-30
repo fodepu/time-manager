@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T02:29:42.979Z",
+ "savedAt": "2026-11-30T05:58:08.271Z",
  "base": 0,
  "docs": [
   {
@@ -21,7 +21,7 @@
  "mode": "online",
  "pdf": "(PDF 없음)",
  "pages": 11,
- "duration": 3115,
+ "duration": 3957,
  "log": [
   {
    "t": 0,
@@ -73,8 +73,24 @@
   },
   {
    "t": 3115,
-   "page": 1,
+   "page": 1
+  },
+  {
+   "t": 3115,
+   "page": 1
+  },
+  {
+   "t": 3115,
+   "page": 3,
    "resumed": true
+  },
+  {
+   "t": 3415,
+   "page": 2
+  },
+  {
+   "t": 3715,
+   "page": 3
   }
  ],
  "slides": [
@@ -163,6 +179,76 @@
      "page": 1,
      "en": "Um so if the deviation is uh is a positive",
      "ko": "음, 그래서 만약 편차가 있다면 어, 그게 양수라면",
+     "src": "gemini"
+    },
+    {
+     "t": 3134,
+     "page": 1,
+     "en": "So, the next thing I'll do is re-soften here in the US and Korea.",
+     "ko": "그래서, 다음은 제가 할 일은 다시 부드럽게 하는 거예요. 미국과 한국에서요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3142,
+     "page": 1,
+     "en": "I'm considering what the first date is, a company longer, on the if the rules will be a factor. Higher pay increases the likelihood of impact to the remain. However, we worked to be on breezy and focused on to the end of the workplace today. So, anticipation is not that future corner opportunity.",
+     "ko": "저는 고려하고 있어요, 첫 데이트가 무엇인지, 회사가 더 오래 지속되는지, 만약 규칙이 더 요인이 될지. 더 높은 급여는 증가하고, 그럴 가능성이 더 높아집니다. 남아있는 것들에 대해서요. 하지만, 우리는 편안하고 집중하려고 노력했어요. 결국에는 직장에서 오늘 하루를 보냈어요. 그래서, 기대감은 그렇지 않아요. 그게 미래의 코너 기회입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3170,
+     "page": 1,
+     "en": "And anticipation such as workplace you know, that may support the moment. So that would be and worker voice. So, our mainly the first question is, whether workplace benefits and institution are conditions are associated with longer tenure. In the context of pay and observed worker productivity,",
+     "ko": "그리고 기대감은 예를 들어 직장 내 뭐랄까, 그게 지원할 수도 있어요. 그래서 그게 될 거예요. 그리고 근로자 의 목소리. 그래서, 우리의 주로 첫 번째 질문은 이거예요, 직장 내 혜택과 제도가 조건인지 관련이 있는지 더 긴 재직 기간과. 그 다음 맥락에서 급여와 관찰된 근로자 생산성,",
+     "src": "gemini"
+    },
+    {
+     "t": 3203,
+     "page": 1,
+     "en": "All right, so this is the start of testing on single has a white collar and high hypotheses. Our approach was exploratory. We began by analyzing worker employment related variables. One candidate in the US data and focusing on the team data. covering benefits, employment conditions and work arrangements.",
+     "ko": "좋아요, 그럼 이게 테스트의 시작입니다. 싱글 에는 흰색 칼라와 높은 가설이 있습니다. 우리의 접근 방식은 탐색적이었습니다. 우리는 먼저 근로자 고용과 관련된 변수를 분석했습니다. 한 가지 후보는 미국 데이터에서 그리고 팀 데이터에 집중했습니다. 혜택을 다루고, 고용 조건 및 업무 주선에 대해 다루었습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3232,
+     "page": 1,
+     "en": "Using conditions, whether with pay and based on which confidence intervals, here and when you look at associated with those two years, was from this three per variables, two now. She has a the US workplace unions in Korea and tuition subsidies. in Korea. No, that this per interpretation interpretation covered association and with the other events.",
+     "ko": "사용하여 조건, 즉 급여와 기반으로 어떤 것이 신뢰 구간인지 그리고 여기서는 그리고 볼 때 관련된 그 두 가지 해에 대해, 이것으로부터 세 가지 변수당 두 가지 이제. 그녀는 미국 직장 내 노조가 한국에 있고 등록금 보조금도 한국에 있습니다. 아니요, 이게 변수당 해석은 해석은 다루었습니다. 연관성을 그리고 그와 함께 다른 이벤트들도요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3277,
+     "page": 1,
+     "en": "So, the first we select the internet like then 23 to work. On that transition is three ways. And the will to 80s. So 38 work. And we receive of here. So the are not identical. After cleaning, our main analysis is as follows. 3,000 710 workers in the US. And we also have 500 11 workers in Korea.",
+     "ko": "그래서, 첫 번째로 선택한 것은 인터넷 같은 것입니다. 그리고 23 에서 일하는 것입니다. 그 점에 있어서 전환은 세 가지입니다. 그리고 그럴 것입니다. 그리고 80년대. 그래서 38 일하는 것입니다. 그리고 우리는 받습니다. 의 여기에서. 그래서 는 동일하지 않습니다. 정리한 후, 우리의 주요 분석은 다음과 같습니다. 3,000 710 명의 근로자 가 미국에 있습니다. 그리고 500명도 있습니다. 한국에.",
+     "src": "gemini"
+    },
+    {
+     "t": 3320,
+     "page": 1,
+     "en": "We clearly find the variable that the our dependent variable job tenure is measured in years. Calculate from the weeks and the years. And calculator times 30. or the key is explanatory variable is long hourly pay in the US and a low monthly pay in Korea. So just support measures whether the worker is eligible or employer to both months.",
+     "ko": "우리는 분명히 변수를 찾았습니다. 그 우리의 종속 변수가 근속 기간이 입니다. 연 단위로 측정됩니다. 계산해 보세요. 그 주와 연도를요. 그리고 계산기는 시간을 30으로 곱합니다. 또는 핵심은 설명 변수가 장기 시간당 급여가 미국에서 그리고 낮은 월급이 한국에서입니다. 그래서 그냥 지원 조치가 근로자가 자격이 있는지 또는 고용주가 에 해당하는지 두 달 모두입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3354,
+     "page": 1,
+     "en": "or Right. Whether the actor is What workplace union is binary indicator of whether a union exists at a workplace in Korea. Where this variable was not available in our US extract. Finally, our baseline variables include age, age squared, gender, years of education, marital status and weekly working hours.",
+     "ko": "또는 맞아요. 배우가 인지 뭐 직장 노조는 이진 지표입니다. 노조가 존재하는지 여부를 나타내는 한국의 직장입니다. 여기서 이 변수는 우리 데이터에 없었습니다. 마지막으로, 우리의 기준선은 변수들이 나이, 나이의 제곱, 성별, 교육 연수, 결혼 상태, 그리고 주당 근무 시간입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3389,
+     "page": 1,
+     "en": "Our research prefers to use the or the awareness notification. And one",
+     "ko": "저희 연구는 사용하는 것을 선호합니다. 또는 인식은 알림입니다. 그리고 하나는",
+     "src": "gemini"
+    },
+    {
+     "t": 3401,
+     "page": 1,
+     "en": "and one throw and full to the however and maybe the relationship changed that we add controls and one includes long pay only. And and two includes only the workplace",
+     "ko": "그리고 한 번 던지고 완전히 그리고 아마도 관계가 변했을 것입니다. 우리는 통제 변수를 추가합니다. 그리고 하나는 포함합니다. 장기 급여 만을. 그리고 두 번째는 직장 노조만",
      "src": "gemini"
     }
    ],
@@ -264,6 +350,90 @@
      "en": "And this is the and we can do it for all T. Right? So the accuracy is summarized by the root mean squared forecast error. So it depends for each period, we can use the previous like um we can predict and then see how much the",
      "ko": "그리고 이것은 바로 그리고 우리는 모든 T에 대해 할 수 있어요, 그렇죠? 그래서 정확도는 평균 제곱근 오차로 요약됩니다. 그래서 그것은 각 기간마다 다르고, 우리는 이전의 이전의 예를 들어 음 우리는 예측할 수 있고, 그런 다음 모델이 얼마나",
      "src": "gemini"
+    },
+    {
+     "t": 3415,
+     "page": 2,
+     "en": "union. three variable and three combines both long pay and the institution variable to check whether the benefit or union is simply driven by higher wages. But finally, and full as the partner and job tenure with years. All right, maybe the fifth is the The first controls are provided in our analysis notes.",
+     "ko": "포함합니다. 세 번째는 변수입니다. 그리고 세 번째는 장기 급여와 기관을 모두 포함하는 변수입니다. 혜택이 있는지 또는 노조가 있는지 단순히 높은 임금에 의해 결정되는지 확인하기 위해서입니다. 하지만 마지막으로, 그리고 파트너가 그리고 근속 기간이 있는 경우 입니다. 좋아요, 아마 다섯 번째는 입니다. 첫 번째는 통제 변수가 제공됩니다. 우리 분석에서 입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3449,
+     "page": 2,
+     "en": "So to turning to the US results for support, and M2 without controls, workers eligible for support have 1.5 years longer tenure. And controls for pay in the estimate grows to 1.08. years. In that, part of the gap is related to higher wages. However, in our first specification, M2, uh condition remains strongly positive at plus 1.06 years.",
+     "ko": "그래서 요약하자면 미국 데이터로 넘어가서 결과를 보면 지원에 대한 그리고 M2는 통제 없이, 근로자가 지원 대상인지 여부는 1.5 년 더 긴 근속 기간을 가집니다. 그리고 급여에 대한 통제는 추정치에서 1. 08로 증가합니다. 그리고 데이터에서, 격차의 일부는 높은 임금과 관련이 있습니다. 하지만, 첫 번째 사양에서는, M2는, 어 조건이 여전히 강력하게 양수입니다. 플러스 1.06 년입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3487,
+     "page": 2,
+     "en": "So the 95% confidence interval of 0.7 to 6. and 6 to 1.56. And the P value is 0.01.",
+     "ko": "그래서 그 95% 신뢰 구간은 0. 7에서 6입니다. 그리고 6에서 1.56입니다. 그리고 P값은 0. 01입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3503,
+     "page": 2,
+     "en": "So just support eligibility remains positively associated with current tenure after controlling for pay and the the observed includes the and the",
+     "ko": "그래서 지원 대상 자격은 여전히 양의 상관관계가 있습니다. 현재 근속 기간과 급여를 통제한 후에도 그리고 관찰된 것에는 그리고 가 포함됩니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3521,
+     "page": 2,
+     "en": "So I want to clarify, we first design workplace unions. And then to the tenure gap between unionized and non-union workplace. So plus plus 21. As we add pay and professor and the controls in the the gap narrows but still to plus 2.66. years and then 1. 78 years.",
+     "ko": "그래서 명확히 하고 싶은데, 저희는 먼저 직장 노조를 설계합니다. 그리고 근속 기간 격차에 대해 노조가 있는 곳과 없는 곳의 차이를 봅니다. 그래서 플러스 플러스 21입니다. 우리가 급여와 교수, 그리고 통제 변수를 추가하면 격차가 좁혀집니다. 하지만 여전히 플러스 2.66입니다. 그리고 1. 78입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3548,
+     "page": 2,
+     "en": "Even though plus one plus 78 year difference in remains still statistically significant at the 0.0 1% level.",
+     "ko": "심지어 플러스 1 플러스 78년 차이가 여전히 남아 있습니다. 통계적으로 유의미하고 그 0.0 1% 수준입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3563,
+     "page": 2,
+     "en": "One possible explanation is worker voice where institutions determine the workers to which are workplace problems instead of feeling the if not directly because of mechanisms.",
+     "ko": "한 가지 가능한 설명은 노동자의 목소리인데, 기관이 노동자의 어떤 직장에 문제가 있는지 결정한다는 것입니다. 대신 느끼는 것보다 더 직접적이지는 않더라도 메커니즘 때문입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3580,
+     "page": 2,
+     "en": "Next, we examine and career and analysis. Similar to the union results, the unobserved difference in M2 is plus 2.66. which narrows the narrows to plus plus 2. 74 years in M2. And there's a plus 1.7 years in M2. In this case, P value 0.01.",
+     "ko": "다음으로, 우리는 그리고 경력 그리고 분석을 살펴봅니다. 이전과 비슷하게 노조 결과에서도 관찰되지 않은 차이가 M2에서 플러스 2.66입니다. 이는 격차를 좁혀줍니다. 격차를 2로 플러스 2. 74년으로 M2에서 그리고 플러스 1.7 년이 M2에서 있습니다. 이 경우, P값은 0.01입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3614,
+     "page": 2,
+     "en": "So, that's a little bit of interpreting as an association. Rather than a character trait.",
+     "ko": "그래서, 그게 약간 해석하는 건데, 연관성으로요. 오히려 캐릭터라기보다는",
+     "src": "gemini"
+    },
+    {
+     "t": 3624,
+     "page": 2,
+     "en": "These like arise our main character mining from and birth. Playing it uh 10 percent increase in pace is associated with about 0. 13 years longer tenure in the and 0.37 years in Korea. So we did not directly compare the the beginning to because our mostly paid worker second work place conditions matter beyond pay.",
+     "ko": "이런 것들이 우리 주요 캐릭터의 성격을 형성하고 탄생시킵니다. 연기하는 건, 어, 10% 증가한 페이스로 하는 건 연관되어 있습니다. 약 0. 13년 더 긴 재직 기간과요. 그리고 0.37년 더 긴 한국에서요. 그래서 저희는 직접적으로 비교하지는 않았지만, 시작할 때와 비교했습니다. 왜냐하면 저희는 대부분 유급 근로자였기 때문에요. 두 번째 직장 조건이 급여를 넘어선 중요합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3658,
+     "page": 2,
+     "en": "So, opportunities positively associated with in both countries and workplace unions show a strong association in Korea. So, cross country differences require caution. Our research is based on condition association between but it Now, the direct to the character test feature.",
+     "ko": "그래서, 기회는 긍정적으로 연관되어 있습니다. 두 나라 모두에서요. 그리고 직장 내 노조는 강력한 연관성을 보여줍니다. 한국에서요. 그래서, 국가 간 차이는 신중한 주의가 필요합니다. 저희 연구는 기반으로 합니다. 조건부 연관성을 기반으로 하지만 그것은 이제, 직접적인 것은 캐릭터의 테스트와 관련이 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3688,
+     "page": 2,
+     "en": "Different interpreting our findings to policy, we must acknowledge workplace unions first. We positively include those who number and gain eligibility for or higher pay. Second, only on the firm quality or worker mobility to both benefit and tenure. Third, sample size.",
+     "ko": "다른 해석은 우리의 발견을 정책에 적용할 때, 우리는 인정해야 합니다. 직장 내 노조를 먼저요. 우리는 긍정적으로 포함합니다. 그들은 숫자가 많고 자격을 얻습니다. 혜택을 받을 자격이나 더 높은 급여를요. 둘째, 오직 에 대해서만 기업의 품질이나 근로자 이동성에 대해 두 가지 모두 혜택과 재직 기간에 대해 이야기합니다. 셋째, 표본 크기입니다.",
+     "src": "gemini"
     }
    ],
    "marks": [],
@@ -349,6 +519,76 @@
      "page": 3,
      "en": "reading model like",
      "ko": "읽는 모델 같은 거요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3716,
+     "page": 3,
+     "en": "Because we observed certainly results that like all represent First, cross country comparability requires definition of available workers, between and and and Therefore, we do not interpret our coefficients as causal. policy effects. Instead, we estimate associations and not causal effect.",
+     "ko": "왜냐하면 우리는 관찰했기 때문입니다. 확실히 결과가 다음과 같다는 것을요. 모든 대표합니다. 첫째, 국가 간 비교 가능성은 신중하게 정의해야 합니다. 이용 가능한 근로자의 정의, 그리고 와 그리고 그리고 따라서, 우리는 우리의 계수를 해석하지 않습니다. 인과관계로요. 정책 효과를요. 대신, 우리는 추정합니다. 연관성을 그리고 인과관계가 아니라는 것을요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3747,
+     "page": 3,
+     "en": "But we can learn from existing policy and company practices.",
+     "ko": "하지만 우리는 기존 정책에서 배울 수 있고, 회사 관행에서도 배울 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3755,
+     "page": 3,
+     "en": "In terms of institutions, both countries support development and attainment of employment. So, we don't control different institutions. In Korea, policies like youth incentive and employment training support focus on retention as care or companies like and tenure relief and Kimberly and like long learning work arrangements and labor management.",
+     "ko": "근로자의 제도 측면에서, 두 나라 모두에서 지원하는 것은 개발과 고용 달성입니다. 그래서, 우리는 통제하지 않습니다. 다른 제도를요. 한국에서는 정책이 예를 들어 청년 인센티브와 고용 훈련 지원이 집중되어 있습니다. 유지에 초점을 맞추고 있습니다. 또는 기업들이 예를 들어 그리고 재직 기간 지원이 그리고 킴벌리 그리고 장기 학습과 근무 방식 및 노동 관리입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3791,
+     "page": 3,
+     "en": "In the US, 127 provides so the it is for the point. employer education assistance. Separately, we also the difference in income among workers. And the firm level, Starbucks provides supports without the post graduation therapy required. And Amazon combines education with learning arrangements.",
+     "ko": "미국에서는 단기 127 가 제공합니다. 그래서 그것은 요점입니다. 고용주 교육 및 지원입니다. 따로, 우리는 또한 소득의 차이를 근로자들 사이에서요. 그리고 기업 수준에서는, 스타벅스는 제공합니다. 지원을 졸업 후에도 치료가 필요한 사람들에게요. 그리고 아마존은 교육과 주간 근무를 결합합니다. 학습 계획과요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3822,
+     "page": 3,
+     "en": "They take examples like and institutions also. They do not validate the effects of arrangements.",
+     "ko": "그들은 예를 들어 일루미나티 같은 것들을 그리고 기관들은 또한 그렇습니다. 그들은 그 원인을 검증하지 않습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3835,
+     "page": 3,
+     "en": "Take them together, our findings suggest that understanding job tenure requires looking beyond pay. First, pay tuition supports a workplace union or shows positive conditioner of association tenure. Second, of course, both companies educational supports stand out as a shared factor linked to longer tenure, while workplace union provides an efficient post association in the data.",
+     "ko": "그것들을 종합해 보면, 우리의 연구 결과는 일자리 근속 기간을 이해하려면 급여 외의 것을 봐야 한다는 것을 시사합니다. 첫째, 학비 지원은 직장 내 노조가 긍정적인 조건을 보여줍니다. 협회와 근속 기간에 대해. 둘째, 물론, 두 회사 모두 교육 지원을 제공하는 것이 돋보입니다. 공유된 요인으로 연결되어 더 긴 근속 기간과 관련이 있으며, 직장 내 노조는 효율적인 졸업 후 협회를 데이터에서",
+     "src": "gemini"
+    },
+    {
+     "t": 3866,
+     "page": 3,
+     "en": "So Third, practically, these findings suggest that employers and policymakers should focus on access to learning if they want both and the conditions that may workers want to stay.",
+     "ko": "보여줍니다. 그래서 셋째, 실질적으로, 이러한 연구 결과는 고용주가 직원과 정책 입안자들이 집중해야 할 것은 교육에 대한 접근성입니다. 만약 그들이 둘 다 원한다면요. 그리고 근무 조건을 개선하는 것이 중요합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3886,
+     "page": 3,
+     "en": "Based on these findings, we propose three policy prescriptions. First, expand access to learning. We should pilot affordable training during time and shared programs for workers with limited access. Second, strengthen worker voice. Employers should create access agreements.",
+     "ko": "이를 바탕으로, 우리는 제안합니다. 세 가지 정책 처방을요. 첫째, 교육에 대한 접근성을 확대하세요. 우리는 저렴한 교육 프로그램을 근무 시간과 공유 프로그램을 저임금 근로자를 위해 시범 운영해야 합니다. 둘째, 근로자 발언권을 강화하세요. 고용주는 만들어야 합니다. 접근성을 협약으로요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3909,
+     "page": 3,
+     "en": "Procedures in any employee tenure. And protection against retaliation. Third, we don't outcomes and costs. Future policy evaluation should track not just long tenure, but volatility in worker career progression. and cost effectiveness. Ultimately, policy should support employees choosing to stay, not simply staying longer and poor conditions.",
+     "ko": "절차는 어떤 고용 기간에도요. 그리고 해고에 대한 보호를 강화하세요. 셋째, 우리는 결과와 비용을 미래의 정책은 평가되어야 합니다. 단순히 장기 근속뿐만 아니라 다른 변동성도 근로자 경력 프로그램에서 추적해야 합니다. 그리고 비용 효율성도요. 결국, 정책은 근로자를 지원해야 합니다. 머무르기로 선택한 사람들을 지원해야 합니다. 단순히 더 오래 머물거나 열악한 조건이 아니라요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3945,
+     "page": 3,
+     "en": "These conclusions for presentation. Thank you and we would be happy to take any questions. First, Philip, let's speak and definitely our data. So future policy",
+     "ko": "이러한 결론은 발표를 위한 것입니다. 감사합니다. 그리고 기꺼이 질문에 답해 드리겠습니다. 먼저, 필립, 이제 이야기하고 확실히 우리의 데이터입니다. 그래서 미래",
      "src": "gemini"
     }
    ],
@@ -962,7 +1202,7 @@
    "pdfPage": 11
   }
  ],
- "sentAt": 1796005776371,
+ "sentAt": 1796005785467,
  "mergedFrom": [
   "lec_2026-11-30_mx2lm0ib",
   "lec_2026-11-30_mx2ngs4t"
