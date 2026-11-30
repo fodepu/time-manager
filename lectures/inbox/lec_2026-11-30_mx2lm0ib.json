@@ -1,0 +1,956 @@
+{
+ "id": "lec_2026-11-30_mx2lm0ib",
+ "course": "계량경제학",
+ "title": "계량경제학 13주차",
+ "date": "2026-11-30",
+ "week": 13,
+ "module": "1507918",
+ "lang": "en",
+ "mode": "online",
+ "pdf": "",
+ "pages": 11,
+ "duration": 3114,
+ "log": [
+  {
+   "t": 0,
+   "page": 1
+  },
+  {
+   "t": 300,
+   "page": 2
+  },
+  {
+   "t": 600,
+   "page": 3
+  },
+  {
+   "t": 900,
+   "page": 4
+  },
+  {
+   "t": 1200,
+   "page": 5
+  },
+  {
+   "t": 1500,
+   "page": 6
+  },
+  {
+   "t": 1800,
+   "page": 7
+  },
+  {
+   "t": 2100,
+   "page": 8
+  },
+  {
+   "t": 2400,
+   "page": 9
+  },
+  {
+   "t": 2700,
+   "page": 10
+  },
+  {
+   "t": 3000,
+   "page": 11
+  }
+ ],
+ "slides": [
+  {
+   "page": 1,
+   "en": "How does that affect the you know, the difference over time? So the very specific one that and then finally used the All right, so one example is this interest rate, of the 10-year bond that the long-term interest rate and short-term interest rate. There are two ways for us to buy 10-year period uh 10-year investment. So uh financial product like, so we can you know, we can buy 10-year bond, which means that we buy now and then 10 years we can sell, right? Or rolling over three months deposit for 10 years. So we can like a short-term interest rate changes over time, but we can hold that for 10 years. There are two different ways of buying bond for 10 years. But because the interest rate is higher, if we have to wait longer, if we have to wait longer, then then then we we want to compensate more, right? Is it natural? So the reason why we have like let me talk this is a economics. So why do we have positive interest rate in the financial market? The fundamental reason is that people don't like to wait. Right? If you ask investors, or those who save money in the bank, to wait or save you have to compensate them. for waiting. So that's typical economics. I think it's reasonable. People discount utility if it occurs in the future. If we have to wait longer, period, we have to wait, we we have to compensate them more, right? So that's the whole reason why we have interest rate. And if the bond cannot be sold in between, then it has to compensate even more. Like it's like a term premium. Okay. This is typical if you have different savings uh products, right? If the due is short, then interest rate is lower. If due is long, like for 15 years, then interest rate is usually higher. Same. In this case, you know, but in the market, then up to three years, in the market, if you do there is some term premium, kind of be very different. If it is very different, then there is a arbitrage. arbitrage. So people can buy and sell and on three months. So if there is some gain like trading, then people will enter the market and you know, um exploit that. That's the ability, right? So until the gap is not large enough for people to gain from arbitrage. Right? So that's the reason we believe that short-term interest rate and long-term interest rate are related. Uh they have a stationary relationship. So if we know that, we can use that relationship in the to understand how the series changes over time. So here, 10 year rate and three month rate, each of them failed unit root. test. So they are non-stationary. So we have to differentiate um and then we know that we want to check whether the data is stationary linear relationship. So this so long-term interest rate and short-term interest rate, they are stationary. And then it's one to one. It has to be similar and that 0. 76 is long term term premium, okay? So all that reports the long term interest rate should be higher than short term, but it has to be around 0. 76. But if the deviation cannot be larger than that, then this the model and we use that and to analyze how the deviation from that long-term relationship affects the the change in the long-term interest rate in the first equation and change in the short-term interest rate in the second equation. So here, long term of these differentiated relationship, that is changes uh we add this relationship linear relationship here. So we are not the model assumes that those two variable have a stationary relationship in the long term. But the spread is on average 0. 76, but any deviation from that has some implication on the next period of the long term interest rate or short term interest rate. And sometimes we wanna on the stand, okay? So Um so if the deviation is uh is a positive",
+   "ko": "그게 어떻게 영향을 미치나요? 그러니까, 시간이 지남에 따라 차이가 나는 거죠? 그래서 아주 구체적인 것과 마지막으로 사용한 것은 좋아요, 그럼 한 가지 예로 이게 있는데, 이자율이죠, 그 10년 만기 채권의 장기 이자율과 단기 이자율이죠. 두 가지 방법이 있는데, 우리가 10년 만기 기간 동안 어 10년 투자를 하는 거죠. 그래서 어 금융 상품 같은 거, 그러니까 우리가 10년 만기 채권을 살 수 있는데, 이건 우리가 지금 사고 10년 후에 팔 수 있다는 뜻이죠, 그렇죠? 아니면 3개월마다 예금을 갱신해서 10년 동안 하는 거죠. 그래서 우리는 단기 이자율을 계속해서 시간이 지남에 따라 변하지만, 우리는 그걸 10년 동안 보유할 수 있어요. 두 가지 다른 방법으로 10년 동안 채권을 살 수 있어요. 하지만 이자율이 더 높기 때문에 만약 우리가 오래 기다려야 한다면, 만약 우리가 오래 기다려야 한다면, 그러면 그러면 우리는 보상을 받고 싶어 하죠, 그렇죠? 이게 자연스러운가요? 그래서 우리가 이런 걸 가지고 있는 이유는, 이건 경제학이에요. 그래서 왜 우리는 양의 이자율을 금융 시장에서 가지고 있을까요? 근본적인 이유는 사람들이 기다리는 걸 싫어하기 때문이죠, 그렇죠? 만약 당신이 투자자들에게 묻거나, 저축하는 사람들에게 묻는다면, 기다리는 것과 저축하는 것 중 하나를 선택해야 한다면 보상을 해줘야 해요. 기다리는 것에 대해. 그래서 그게 전형적인 경제학이에요. 제 생각엔 합리적이에요. 사람들은 만약 효용을 미래에 발생한다면 할인해요. 만약 우리가 더 오래 기다려야 한다면, 우리는 기다려야 하고, 우리는 보상을 더 많이 해줘야 해요, 그렇죠? 그래서 그게 우리가 왜 이자율을 가지고 있을까요? 그리고 만약 그 채권이 팔릴 수 없다면 그 사이에, 그러면 더 많이 보상해야 해요. 마치 기간 프리미엄 같은 거죠. 네. 이건 전형적인 거예요, 만약 다른 저축 상품이 있다면, 그렇죠? 만약 그 만기가 짧다면, 그러면 이자율이 더 낮아요. 만약 만기가 길다면, 예를 들어 15년 동안이라면, 이자율이 보통 더 높아요. 마찬가지예요. 이 경우에도, 하지만 시장에서는, 그러면 3년까지는, 시장에서, 만약 어떤 기간 프리미엄이 있다면, 일종의 그런 게 아주 다를 수 있어요. 만약 아주 다르다면, 그러면 차익 거래가 있어요. 차익 거래. 그래서 사람들은 사고팔 수 있고, 3개월 동안 할 수 있어요. 그래서 만약 어떤 이득이 있다면, 예를 들어 거래를 하면, 그러면 사람들이 시장에 들어와서 뭐랄까, 음 그걸 이용하겠죠. 그게 능력이에요, 그렇죠? 그래서 그 이득이 크지 않을 때까지는 사람들이 차익 거래로 이득을 볼 수 없을 때까지는 그렇죠? 그래서 그게 우리가 단기 이자율이 그리고 장기 이자율이 관련이 있다고 믿는 이유예요. 그들은 고정된 관계를 가지고 있어요. 그래서 만약 우리가 그걸 안다면, 우리는 그걸 이용해서 이해할 수 있어요. 어떻게 그 시리즈가 시간이 지남에 따라 변하는지. 그래서 여기 10년물 금리와 3개월물 금리, 각각 실패했어요. 단위근을. 그래서 그들은 비정상적이에요. 그래서 우리는 차분해야 해요. 음, 그리고 그런 다음 우리는 확인하고 싶다는 것을 알아요. 데이터가 정상적인지 선형인지 확인하고 싶어요. 그래서 이것은 장기 이자율이 그리고 단기 이자율이 그들은 정지해 있어요. 그래서 1대 1이에요. 그것은 비슷해야 하고 그 0. 76은 장기적으로 프리미엄이 맞죠? 그래서 그 모든 것이 장기적인 이자율을 보고합니다. 단기 이자율보다 높아야 하지만, 그것은 약 0.7 정도여야 해요. 하지만 편차가 그보다 클 수 없다면, 그러면 이 모델은 그리고 우리는 그것을 사용합니다. 그리고 어떻게 편차가 그 장기적인 관계에서 벗어나는지 분석하기 위해 그 장기적인 이자율의 변화가 첫 번째 방정식에서 그리고 단기 이자율의 변화가 두 번째 방정식에서 어떻게 되는지. 그래서 여기, 장기 이 차이의 차분된 관계, 즉 변화는 어, 우리는 이것을 관계에 추가합니다. 선형 관계를 여기에. 그래서 우리는 모델이 가정하는 것은 그 두 변수가 정지해 있다는 것입니다. 장기적으로. 하지만 스프레드는 평균 0. 76이고, 하지만 그 편차는 어떤 의미를 가집니다. 다음 기간의 장기 이자율이나 단기 이자율에 영향을 미칩니다. 그리고 때로는 우리는 입장을 정하고 싶어요, 알겠죠? 그래서 음, 그래서 만약 편차가 있다면 어, 그게 양수라면",
+   "pdf": "",
+   "pdfPage": 1,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 4,
+     "page": 1,
+     "en": "How does that affect the you know, the difference over time? So the very specific one that and then finally used the All right, so one example is this interest rate, of the 10-year bond that the long-term interest rate and short-term interest rate. There are two ways for us to buy 10-year period uh 10-year investment.",
+     "ko": "그게 어떻게 영향을 미치나요? 그러니까, 시간이 지남에 따라 차이가 나는 거죠? 그래서 아주 구체적인 것과 마지막으로 사용한 것은 좋아요, 그럼 한 가지 예로 이게 있는데, 이자율이죠, 그 10년 만기 채권의 장기 이자율과 단기 이자율이죠. 두 가지 방법이 있는데, 우리가 10년 만기 기간 동안 어 10년 투자를 하는 거죠.",
+     "src": "gemini"
+    },
+    {
+     "t": 30,
+     "page": 1,
+     "en": "So uh financial product like, so we can you know, we can buy 10-year bond, which means that we buy now and then 10 years we can sell, right? Or rolling over three months deposit for 10 years. So we can like a short-term interest rate changes over time, but we can hold that for 10 years.",
+     "ko": "그래서 어 금융 상품 같은 거, 그러니까 우리가 10년 만기 채권을 살 수 있는데, 이건 우리가 지금 사고 10년 후에 팔 수 있다는 뜻이죠, 그렇죠? 아니면 3개월마다 예금을 갱신해서 10년 동안 하는 거죠. 그래서 우리는 단기 이자율을 계속해서 시간이 지남에 따라 변하지만, 우리는 그걸 10년 동안",
+     "src": "gemini"
+    },
+    {
+     "t": 51,
+     "page": 1,
+     "en": "There are two different ways of buying bond for 10 years. But because the interest rate is higher, if we have to wait longer, if we have to wait longer, then then then we we want to compensate more, right? Is it natural? So the reason why we have like let me talk this is a economics. So why do we have positive interest rate in the financial market?",
+     "ko": "보유할 수 있어요. 두 가지 다른 방법으로 10년 동안 채권을 살 수 있어요. 하지만 이자율이 더 높기 때문에 만약 우리가 오래 기다려야 한다면, 만약 우리가 오래 기다려야 한다면, 그러면 그러면 우리는 보상을 받고 싶어 하죠, 그렇죠? 이게 자연스러운가요? 그래서 우리가 이런 걸 가지고 있는 이유는, 이건 경제학이에요. 그래서 왜 우리는 양의 이자율을 금융 시장에서 가지고 있을까요?",
+     "src": "gemini"
+    },
+    {
+     "t": 79,
+     "page": 1,
+     "en": "The fundamental reason is that people don't like to wait. Right? If you ask investors, or those who save money in the bank, to wait or save you have to compensate them. for waiting. So that's typical economics. I think it's reasonable. People discount utility if it occurs in the future. If we have to wait longer, period, we have to wait, we we have to compensate them more, right?",
+     "ko": "근본적인 이유는 사람들이 기다리는 걸 싫어하기 때문이죠, 그렇죠? 만약 당신이 투자자들에게 묻거나, 저축하는 사람들에게 묻는다면, 기다리는 것과 저축하는 것 중 하나를 선택해야 한다면 보상을 해줘야 해요. 기다리는 것에 대해. 그래서 그게 전형적인 경제학이에요. 제 생각엔 합리적이에요. 사람들은 만약 효용을 미래에 발생한다면 할인해요. 만약 우리가 더 오래 기다려야 한다면, 우리는 기다려야 하고, 우리는 보상을 더 많이 해줘야 해요, 그렇죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 111,
+     "page": 1,
+     "en": "So that's the whole reason why we have interest rate. And if the bond cannot be sold in between, then it has to compensate even more. Like it's like a term premium. Okay. This is typical if you have different savings uh products, right? If the due is short, then interest rate is lower. If due is long, like for 15 years, then interest rate is usually higher.",
+     "ko": "그래서 그게 우리가 왜 이자율을 가지고 있을까요? 그리고 만약 그 채권이 팔릴 수 없다면 그 사이에, 그러면 더 많이 보상해야 해요. 마치 기간 프리미엄 같은 거죠. 네. 이건 전형적인 거예요, 만약 다른 저축 상품이 있다면, 그렇죠? 만약 그 만기가 짧다면, 그러면 이자율이 더 낮아요. 만약 만기가 길다면, 예를 들어 15년 동안이라면, 이자율이 보통",
+     "src": "gemini"
+    },
+    {
+     "t": 138,
+     "page": 1,
+     "en": "Same. In this case, you know, but in the market, then up to three years, in the market, if you do there is some term premium, kind of be very different. If it is very different, then there is a arbitrage. arbitrage. So people can buy and sell and on three months.",
+     "ko": "더 높아요. 마찬가지예요. 이 경우에도, 하지만 시장에서는, 그러면 3년까지는, 시장에서, 만약 어떤 기간 프리미엄이 있다면, 일종의 그런 게 아주 다를 수 있어요. 만약 아주 다르다면, 그러면 차익 거래가 있어요. 차익 거래. 그래서 사람들은 사고팔 수 있고, 3개월 동안 할 수 있어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 158,
+     "page": 1,
+     "en": "So if there is some gain like trading, then people will enter the market and you know, um exploit that. That's the ability, right? So until the gap is not large enough for people to gain from arbitrage. Right? So that's the reason we believe that short-term interest rate and long-term interest rate are related.",
+     "ko": "그래서 만약 어떤 이득이 있다면, 예를 들어 거래를 하면, 그러면 사람들이 시장에 들어와서 뭐랄까, 음 그걸 이용하겠죠. 그게 능력이에요, 그렇죠? 그래서 그 이득이 크지 않을 때까지는 사람들이 차익 거래로 이득을 볼 수 없을 때까지는 그렇죠? 그래서 그게 우리가 단기 이자율이 그리고 장기 이자율이 관련이 있다고 믿는",
+     "src": "gemini"
+    },
+    {
+     "t": 180,
+     "page": 1,
+     "en": "Uh they have a stationary relationship. So if we know that, we can use that relationship in the to understand how the series changes over time. So here, 10 year rate and three month rate, each of them failed unit root. test. So they are non-stationary. So we have to differentiate um and then we know that we want to check whether the data is stationary linear relationship.",
+     "ko": "이유예요. 그들은 고정된 관계를 가지고 있어요. 그래서 만약 우리가 그걸 안다면, 우리는 그걸 이용해서 이해할 수 있어요. 어떻게 그 시리즈가 시간이 지남에 따라 변하는지. 그래서 여기 10년물 금리와 3개월물 금리, 각각 실패했어요. 단위근을. 그래서 그들은 비정상적이에요. 그래서 우리는 차분해야 해요. 음, 그리고 그런 다음 우리는 확인하고 싶다는 것을 알아요. 데이터가 정상적인지 선형인지 확인하고 싶어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 211,
+     "page": 1,
+     "en": "So this so long-term interest rate and short-term interest rate, they are stationary. And then it's one to one. It has to be similar and that 0. 76 is long term term premium, okay? So all that reports the long term interest rate should be higher than short term, but it has to be around 0.",
+     "ko": "그래서 이것은 장기 이자율이 그리고 단기 이자율이 그들은 정지해 있어요. 그래서 1대 1이에요. 그것은 비슷해야 하고 그 0. 76은 장기적으로 프리미엄이 맞죠? 그래서 그 모든 것이 장기적인 이자율을 보고합니다. 단기 이자율보다 높아야 하지만, 그것은 약 0.7",
+     "src": "gemini"
+    },
+    {
+     "t": 233,
+     "page": 1,
+     "en": "76. But if the deviation cannot be larger than that, then this the model and we use that and to analyze how the deviation from that long-term relationship affects the the change in the long-term interest rate in the first equation and change in the short-term interest rate in the second equation. So here, long term of these differentiated relationship, that is changes uh we add this relationship linear relationship here. So we are not the model assumes that those two variable have a stationary relationship in the long term.",
+     "ko": "정도여야 해요. 하지만 편차가 그보다 클 수 없다면, 그러면 이 모델은 그리고 우리는 그것을 사용합니다. 그리고 어떻게 편차가 그 장기적인 관계에서 벗어나는지 분석하기 위해 그 장기적인 이자율의 변화가 첫 번째 방정식에서 그리고 단기 이자율의 변화가 두 번째 방정식에서 어떻게 되는지. 그래서 여기, 장기 이 차이의 차분된 관계, 즉 변화는 어, 우리는 이것을 관계에 추가합니다. 선형 관계를 여기에. 그래서 우리는 모델이 가정하는 것은 그 두 변수가 정지해 있다는 것입니다. 장기적으로.",
+     "src": "gemini"
+    },
+    {
+     "t": 273,
+     "page": 1,
+     "en": "But the spread is on average 0. 76, but any deviation from that has some implication on the next period of the long term interest rate or short term interest rate. And sometimes we wanna on the stand, okay? So",
+     "ko": "하지만 스프레드는 평균 0. 76이고, 하지만 그 편차는 어떤 의미를 가집니다. 다음 기간의 장기 이자율이나 단기 이자율에 영향을 미칩니다. 그리고 때로는 우리는 입장을 정하고 싶어요, 알겠죠? 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 292,
+     "page": 1,
+     "en": "Um so if the deviation is uh is a positive",
+     "ko": "음, 그래서 만약 편차가 있다면 어, 그게 양수라면",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "en": "then then it pulls down long term interest rate because it has to be and then that's what we observe in the data. The next period the the the the change in the long term interest rate over time will be negative if current deviation between long and short term interest rate is to be bigger than the stationary relationship. Okay? If the spread is um You contrast if the spread is positive, then it will increase short term interest rate. So we have opposite impacts. Okay? That's one example. So that is ECM model. Uh um we need to further up here. That's the very specific component here. So if we know that there's some meaningful long-term stationary relationship between two non-stationary series, we can include that differences uh suppose two series in the estimation model, and try to understand how the deviation from the long-term relationship affect the how each series changes over time. 어, 오리지널 아이 use GDP per capita and then oil price. GDP both and oil price and then it does not have a long term stationary relationship. So we cannot run ECM model. in this case. In order to have ECM model, we have to have a very clear context like this, right? We know that in the market, two should be stationary, two should have a stationary relationship then we this model is meaningful, but GDP and oil price they don't have a long term stationary relationship. At least one of them are non stationary, the only meaningful regression is differentiating each series and run OLS. Uh between the GDP and differentiated oil price. Right? And regression so we this is a lot of the causality. Yeah. And then of course, they use the world price. It was to happen in the future and time series and strength this time. Uh in this sense and also AI has strength in terms of prediction. AI is so powerful and that is a whole logic behind many AI models. Now they can use millions of control variables to have a better prediction for tomorrow's output. But that does not mean that they don't understand any causal relationship. Yeah. So, speaking of AI, very production which is useful. If you are running a firm, it's useful for you to predict demand tomorrow. is useful. But then about you, so understand, oh, today the government has announced this change, how will that affect tomorrow's demand? It's not that accurate. So if we use past data, to predict tomorrow's outcome, then probably that parameter is estimated without without incorporating the new component to the economy. So it may give us a wrong prediction. So there's a fundamental limitation of big data or AI model. So we need to have a balanced view depending on what you want to do. We have to focus on inference, versus prediction. With time series, you can need to check how how well the model behaves in terms of because we know what's going to happen in the we if after one period, we know like from the model, we can have a prediction and then we can actually check conditional on period T information, we're going to make a prediction based on the model and then in the next period, we observe what T plus one, so we can check how much our model predict well on the actual realization. And this is the and we can do it for all T. Right? So the accuracy is summarized by the root mean squared forecast error. So it depends for each period, we can use the previous like um we can predict and then see how much the",
+   "ko": "그러면 그게 장기 이자율을 낮추는데, 왜냐하면 그게 되어야 하고 그게 우리가 관찰하는 것입니다. 데이터에서. 다음 기간에 그 변화는 장기 이자율의 변화가 시간이 지남에 따라 더 낮아질 수 있습니다. 만약 현재 두 변수 사이의 편차가 장기 및 단기 이자율이 더 커야 한다면 그 정지된 관계보다. 알겠죠? 만약 스프레드가 음, 당신은 대조적으로 만약 스프레드가 양수라면, 그러면 단기 이자율이 상승할 수 있습니다. 그래서 우리는 반대되는 영향을 받습니다. 그게 한 가지 예입니다. 그래서 그게 ECM 모델입니다. 음, 우리는 더 나아가서 여기에서 그게 아주 구체적인 구성 요소입니다. 그래서 만약 우리가 거기에 어떤 의미 있는 장기적인 정지 관계가 두 변수 사이에 존재한다는 것을 알면, 비정상적인 시계열에서, 우리는 포함할 수 있습니다. 그 차이를 어, 두 개의 시계열이 S에 있다고 가정하면, 추정 모델에서 그리고 어떻게 편차가 장기적인 관계에서 어떻게 영향을 미치는지 이해하려고 합니다. 각 시계열이 시간이 지남에 따라 어떻게 변하는지 GDP를 1인당으로 사용하고, 그 다음에는 석유 가격을 사용합니다. GDP는 둘 다 석유와 가격을 사용하고, 그 다음에는 장기적인 관계가 없다는 것을 알 수 있습니다. 그래서 우리는 ECM을 실행할 수 없습니다. 이 경우에는. 하기 위해서 ECM을 가지려면 ECM 모델이 있어야 하는데, 아주 명확한 맥락이 있어야 해요, 그렇죠? 우리는 알고 있어요, 시장에서 두 가지가 있어야 한다는 것을. 정지 상태여야 하고, 두 가지가 정지 관계를 가져야 한다는 것을, 그러면 우리는 이 모델이 의미가 있지만, GDP와 석유 가격은 장기적인 정지 관계가 없어요. 적어도 둘 중 하나는 비정상적이고, 유일한 의미 있는 회귀는 차분하는 것입니다. 각 시계열을 차분하고 OLS를 실행합니다. 어, 차분된 GDP와 차분된 석유 가격 사이에서요. 그렇죠? 그리고 회귀는 그래서 우리는 이것은 많은 인과 관계입니다. 네. 그리고 물론, 그들은 세계 가격을 사용합니다. 미래에 일어날 일이고 시계열과 이번에는 강도입니다. 어, 이 의미에서 그리고 또한 AI는 강점이 있습니다. 예측 측면에서요. AI는 매우 강력해서 그것은 전체적인 논리입니다. 그 뒤에 있는 많은 AI 모델들의. 이제 그들은 수백만 개의 통제 변수를 사용하여 더 나은 예측을 할 수 있습니다. 내일의 결과에 대해. 하지만 그것이 그들이 어떤 인과 관계도 이해하지 못한다는 뜻은 아닙니다. 그래서, AI 얘기가 나와서 말인데, 아주 유용한 프로덕션이죠. 만약 회사를 운영하고 있다면, 당신이 예측하는 데 유용해요. 수요를 내일 예측하는 데 유용해요. 하지만 당신에 대해 말하자면, 아, 이해가 돼요, 오늘 정부가 이걸 발표했으니까 이 변화가 내일 어떻게 영향을 미칠까? 그게 그렇게 정확하지 않아요. 그래서 우리가 과거의 데이터를 사용하면, 예측하는 데 내일의 결과를 예측하는 데, 그러면 아마도 그게 매개변수가 추정되는 것 없이 통합하지 않고 새로운 구성 요소를 경제에 반영하지 않고. 그래서 잘못된 예측을 할 수 있어요. 그래서 근본적인 한계가 있어요. 빅데이터의 또는 AI 모델의. 그래서 우리는 균형 잡힌 시각을 가져야 해요. 무엇을 하고 싶은지에 따라. 우리는 인과 관계에 집중해야 해요, 예측이 아니라. 시계열 데이터에서는, 당신은 얼마나 잘 예측하는지 확인해야 해요. 예측 측면에서 왜냐하면 우리는 무슨 일이 일어날지 알고 있고, 만약 한 기간 후에, 우리가 알면 예를 들어 모델에서 우리는 예측할 수 있고, 그리고 우리는 실제로 확인해 볼 수 있어요, 조건부로 무엇에 따라 기간 T에 대한 정보로, 우리는 예측을 할 거예요, 모델을 기반으로 하고, 그 다음 기간에 우리는 무엇이 T+1에 일어나는지 관찰하고, 그래서 얼마나 우리 모델이 잘 맞는지 확인할 수 있어요. 실제 데이터에 대해 잘 예측하는지. 그리고 이것은 바로 그리고 우리는 모든 T에 대해 할 수 있어요, 그렇죠? 그래서 정확도는 평균 제곱근 오차로 요약됩니다. 그래서 그것은 각 기간마다 다르고, 우리는 이전의 이전의 예를 들어 음 우리는 예측할 수 있고, 그런 다음 모델이 얼마나",
+   "pdf": "",
+   "pdfPage": 2,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 300,
+     "page": 2,
+     "en": "then then it pulls down long term interest rate because it has to be and then that's what we observe in the data. The next period the the the the change in the long term interest rate over time will be negative if current deviation between long and short term interest rate is to be bigger than the stationary relationship.",
+     "ko": "그러면 그게 장기 이자율을 낮추는데, 왜냐하면 그게 되어야 하고 그게 우리가 관찰하는 것입니다. 데이터에서. 다음 기간에 그 변화는 장기 이자율의 변화가 시간이 지남에 따라 더 낮아질 수 있습니다. 만약 현재 두 변수 사이의 편차가 장기 및 단기 이자율이 더 커야 한다면 그 정지된 관계보다.",
+     "src": "gemini"
+    },
+    {
+     "t": 325,
+     "page": 2,
+     "en": "Okay? If the spread is um",
+     "ko": "알겠죠? 만약 스프레드가 음,",
+     "src": "gemini"
+    },
+    {
+     "t": 332,
+     "page": 2,
+     "en": "You contrast if the spread is positive, then it will increase short term interest rate. So we have opposite impacts. Okay? That's one example. So that is ECM model. Uh um we need to further up here. That's the very specific component here. So if we know that there's some meaningful long-term stationary relationship between two non-stationary series, we can include that differences uh suppose two series in the estimation model, and try to understand how the deviation from the long-term relationship affect the how each",
+     "ko": "당신은 대조적으로 만약 스프레드가 양수라면, 그러면 단기 이자율이 상승할 수 있습니다. 그래서 우리는 반대되는 영향을 받습니다. 그게 한 가지 예입니다. 그래서 그게 ECM 모델입니다. 음, 우리는 더 나아가서 여기에서 그게 아주 구체적인 구성 요소입니다. 그래서 만약 우리가 거기에 어떤 의미 있는 장기적인 정지 관계가 두 변수 사이에 존재한다는 것을 알면, 비정상적인 시계열에서, 우리는 포함할 수 있습니다. 그 차이를 어, 두 개의 시계열이 S에 있다고 가정하면, 추정 모델에서 그리고 어떻게 편차가 장기적인 관계에서 어떻게 영향을 미치는지 이해하려고 합니다. 각",
+     "src": "gemini"
+    },
+    {
+     "t": 376,
+     "page": 2,
+     "en": "series changes over time.",
+     "ko": "시계열이 시간이 지남에 따라 어떻게 변하는지",
+     "src": "gemini"
+    },
+    {
+     "t": 386,
+     "page": 2,
+     "en": "어, 오리지널 아이 use GDP per capita and then oil price. GDP both and oil price and then it does not have a long term stationary relationship. So we cannot run ECM model. in this case. In order to have ECM model, we have to have a very clear context like this, right? We know that in the market, two should be stationary, two should have a stationary relationship then we this model is meaningful, but GDP and oil price they don't have a long term stationary relationship. At least one of them are non stationary, the only meaningful",
+     "ko": "GDP를 1인당으로 사용하고, 그 다음에는 석유 가격을 사용합니다. GDP는 둘 다 석유와 가격을 사용하고, 그 다음에는 장기적인 관계가 없다는 것을 알 수 있습니다. 그래서 우리는 ECM을 실행할 수 없습니다. 이 경우에는. 하기 위해서 ECM을 가지려면 ECM 모델이 있어야 하는데, 아주 명확한 맥락이 있어야 해요, 그렇죠? 우리는 알고 있어요, 시장에서 두 가지가 있어야 한다는 것을. 정지 상태여야 하고, 두 가지가 정지 관계를 가져야 한다는 것을, 그러면 우리는 이 모델이 의미가 있지만, GDP와 석유 가격은 장기적인 정지 관계가 없어요. 적어도 둘 중 하나는 비정상적이고, 유일한 의미 있는",
+     "src": "gemini"
+    },
+    {
+     "t": 428,
+     "page": 2,
+     "en": "regression is differentiating each series and run OLS. Uh between the GDP and differentiated oil price. Right? And regression so we this is a lot of the causality. Yeah. And then of course, they use the world price. It was to happen in the future and time series and strength this time.",
+     "ko": "회귀는 차분하는 것입니다. 각 시계열을 차분하고 OLS를 실행합니다. 어, 차분된 GDP와 차분된 석유 가격 사이에서요. 그렇죠? 그리고 회귀는 그래서 우리는 이것은 많은 인과 관계입니다. 네. 그리고 물론, 그들은 세계 가격을 사용합니다. 미래에 일어날 일이고 시계열과 이번에는 강도입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 455,
+     "page": 2,
+     "en": "Uh in this sense and also AI has strength in terms of prediction. AI is so powerful and that is a whole logic behind many AI models. Now they can use millions of control variables to have a better prediction for tomorrow's output. But that does not mean that they don't understand any causal relationship.",
+     "ko": "어, 이 의미에서 그리고 또한 AI는 강점이 있습니다. 예측 측면에서요. AI는 매우 강력해서 그것은 전체적인 논리입니다. 그 뒤에 있는 많은 AI 모델들의. 이제 그들은 수백만 개의 통제 변수를 사용하여 더 나은 예측을 할 수 있습니다. 내일의 결과에 대해. 하지만 그것이 그들이 어떤 인과 관계도 이해하지 못한다는",
+     "src": "gemini"
+    },
+    {
+     "t": 481,
+     "page": 2,
+     "en": "Yeah.",
+     "ko": "뜻은 아닙니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 484,
+     "page": 2,
+     "en": "So, speaking of AI, very production which is useful. If you are running a firm, it's useful for you to predict demand tomorrow. is useful. But then about you, so understand, oh, today the government has announced this change, how will that affect tomorrow's demand?",
+     "ko": "그래서, AI 얘기가 나와서 말인데, 아주 유용한 프로덕션이죠. 만약 회사를 운영하고 있다면, 당신이 예측하는 데 유용해요. 수요를 내일 예측하는 데 유용해요. 하지만 당신에 대해 말하자면, 아, 이해가 돼요, 오늘 정부가 이걸 발표했으니까 이 변화가 내일 어떻게 영향을 미칠까?",
+     "src": "gemini"
+    },
+    {
+     "t": 505,
+     "page": 2,
+     "en": "It's not that accurate. So if we use past data, to predict tomorrow's outcome, then probably that parameter is estimated without without incorporating the new component to the economy. So it may give us a wrong prediction. So there's a fundamental limitation of big data or AI model. So we need to have a balanced view depending on what you want to do.",
+     "ko": "그게 그렇게 정확하지 않아요. 그래서 우리가 과거의 데이터를 사용하면, 예측하는 데 내일의 결과를 예측하는 데, 그러면 아마도 그게 매개변수가 추정되는 것 없이 통합하지 않고 새로운 구성 요소를 경제에 반영하지 않고. 그래서 잘못된 예측을 할 수 있어요. 그래서 근본적인 한계가 있어요. 빅데이터의 또는 AI 모델의. 그래서 우리는 균형 잡힌 시각을 가져야 해요. 무엇을 하고 싶은지에 따라.",
+     "src": "gemini"
+    },
+    {
+     "t": 536,
+     "page": 2,
+     "en": "We have to focus on inference, versus prediction.",
+     "ko": "우리는 인과 관계에 집중해야 해요, 예측이 아니라.",
+     "src": "gemini"
+    },
+    {
+     "t": 544,
+     "page": 2,
+     "en": "With time series, you can need to check how how well the model behaves in terms of because we know what's going to happen in the we if after one period, we know like from the model, we can have a prediction and then we can actually check conditional on period T information, we're going to make a prediction based on the model and then in the next period, we observe what T plus one, so we can check how much our model predict well on the actual realization.",
+     "ko": "시계열 데이터에서는, 당신은 얼마나 잘 예측하는지 확인해야 해요. 예측 측면에서 왜냐하면 우리는 무슨 일이 일어날지 알고 있고, 만약 한 기간 후에, 우리가 알면 예를 들어 모델에서 우리는 예측할 수 있고, 그리고 우리는 실제로 확인해 볼 수 있어요, 조건부로 무엇에 따라 기간 T에 대한 정보로, 우리는 예측을 할 거예요, 모델을 기반으로 하고, 그 다음 기간에 우리는 무엇이 T+1에 일어나는지 관찰하고, 그래서 얼마나 우리 모델이 잘 맞는지 확인할 수 있어요. 실제 데이터에 대해 잘 예측하는지.",
+     "src": "gemini"
+    },
+    {
+     "t": 579,
+     "page": 2,
+     "en": "And this is the and we can do it for all T. Right? So the accuracy is summarized by the root mean squared forecast error. So it depends for each period, we can use the previous like um we can predict and then see how much the",
+     "ko": "그리고 이것은 바로 그리고 우리는 모든 T에 대해 할 수 있어요, 그렇죠? 그래서 정확도는 평균 제곱근 오차로 요약됩니다. 그래서 그것은 각 기간마다 다르고, 우리는 이전의 이전의 예를 들어 음 우리는 예측할 수 있고, 그런 다음 모델이 얼마나",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "en": "prediction is different from the data and then we the average of this square is called the root mean squared forecast error. So obviously if we better to have a lower value of RMSE. Okay? So this is the model of GDP and oil price. This one for case of GDP growth, only looking at the AR model. So you have other independent variable, we have only GDP and we we only focus on the auto correlation. And then this forecasting error is smaller if we have only one one one that one period variable. So when it comes to the prediction, AR one performs better than other complicated model, you know, for example. Um also we can check whether there is some outlier in the series if it is 2020 actually AR one with estimated on the last 10 years only, has a better prediction power. So we can experiment right? We can experiment whether you know, if you have a some suspicion that this event is unlikely, right? We can we can choose not to include that in the prediction and see how that changes the model, this method. So it's a practical Right? And your probability is that uh that was very confusing. It's nothing to do with the causality. It is just a correlation, but it stands that um so I actually the never use this in my research. I never seen any paper using this method this concept. It is a very uh old fashioned. Uh econometrics. Now, causality means what would happen if X changes Y. We are talking about the potential outcome changes. Right? So causality means that whatever you know, other than correlation, because there anything else that helps to predict the future value of G, okay? So that is Granger causality. So for example, Korean data, right? Now, and X Granger causes Y, that's supposed to say that completeness is a concept that X Granger causes Y if the past values of X help predict Y beyond what past values of Y already tells us. So we know that we know that time model has a strong autocorrelation, right? So what Granger causality means that like we can predict how GDP changes in the next period, right? We can predict based on the autocorrelation. And then on top of that, is there anything else like oil price that helps to predict tomorrow's GDP. Other than the GDP, okay? So this if that is the case, then X Granger causes Y, but it's just a you says that X helps to predict Y, it doesn't mean that X actually causes Y. So one extreme example is that if we look at the sales volume of Christmas card, Christmas card sales Granger causes Christmas. Because similarly, Christmas is a fortune. The the sales of Christmas card increases. Okay. Uh so we can be considered Christmas that the amount of Christmas card sales helps to predict when Christmas is exactly. But it has nothing to do with actual causal relationship, right? So I actually I'm not sure. I'm not sure if it will be used. in practice. So the kind of outdated concept. Um, this is a useful we are tempted to include many variables because we are always worried about omitted variable bias. But then the problem is that too many variables then we overfit. the model. So obviously our sphere, which is like how much the data can explain the and how much the model explains the data variation. Can you please add more more variables. So that means data is good because R square is high, but but I was prediction is not so good. So this is some trade because we model prediction we always we always better if we have more control variables. reading model like",
+   "ko": "예측이 다른지 확인할 수 있어요. 그리고 우리는 그 평균을 이 제곱의 평균은 제곱근이라고 불리는 평균 오차입니다. 그래서 당연히 우리가 더 나은 더 낮은 값을 가지는 것이 더 좋죠. 알겠죠? 그래서 이것은 바로 모델입니다. GDP의 그리고 유가의. 이것은 에 대한 것입니다. 한국의 GDP 성장률의 경우, 오직 AR 모델만 보고 있습니다. 그래서 다른 독립 변수가 있고, 우리는 오직 GDP만 있고 우리는 오직 자기 상관에만 집중합니다. 그리고 이 예측 오차는 우리가 더 적은 수의 변수를 가지고 있을 때 더 작습니다. 한 기간 변수입니다. 그래서 그것에 관해서는 예측에 있어서는, AR 1이 더 나은 성능을 보입니다. 다른 복잡한 모델보다, 예를 들어. 음 또한 우리는 확인할 수 있습니다. 어떤 이상 징후가 있는지 만약 그것이 2020년이라면 실제로 AR 1이 추정된 지난 10년 동안 만, 더 나은 예측력을 가지고 있습니다. 그래서 우리는 실험해 볼 수 있죠, 그렇죠? 우리는 실험할 수 있습니다. 과연 아시다시피, 만약 여러분이 어떤 의심이 든다면 이 사건이 일어날 것 같지 않다면, 그렇죠? 우리는 선택할 수 있습니다. 그것을 예측에 포함하지 않고 그것이 어떻게 변하는지 볼 수 있습니다, 이 방법은. 그래서 실용적인 것입니다. 그렇죠? 그리고 당신의 확률은 그겁니다. 어, 그건 매우 혼란스러웠어요. 그건 아무것도 아니에요. 인과관계와는 상관없어요. 그냥 상관관계일 뿐이지만, 음 그래서 저는 사실 그 절대 사용하지 않아요, 제 연구에서는요. 저는 한 번도 이걸 사용하는 논문을 본 적이 없어요. 이 방법은 매우 어, 구식이에요. 어, 계량경제학에서요. 이제, 인과관계란 만약 X가 Y를 변화시키면 어떻게 될지에 대한 이야기입니다. 잠재적 결과가 변하는 거죠. 그래서 인과관계란 무엇이 무엇이든 아시다시피, 다른 것들 외에 상관관계, 왜냐하면 다른 어떤 것이 있다면 예측에 도움이 되는 미래 가치에 대한 것, 알겠죠? 그래서 그게 그레인저 인과관계입니다. 예를 들어, 한국 데이터, 그렇죠? 이제, 그리고 X가 그레인저 인과관계가 Y에 미친다는 것은, 그건 말하자면 완전성이 개념이라는 것입니다. X가 그레인저 인과관계가 Y에 미친다는 것은 X의 과거 값이 Y를 예측하는 데 도움이 된다는 것입니다. Y의 과거 값이 이미 알려주는 것 외에 말이죠. 그래서 우리는 시계열이 강한 예측력을 가지고 있다는 것을 알죠, 그렇죠? 그래서 무엇이 그레인저 인과관계가 의미하는 것은 우리가 GDP가 어떻게 변하는지 예측할 수 있다는 것입니다, 다음 기간에, 그렇죠? 우리는 자기상관을 기반으로 예측할 수 있습니다. 그리고 그 위에, 다른 것이 있나요? 예를 들어 유가처럼 예측에 도움이 되는 내일의 GDP가 있나요? 그 외에 GDP가 있나요? 알겠죠? 그래서 이것은 만약 그렇다면 X가 그레인저 인과관계가 Y에 미친다는 것이지만, 그건 그냥 X가 예측에 도움이 된다는 것입니다, Y를, X가 실제로 Y를 유발한다는 뜻은 아닙니다. 그래서 한 가지 극단적인 예는 만약 우리가 판매량을 보면 크리스마스 카드의, 크리스마스 카드 판매량이 크리스마스 카드를 유발한다는 뜻입니다. 왜냐하면 마찬가지로, 크리스마스는 행운입니다. 판매량은 크리스마스 카드의 판매량이 증가합니다. 알겠죠. 어, 그래서 우리는 크리스마스가 그게 크리스마스 양이 크리스마스 카드 판매량이 예측에 도움이 된다는 것입니다, 언제 크리스마스인지 정확히. 하지만 그것은 인과관계와는 아무런 관련이 없어요, 그렇죠? 그래서 저는 사실 잘 모르겠어요. 그게 도움이 될지 잘 모르겠어요. 실제로요. 그래서 좀 구식인 개념이죠. 음, 이건 유용한 우리는 유혹을 받아요 많은 변수를 포함하고 싶어하죠. 왜냐하면 항상 누락된 변수 편향을 걱정하니까요. 하지만 문제는 그게 너무 많은 변수라는 거죠. 그러면 우리는 과적합하게 돼요. 모델을. 그래서 분명히 우리의 영역은, 예를 들어 데이터가 얼마나 설명할 수 있는지, 그리고 모델이 데이터 변동을 얼마나 설명하는지. 더 많은 변수를 추가해 주시겠어요? 그래서 그 말은 데이터가 좋다는 뜻이에요, 왜냐하면 R 제곱이 높지만, 하지만 저는 예측이 그렇게 좋지 않다고 생각해요. 그래서 이건 좀 트레이드오프예요. 왜냐하면 우리는 모델 예측을 항상 우리는 항상 더 많은 변수를 가지고 있으면 더 좋아요. 읽는 모델 같은 거요.",
+   "pdf": "",
+   "pdfPage": 3,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 601,
+     "page": 3,
+     "en": "prediction is different from the data and then we the average of this square is called the root mean squared forecast error. So obviously if we better to have a lower value of RMSE. Okay? So this is the model of GDP and oil price. This one for case of GDP growth, only looking at the AR model.",
+     "ko": "예측이 다른지 확인할 수 있어요. 그리고 우리는 그 평균을 이 제곱의 평균은 제곱근이라고 불리는 평균 오차입니다. 그래서 당연히 우리가 더 나은 더 낮은 값을 가지는 것이 더 좋죠. 알겠죠? 그래서 이것은 바로 모델입니다. GDP의 그리고 유가의. 이것은 에 대한 것입니다. 한국의 GDP 성장률의 경우, 오직 AR 모델만",
+     "src": "gemini"
+    },
+    {
+     "t": 630,
+     "page": 3,
+     "en": "So you have other independent variable, we have only GDP and we we only focus on the auto correlation. And then this forecasting error is smaller if we have only one one one that one period variable. So when it comes to the prediction, AR one performs better than other complicated model, you know, for example.",
+     "ko": "보고 있습니다. 그래서 다른 독립 변수가 있고, 우리는 오직 GDP만 있고 우리는 오직 자기 상관에만 집중합니다. 그리고 이 예측 오차는 우리가 더 적은 수의 변수를 가지고 있을 때 더 작습니다. 한 기간 변수입니다. 그래서 그것에 관해서는 예측에 있어서는, AR 1이 더 나은 성능을 보입니다. 다른 복잡한 모델보다, 예를 들어.",
+     "src": "gemini"
+    },
+    {
+     "t": 654,
+     "page": 3,
+     "en": "Um also we can check whether there is some outlier in the series if it is 2020 actually AR one with estimated on the last 10 years only, has a better prediction power. So we can experiment right? We can experiment whether you know, if you have a some suspicion that this event is unlikely, right? We can we can choose not to include that in the prediction and see how that changes the model, this method.",
+     "ko": "음 또한 우리는 확인할 수 있습니다. 어떤 이상 징후가 있는지 만약 그것이 2020년이라면 실제로 AR 1이 추정된 지난 10년 동안 만, 더 나은 예측력을 가지고 있습니다. 그래서 우리는 실험해 볼 수 있죠, 그렇죠? 우리는 실험할 수 있습니다. 과연 아시다시피, 만약 여러분이 어떤 의심이 든다면 이 사건이 일어날 것 같지 않다면, 그렇죠? 우리는 선택할 수 있습니다. 그것을 예측에 포함하지 않고 그것이 어떻게 변하는지 볼 수 있습니다, 이",
+     "src": "gemini"
+    },
+    {
+     "t": 687,
+     "page": 3,
+     "en": "So it's a practical Right? And your probability is that uh that was very confusing. It's nothing to do with the causality. It is just a correlation, but it stands that um so I actually the never use this in my research. I never seen any paper using this method this concept. It is a very uh old fashioned.",
+     "ko": "방법은. 그래서 실용적인 것입니다. 그렇죠? 그리고 당신의 확률은 그겁니다. 어, 그건 매우 혼란스러웠어요. 그건 아무것도 아니에요. 인과관계와는 상관없어요. 그냥 상관관계일 뿐이지만, 음 그래서 저는 사실 그 절대 사용하지 않아요, 제 연구에서는요. 저는 한 번도 이걸 사용하는 논문을 본 적이 없어요. 이 방법은 매우 어, 구식이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 715,
+     "page": 3,
+     "en": "Uh econometrics. Now, causality means what would happen if X changes Y. We are talking about the potential outcome changes. Right? So causality means that whatever you know, other than correlation, because there anything else that helps to predict the future value of G, okay? So that is Granger causality. So for example, Korean data, right?",
+     "ko": "어, 계량경제학에서요. 이제, 인과관계란 만약 X가 Y를 변화시키면 어떻게 될지에 대한 이야기입니다. 잠재적 결과가 변하는 거죠. 그래서 인과관계란 무엇이 무엇이든 아시다시피, 다른 것들 외에 상관관계, 왜냐하면 다른 어떤 것이 있다면 예측에 도움이 되는 미래 가치에 대한 것, 알겠죠? 그래서 그게 그레인저 인과관계입니다. 예를 들어, 한국 데이터, 그렇죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 742,
+     "page": 3,
+     "en": "Now, and X Granger causes Y, that's supposed to say that completeness is a concept that X Granger causes Y if the past values of X help predict Y beyond what past values of Y already tells us. So we know that we know that time model has a strong autocorrelation, right?",
+     "ko": "이제, 그리고 X가 그레인저 인과관계가 Y에 미친다는 것은, 그건 말하자면 완전성이 개념이라는 것입니다. X가 그레인저 인과관계가 Y에 미친다는 것은 X의 과거 값이 Y를 예측하는 데 도움이 된다는 것입니다. Y의 과거 값이 이미 알려주는 것 외에 말이죠. 그래서 우리는 시계열이 강한 예측력을 가지고 있다는 것을 알죠, 그렇죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 766,
+     "page": 3,
+     "en": "So what Granger causality means that like we can predict how GDP changes in the next period, right? We can predict based on the autocorrelation. And then on top of that, is there anything else like oil price that helps to predict tomorrow's GDP. Other than the GDP, okay? So this if that is the case, then X Granger causes Y, but it's just a you says that X helps to predict Y, it doesn't mean that X actually causes Y.",
+     "ko": "그래서 무엇이 그레인저 인과관계가 의미하는 것은 우리가 GDP가 어떻게 변하는지 예측할 수 있다는 것입니다, 다음 기간에, 그렇죠? 우리는 자기상관을 기반으로 예측할 수 있습니다. 그리고 그 위에, 다른 것이 있나요? 예를 들어 유가처럼 예측에 도움이 되는 내일의 GDP가 있나요? 그 외에 GDP가 있나요? 알겠죠? 그래서 이것은 만약 그렇다면 X가 그레인저 인과관계가 Y에 미친다는 것이지만, 그건 그냥 X가 예측에 도움이 된다는 것입니다, Y를, X가 실제로 Y를 유발한다는 뜻은 아닙니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 801,
+     "page": 3,
+     "en": "So one extreme example is that if we look at the sales volume of Christmas card, Christmas card sales Granger causes Christmas. Because similarly, Christmas is a fortune. The the sales of Christmas card increases. Okay. Uh so we can be considered Christmas that the amount of Christmas card sales helps to predict when Christmas is exactly.",
+     "ko": "그래서 한 가지 극단적인 예는 만약 우리가 판매량을 보면 크리스마스 카드의, 크리스마스 카드 판매량이 크리스마스 카드를 유발한다는 뜻입니다. 왜냐하면 마찬가지로, 크리스마스는 행운입니다. 판매량은 크리스마스 카드의 판매량이 증가합니다. 알겠죠. 어, 그래서 우리는 크리스마스가 그게 크리스마스 양이 크리스마스 카드 판매량이 예측에 도움이 된다는 것입니다, 언제 크리스마스인지 정확히.",
+     "src": "gemini"
+    },
+    {
+     "t": 831,
+     "page": 3,
+     "en": "But it has nothing to do with actual causal relationship, right? So I actually I'm not sure. I'm not sure if it will be used. in practice. So the kind of outdated concept. Um, this is a useful we are tempted to include many variables because we are always worried about omitted variable bias.",
+     "ko": "하지만 그것은 인과관계와는 아무런 관련이 없어요, 그렇죠? 그래서 저는 사실 잘 모르겠어요. 그게 도움이 될지 잘 모르겠어요. 실제로요. 그래서 좀 구식인 개념이죠. 음, 이건 유용한 우리는 유혹을 받아요 많은 변수를 포함하고 싶어하죠. 왜냐하면 항상 누락된 변수 편향을 걱정하니까요.",
+     "src": "gemini"
+    },
+    {
+     "t": 857,
+     "page": 3,
+     "en": "But then the problem is that too many variables then we overfit. the model. So obviously our sphere, which is like how much the data can explain the and how much the model explains the data variation. Can you please add more more variables. So that means data is good because R square is high, but but I was prediction is not so good. So this is some trade because we model prediction we always we always better if we have more control variables.",
+     "ko": "하지만 문제는 그게 너무 많은 변수라는 거죠. 그러면 우리는 과적합하게 돼요. 모델을. 그래서 분명히 우리의 영역은, 예를 들어 데이터가 얼마나 설명할 수 있는지, 그리고 모델이 데이터 변동을 얼마나 설명하는지. 더 많은 변수를 추가해 주시겠어요? 그래서 그 말은 데이터가 좋다는 뜻이에요, 왜냐하면 R 제곱이 높지만, 하지만 저는 예측이 그렇게 좋지 않다고 생각해요. 그래서 이건 좀 트레이드오프예요. 왜냐하면 우리는 모델 예측을 항상 우리는 항상 더 많은 변수를 가지고 있으면 더 좋아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 899,
+     "page": 3,
+     "en": "reading model like",
+     "ko": "읽는 모델 같은 거요.",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "en": "reading sample prediction is always better. So that's like construction and R square captures if we add more variables, then always we will increase how much our data can explain the variation in Y. But it does not mean that if we use our model to predict what's going to outside of our sample, it will not be precise. If we have too many variables, control variables. That's because each beta is estimated with error, right? So we have some error for each beta. If we have too many beta, so many errors, then it cannot predict well what's going to happen outside of our sample. So that's the reason why we have some tradeoff although you want to use as many variables as possible to increase sample prediction R square, it does not necessarily mean that our model will perform well So, let's talk about this. Okay? So, that's the reason why we have last one, right? Already introduced this concept. So you just need to understand the concept. Okay? I would be doing this part. So, last one is that. Instead of just minimizing, the sum of squared errors, you want to minimize the sum of the absolute value of coefficients. or different variables because if we have too many vectors, we just know the precision of the model outside of the sample, so we don't want to claim that all the variables in the in the in the estimation has meaningful. Many of them are just had some coefficient which is not statistically significant, right? Even we have so many data, only a few and I think it's very hard to have how to pick the meaningful coefficient. So last, try to pick the most salient relationship by penalizing if the beta is too high, it penalize. So this process adding this term help us to focus on like the force certain beta or Uh if we do this, uh We first many coefficient, exactly is still instead of having insignificant coefficient, so it's insignificant coefficient to be beta is still certain number, but we just realize it's not significant. Uh that's our approach in the OLS, right? But then once we have many variables, that is not good enough. Okay? Insignificant can rule out. The possibility that you know, still says that, you know, the you know, when we use the do the prediction, we use the estimated coefficient beta. So even though it is not statistically significant, we will use that number to predict. Okay? So, and in this we choose the most salient relationship. That's what I understand. Uh no large model is an auto regression Yes. So this AR one is auto auto regression, right? So I want to predict tomorrow's GDP based on today's GDP, right? Right? But the large language model is what's going to we reach, what is the next word? Based on the current word combination. So there are a lot more possibilities. And then a lot more coefficient, right? So how many words do we have? There's a millions of words out there. And then we need to predict which combination of words which word will come next. And then that can be done in the model But uh the idea is the same as AI. So we just predict which combination is likely to happen. likely to occur. Okay? And I just introduced this conceptually. And then you can take other classes, you know, there are some course that focus on the language model, econometrics with AI. Uh it's interesting. But uh it's a uh I will focus on more traditional econometrics. Okay? So AI is so good at",
+   "ko": "읽는 샘플 예측 은 항상 더 좋아요. 그래서 그건 건설과 같고 R 제곱은 더 많은 변수를 추가하면, 그러면 항상 우리는 얼마나 우리 데이터가 설명할 수 있는지 변동을 설명할 수 있는지 늘어납니다. 하지만 그렇다고 해서 우리가 모델을 사용한다고 해서 예측하는 것이 외부에서 어떻게 될지 알 수 있다는 뜻은 아니에요. 정확하지 않을 거예요. 만약 너무 많은 변수가 있다면, 통제 변수가. 그건 각 베타가 추정되기 때문에 오차가 발생하잖아요, 그렇죠? 그래서 각 베타에 대한 오차가 있어요. 만약 너무 많은 베타가 있다면, 너무 많은 오차가 있다면, 그러면 예측할 수 없어요. 외부에서 무슨 일이 일어날지 알 수 없어요. 그래서 그게 우리가 왜 어느 정도의 트레이드오프가 있는지에 대한 이유예요. 비록 여러분이 가능한 한 많은 변수를 사용해서 읽기 성능을 늘리고 싶어하지만 R 제곱은 그렇지 않아요. 그게 반드시 우리 모델이 잘 작동할 것이라는 자, 이 얘기를 해보죠. 그렇죠? 그래서 우리가 마지막 걸 가진 거잖아요, 그렇죠? 이미 이 개념을 소개했어요. 그래서 여러분은 그 개념만 이해하면 돼요. 그렇죠? 저는 이 부분을 할게요. 그래서 마지막은 그거예요. 대신에 그냥 최소화하는 대신, 합계가 제곱 오차의 합계가 아니라, 최소화하고 싶은 것은 합계입니다. 절대 값의 계수입니다. 또는 다른 변수들입니다. 왜냐하면 너무 많은 변수가 있으면, 우리는 그냥 알고 있어요. 모델의 정밀도를 외부에서 샘플링할 때, 그래서 우리는 원하지 않아요. 주장하고 싶지 않아요. 모든 변수가 그 안에 있는 그 안에 있는 추정치에 의미가 있다고 주장하고 싶지 않아요. 그 중 많은 것은 그냥 어떤 계수를 가지고 있는데, 그것은 통계적으로 유의미하지 않아요, 그렇죠? 우리가 너무 많은 데이터가 있어도, 오직 몇 개의 그리고 제 생각에는 그것을 갖는 것은 매우 어렵습니다. 어떻게 선택할지 의미 있는 계수를. 그래서 마지막으로, 시도해 보세요. 선택하려고 가장 두드러진 관계를 페널티를 부여함으로써 베타가 너무 높으면, 페널티를 부과합니다. 그래서 이것은 이 과정은 이 항을 추가하는 것이 우리가 집중하는 데 도움이 됩니다. 예를 들어, 특정 베타에 또는 어, 만약 우리가 이렇게 하면, 어 우리는 먼저 많은 계수를, 정확히 여전히 대신에 중요하지 않은 계수를 갖는 대신, 그래서 중요하지 않은 계수가 베타가 여전히 특정 숫자이지만, 우리는 그것이 통계적으로 유의미하지 않다는 것을 깨닫습니다. 그것이 OLS에서의 접근 방식이죠, 그렇죠? 하지만 일단 우리가 많은 변수를 가지고 있으면, 그것은 충분하지 않습니다. 그렇죠? 중요하지 않은 것은 배제할 수 있습니다. 가능성이, 여전히 말하길, 그 아시다시피, 우리가 매우 예측을 할 때 우리는 추정치를 사용합니다. 그래서 비록 통계적으로 유의미하지 않더라도 우리는 그 숫자를 사용하여 예측할 것입니다. 그렇죠? 그래서, 그리고 이 경우 우리는 가장 두드러진 관계를 선택합니다. 그게 제가 이해한 것입니다. 어, 아니요, 큰 모델은 자동 회귀 네. 그래서 이것은 AR 1은 자동 자동 회귀입니다, 그렇죠? 그래서 저는 내일의 GDP를 오늘의 GDP를 기반으로 예측하고 싶어요, 그렇죠? 하지만 대규모 언어 모델은 무엇이 우리가 도달할 것인지, 다음은 무엇인지입니다. 무엇을 기반으로 하는지입니다. 현재 단어를 기반으로요. 그래서 많은 가능성이 있습니다. 그리고 더 많은 계수가 있죠, 그렇죠? 그래서 얼마나 많은 단어가 있나요? 수백만 개의 단어가 있죠. 그리고 우리는 예측해야 합니다. 어떤 조합이 단어의 조합인지 어떤 단어가 다음에 올지 말이죠. 그리고 그게 될 수 있습니다. 그 모델에서 할 수 있습니다. 하지만 어 그 아이디어는 AI와 동일합니다. 그래서 우리는 예측할 뿐입니다. 어떤 것이 조합인지 어떤 것이 일어날지 말이죠. 어떤 것이 일어날지 말이죠. 알겠죠? 그리고 방금 이 개념을 소개했습니다. 그리고 당신은 다른 수업을 들을 수 있습니다. 아시다시피, 어떤 과정이 언어에 집중하는 언어 모델이 있습니다. AI를 활용한 계량경제학. 어, 흥미롭습니다. 하지만 어, 그건 저는 더 전통적인 계량경제학에 집중할 것입니다. 알겠죠? 그래서 AI는",
+   "pdf": "",
+   "pdfPage": 4,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 901,
+     "page": 4,
+     "en": "reading sample prediction is always better. So that's like construction and R square captures if we add more variables, then always we will increase how much our data can explain the variation in Y. But it does not mean that if we use our model to predict what's going to outside of our sample, it will not be precise.",
+     "ko": "읽는 샘플 예측 은 항상 더 좋아요. 그래서 그건 건설과 같고 R 제곱은 더 많은 변수를 추가하면, 그러면 항상 우리는 얼마나 우리 데이터가 설명할 수 있는지 변동을 설명할 수 있는지 늘어납니다. 하지만 그렇다고 해서 우리가 모델을 사용한다고 해서 예측하는 것이 외부에서 어떻게 될지 알 수 있다는 뜻은 아니에요. 정확하지 않을",
+     "src": "gemini"
+    },
+    {
+     "t": 928,
+     "page": 4,
+     "en": "If we have too many variables, control variables. That's because each beta is estimated with error, right? So we have some error for each beta. If we have too many beta, so many errors, then it cannot predict well what's going to happen outside of our sample. So that's the reason why we have some tradeoff although you want to use as many variables as possible to increase sample prediction R square, it does not necessarily mean that our model will perform well",
+     "ko": "거예요. 만약 너무 많은 변수가 있다면, 통제 변수가. 그건 각 베타가 추정되기 때문에 오차가 발생하잖아요, 그렇죠? 그래서 각 베타에 대한 오차가 있어요. 만약 너무 많은 베타가 있다면, 너무 많은 오차가 있다면, 그러면 예측할 수 없어요. 외부에서 무슨 일이 일어날지 알 수 없어요. 그래서 그게 우리가 왜 어느 정도의 트레이드오프가 있는지에 대한 이유예요. 비록 여러분이 가능한 한 많은 변수를 사용해서 읽기 성능을 늘리고 싶어하지만 R 제곱은 그렇지 않아요. 그게 반드시 우리 모델이 잘 작동할 것이라는",
+     "src": "gemini"
+    },
+    {
+     "t": 965,
+     "page": 4,
+     "en": "So, let's talk about this. Okay? So, that's the reason why we have last one, right? Already introduced this concept. So you just need to understand the concept. Okay? I would be doing this part. So, last one is that. Instead of just minimizing, the sum of squared errors, you want to minimize the sum of the absolute value of coefficients.",
+     "ko": "자, 이 얘기를 해보죠. 그렇죠? 그래서 우리가 마지막 걸 가진 거잖아요, 그렇죠? 이미 이 개념을 소개했어요. 그래서 여러분은 그 개념만 이해하면 돼요. 그렇죠? 저는 이 부분을 할게요. 그래서 마지막은 그거예요. 대신에 그냥 최소화하는 대신, 합계가 제곱 오차의 합계가 아니라, 최소화하고 싶은 것은 합계입니다. 절대 값의 계수입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 989,
+     "page": 4,
+     "en": "or different variables because if we have too many vectors, we just know the precision of the model outside of the sample, so we don't want to claim that all the variables in the in the in the estimation has meaningful. Many of them are just had some coefficient which is not statistically significant, right?",
+     "ko": "또는 다른 변수들입니다. 왜냐하면 너무 많은 변수가 있으면, 우리는 그냥 알고 있어요. 모델의 정밀도를 외부에서 샘플링할 때, 그래서 우리는 원하지 않아요. 주장하고 싶지 않아요. 모든 변수가 그 안에 있는 그 안에 있는 추정치에 의미가 있다고 주장하고 싶지 않아요. 그 중 많은 것은 그냥 어떤 계수를 가지고 있는데, 그것은 통계적으로 유의미하지 않아요,",
+     "src": "gemini"
+    },
+    {
+     "t": 1016,
+     "page": 4,
+     "en": "Even we have so many data, only a few and I think it's very hard to have how to pick the meaningful coefficient. So last, try to pick the most salient relationship by penalizing if the beta is too high, it penalize. So this process adding this term help us to focus on like the force certain beta or Uh if we do this, uh",
+     "ko": "그렇죠? 우리가 너무 많은 데이터가 있어도, 오직 몇 개의 그리고 제 생각에는 그것을 갖는 것은 매우 어렵습니다. 어떻게 선택할지 의미 있는 계수를. 그래서 마지막으로, 시도해 보세요. 선택하려고 가장 두드러진 관계를 페널티를 부여함으로써 베타가 너무 높으면, 페널티를 부과합니다. 그래서 이것은 이 과정은 이 항을 추가하는 것이 우리가 집중하는 데 도움이 됩니다. 예를 들어, 특정 베타에 또는 어, 만약 우리가 이렇게 하면, 어",
+     "src": "gemini"
+    },
+    {
+     "t": 1055,
+     "page": 4,
+     "en": "We first many coefficient, exactly is still instead of having insignificant coefficient, so it's insignificant coefficient to be beta is still certain number, but we just realize it's not significant. Uh that's our approach in the OLS, right? But then once we have many variables, that is not good enough. Okay?",
+     "ko": "우리는 먼저 많은 계수를, 정확히 여전히 대신에 중요하지 않은 계수를 갖는 대신, 그래서 중요하지 않은 계수가 베타가 여전히 특정 숫자이지만, 우리는 그것이 통계적으로 유의미하지 않다는 것을 깨닫습니다. 그것이 OLS에서의 접근 방식이죠, 그렇죠? 하지만 일단 우리가 많은 변수를 가지고 있으면, 그것은 충분하지 않습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1081,
+     "page": 4,
+     "en": "Insignificant can rule out. The possibility that you know, still says that, you know, the you know, when we use the do the prediction, we use the estimated coefficient beta. So even though it is not statistically significant, we will use that number to predict.",
+     "ko": "그렇죠? 중요하지 않은 것은 배제할 수 있습니다. 가능성이, 여전히 말하길, 그 아시다시피, 우리가 매우 예측을 할 때 우리는 추정치를 사용합니다. 그래서 비록 통계적으로 유의미하지 않더라도 우리는 그 숫자를 사용하여 예측할",
+     "src": "gemini"
+    },
+    {
+     "t": 1097,
+     "page": 4,
+     "en": "Okay? So, and in this we choose the most salient relationship. That's what I understand. Uh no large model is an auto regression Yes. So this AR one is auto auto regression, right? So I want to predict tomorrow's GDP based on today's GDP, right? Right? But the large language model is what's going to we reach, what is the next word?",
+     "ko": "것입니다. 그렇죠? 그래서, 그리고 이 경우 우리는 가장 두드러진 관계를 선택합니다. 그게 제가 이해한 것입니다. 어, 아니요, 큰 모델은 자동 회귀 네. 그래서 이것은 AR 1은 자동 자동 회귀입니다, 그렇죠? 그래서 저는 내일의 GDP를 오늘의 GDP를 기반으로 예측하고 싶어요, 그렇죠? 하지만 대규모 언어 모델은 무엇이 우리가 도달할 것인지, 다음은 무엇인지입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1132,
+     "page": 4,
+     "en": "Based on the current word combination. So there are a lot more possibilities. And then a lot more coefficient, right? So how many words do we have? There's a millions of words out there. And then we need to predict which combination of words which word will come next.",
+     "ko": "무엇을 기반으로 하는지입니다. 현재 단어를 기반으로요. 그래서 많은 가능성이 있습니다. 그리고 더 많은 계수가 있죠, 그렇죠? 그래서 얼마나 많은 단어가 있나요? 수백만 개의 단어가 있죠. 그리고 우리는 예측해야 합니다. 어떤 조합이 단어의 조합인지 어떤 단어가 다음에 올지 말이죠.",
+     "src": "gemini"
+    },
+    {
+     "t": 1154,
+     "page": 4,
+     "en": "And then that can be done in the model But uh the idea is the same as AI. So we just predict which combination is likely to happen. likely to occur. Okay?",
+     "ko": "그리고 그게 될 수 있습니다. 그 모델에서 할 수 있습니다. 하지만 어 그 아이디어는 AI와 동일합니다. 그래서 우리는 예측할 뿐입니다. 어떤 것이 조합인지 어떤 것이 일어날지 말이죠. 어떤 것이 일어날지 말이죠. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1174,
+     "page": 4,
+     "en": "And I just introduced this conceptually. And then you can take other classes, you know, there are some course that focus on the language model, econometrics with AI. Uh it's interesting. But uh it's a uh I will focus on more traditional econometrics. Okay?",
+     "ko": "그리고 방금 이 개념을 소개했습니다. 그리고 당신은 다른 수업을 들을 수 있습니다. 아시다시피, 어떤 과정이 언어에 집중하는 언어 모델이 있습니다. AI를 활용한 계량경제학. 어, 흥미롭습니다. 하지만 어, 그건 저는 더 전통적인 계량경제학에 집중할 것입니다. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1200,
+     "page": 4,
+     "en": "So AI is so good at",
+     "ko": "그래서 AI는",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "en": "forecasting because time series is good at time series is particularly good at prediction. And with the more control variables, this medium model prediction is meeting some prediction becomes very good. Okay? But the thing is that it's a vulnerable to the structural change. And then say, okay, and then we report that even though we have AI, it if we estimate the parameters by using previous history, and then today we have a big shock in the process. Finance crisis or so the big change in the tax policy. And then whatever AI learned based on the previous data, may not be valid. After this shock. So that is the big uh weakness. Uh learning with AI, because because we don't know structure, we don't have how to interpret. with prediction, and then how to isolate what is caused by this or what is done by X. If there is a change in the system, then the previous learning is not valid anymore. Okay? So that's what I want to say that's why why traditional econometrics and traditional econometrics have also that. Now to uh how to predict the or relevant outcome when the system has a complicated relationship. I will introduce that concept soon. Okay? Now the macroeconomic model or the later economies are more sophisticated model. has some strength in terms of to characterize or the relationship, suppose people have variables. And then it's not the correlation is based on the economics. optimize situation. It clearly those principles are used to understand the parameters of our economics, the the deep parameters including three and the markup in the market you know, is central to competition in the market and then friction in the market. We estimate those deep parameters. Instead of the correlation, once we understand the deep parameter, then the optimization process characterize the decision made by consumers from government systematically, so it is easy for us to aggregate those decisions and predict, you know, what the predictor was going to happen when things happen. things change. And this is very fascinating part of economics. So we can comprehend what AI can do, like AI is very good at reading sample prediction. It is not so good at out of sample prediction. Economic model, how about to go beyond the prediction. Based on that, rationality principle based on the market clearly and those concepts have to move beyond the prediction. Okay? And so I need to give them much credit to AI economic model is very useful by the way, it's very useful. But because we are we are learning econometrics. I want to say more about the comparative quantitative econometrics. econometrics. That would move on to another traditional econometric model, which is binary outcome. And this predicts So we mainly many times why variable is dummy variable. And many times the dummy variable enter the college or not. And the day work or not, or whether, you know, it's more likely um related to discrete choice. Okay? And it really is a discrete choice. You have to think about um what does a linear model imply? And so I would I would walk through what I mean. So many outcomes in economics are yes to or no. And I'm going to focus on one particular example, uh um lending. They've like different differences in the uh borrowing opportunity between black and white. in the US. That's going to be my example. But whether the female work or not is also determined by",
+   "ko": "예측을 아주 잘하는데, 시계열이 시계열이 특히 잘하기 때문입니다. 그리고 더 많은 통제 변수가 있으면, 이것은 중간 모델이 예측하는 것이 충족되고 어떤 예측이 되는 것입니다. 아주 잘. 알겠죠? 하지만 문제는 그것이 취약하다는 것입니다. 구조적 변화에. 그리고 나서, 알겠죠, 그리고 나서 우리는 보고합니다. 비록 우리가 AI를 가지고 있지만, 그것은 만약 우리가 추정한다면 그 매개변수를 사용하여 이전의 역사적 데이터를, 그리고 나서 오늘 우리는 큰 충격을 받았습니다. 그 과정에서. 금융은 위기나 큰 변화가 있으면 세금 정책에 큰 변화가 있습니다. 그리고 어쨌든 AI가 학습한 것은 이전의 데이터를 기반으로 하기 때문에 유효하지 않을 수 있습니다. 이 충격 이후에. 그래서 그것이 큰 어, 약점입니다. 어, AI로 학습하는 것은, 왜냐하면 우리는 구조를 모르기 때문에, 우리는 어떻게 해석해야 할지 모릅니다. 예측을 통해서, 그리고 나서 어떻게 격리해야 할지, 무엇이 무엇에 의해 발생했는지, 또는 무엇에 의해 행해졌는지. 만약 구조적 변화가 있다면 시스템에, 그러면 이전의 학습은 유효하지 않고 더 이상은. 알겠죠? 그래서 그게 제가 말씀드리고 싶은 것은 그래서 왜 전통적인 계량경제학이 그리고 전통적인 계량경제학이 또한 그것을 가지고 있습니다. 이제 어떻게 어, 어떻게 예측할지 그 결과를 또는 관련 결과를 시스템이 매우 복잡한 관계를 가질 때. 저는 그 개념을 소개할 것입니다. 알겠죠? 이제 거시경제 모델이나 후기 경제는 더 정교합니다. 더 정교한 모델은 어떤 강점이 있습니다. 즉, 특성을 파악하거나 관계를 파악하는 데 있어서, 사람들이 변수를 가지고 있다고 가정해 봅시다. 그리고 상관관계가 경제학에 기반을 두고 최적화하는 것입니다. 그것은 분명히 그 원칙들이 사용된다는 것입니다. 이해하기 위해서요. 그 매개변수들이 우리 경제의 매개변수들, 그 심층 매개변수들을 포함해서 세 가지 그리고 마크업이 시장에서 아시다시피, 경쟁의 핵심입니다. 시장에서의 경쟁과 시장의 마찰에 대한 것입니다. 우리는 그 심층 매개변수들을 추정합니다. 대신에 상관관계가 아니라, 일단 우리가 심층 매개변수를 이해하면, 그 다음에는 최적화 과정이 그 결정을 특징짓습니다. 소비자가 내린 결정은 정부로부터 시스템에 체계적으로, 그래서 우리가 집계하기 쉽습니다. 그 결정들을 그리고 예측하는 것이죠, 아시다시피, 예측 변수가 어떻게 될지 상황이 발생했을 때 예측하는 것입니다. 그리고 이것은 매우 흥미롭습니다. 경제학의 한 부분입니다. 그래서 우리는 AI가 무엇을 할 수 있는지, 예를 들어 AI는 샘플 예측을 잘합니다. 하지만 샘플 외 예측은 잘하지 못합니다. 경제 모델은, 어떻게 하면 샘플을 넘어설 수 있을까요? 그것을 바탕으로 하면, 합리성 원칙에 기반하여 시장은 분명히 그리고 그러한 개념들은 그 이상으로 나아가야 합니다. 예측을 넘어서요. 알겠죠? 그리고 그래서 저는 그들에게 많은 신용을 주어야 합니다. 경제학적 모델은 매우 유용합니다. 그런데, 매우 유용합니다. 하지만 우리는 우리가 배우고 있기 때문에 계량 경제학을 배우고 있습니다. 저는 더 말씀드리고 싶습니다. 비교 정량적 계량 경제학에 대해서요. 그건 다음으로 넘어가서 또 다른 전통적인 계량 경제학 모델인데, 이진 결과입니다. 그리고 이것은 예측합니다. 그래서 우리는 주로 여러 번 왜 변수가 인지 더미 변수인지에 대해서입니다. 그리고 많은 경우에 더미 변수는 대학에 들어가든 아니든. 그리고 그날 일하는 건지 아닌지, 아니면 뭐, 아시다시피 그게 더 그럴 가능성이 높다거나 관련이 있다거나 하는 건 이산적인 선택과 관련이 있죠. 알겠죠? 그리고 정말 이산적인 선택이에요. 당신은 생각해 봐야 해요. 음, 무엇이 선형 모델을 의미하는지 말이죠? 그래서 저는 이걸 설명해 드릴게요. 무슨 뜻인지. 그래서 경제학의 많은 결과는 예 아니면 아니오예요. 그리고 저는 한 가지에 집중할 거예요, 바로 어, 음 대출이요. 그들은 마치 다른 차이점이 있어요. 어, 대출 기회에 대한 차이점이요. 흑인과 백인 사이의 미국에서요. 그게 제 예시가 될 거예요. 하지만 여성이 일하는지 아닌지는 또한 결정돼요.",
+   "pdf": "",
+   "pdfPage": 5,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1200,
+     "page": 5,
+     "en": "forecasting because time series is good at time series is particularly good at prediction. And with the more control variables, this medium model prediction is meeting some prediction becomes very good. Okay? But the thing is that it's a vulnerable to the",
+     "ko": "예측을 아주 잘하는데, 시계열이 시계열이 특히 잘하기 때문입니다. 그리고 더 많은 통제 변수가 있으면, 이것은 중간 모델이 예측하는 것이 충족되고 어떤 예측이 되는 것입니다. 아주 잘. 알겠죠? 하지만 문제는 그것이 취약하다는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1224,
+     "page": 5,
+     "en": "structural change.",
+     "ko": "구조적 변화에.",
+     "src": "gemini"
+    },
+    {
+     "t": 1227,
+     "page": 5,
+     "en": "And then say, okay, and then we report that even though we have AI, it if we estimate the parameters by using previous history, and then today we have a big shock in the process. Finance crisis or so the big change in the tax policy. And then whatever AI learned based on the previous data, may not be valid.",
+     "ko": "그리고 나서, 알겠죠, 그리고 나서 우리는 보고합니다. 비록 우리가 AI를 가지고 있지만, 그것은 만약 우리가 추정한다면 그 매개변수를 사용하여 이전의 역사적 데이터를, 그리고 나서 오늘 우리는 큰 충격을 받았습니다. 그 과정에서. 금융은 위기나 큰 변화가 있으면 세금 정책에 큰 변화가 있습니다. 그리고 어쨌든 AI가 학습한 것은 이전의 데이터를 기반으로 하기 때문에 유효하지",
+     "src": "gemini"
+    },
+    {
+     "t": 1256,
+     "page": 5,
+     "en": "After this shock. So that is the big uh weakness. Uh learning with AI, because because we don't know structure, we don't have how to interpret. with prediction, and then how to isolate what is caused by this or what is done by X. If there is a change in the system, then the previous learning is not valid anymore.",
+     "ko": "않을 수 있습니다. 이 충격 이후에. 그래서 그것이 큰 어, 약점입니다. 어, AI로 학습하는 것은, 왜냐하면 우리는 구조를 모르기 때문에, 우리는 어떻게 해석해야 할지 모릅니다. 예측을 통해서, 그리고 나서 어떻게 격리해야 할지, 무엇이 무엇에 의해 발생했는지, 또는 무엇에 의해 행해졌는지. 만약 구조적 변화가 있다면 시스템에, 그러면 이전의 학습은 유효하지 않고 더 이상은.",
+     "src": "gemini"
+    },
+    {
+     "t": 1284,
+     "page": 5,
+     "en": "Okay? So that's what I want to say that's why why traditional econometrics and traditional econometrics have also that. Now to uh how to predict the or relevant outcome when the system has a complicated relationship. I will introduce that concept soon. Okay? Now the macroeconomic model or the later economies are more sophisticated model.",
+     "ko": "알겠죠? 그래서 그게 제가 말씀드리고 싶은 것은 그래서 왜 전통적인 계량경제학이 그리고 전통적인 계량경제학이 또한 그것을 가지고 있습니다. 이제 어떻게 어, 어떻게 예측할지 그 결과를 또는 관련 결과를 시스템이 매우 복잡한 관계를 가질 때. 저는 그 개념을 소개할 것입니다. 알겠죠? 이제 거시경제 모델이나 후기 경제는 더 정교합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1318,
+     "page": 5,
+     "en": "has some strength in terms of to characterize or the relationship, suppose people have variables. And then it's not the correlation is based on the economics. optimize situation. It clearly those principles are used to understand the parameters of our economics, the the deep parameters including three and the markup in the market you know, is central to competition in the market and then friction in the market. We estimate those deep parameters.",
+     "ko": "더 정교한 모델은 어떤 강점이 있습니다. 즉, 특성을 파악하거나 관계를 파악하는 데 있어서, 사람들이 변수를 가지고 있다고 가정해 봅시다. 그리고 상관관계가 경제학에 기반을 두고 최적화하는 것입니다. 그것은 분명히 그 원칙들이 사용된다는 것입니다. 이해하기 위해서요. 그 매개변수들이 우리 경제의 매개변수들, 그 심층 매개변수들을 포함해서 세 가지 그리고 마크업이 시장에서 아시다시피, 경쟁의 핵심입니다. 시장에서의 경쟁과 시장의 마찰에 대한 것입니다. 우리는 그 심층 매개변수들을 추정합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1354,
+     "page": 5,
+     "en": "Instead of the correlation, once we understand the deep parameter, then the optimization process characterize the decision made by consumers from government systematically, so it is easy for us to aggregate those decisions and predict, you know, what the predictor was going to happen when things happen.",
+     "ko": "대신에 상관관계가 아니라, 일단 우리가 심층 매개변수를 이해하면, 그 다음에는 최적화 과정이 그 결정을 특징짓습니다. 소비자가 내린 결정은 정부로부터 시스템에 체계적으로, 그래서 우리가 집계하기 쉽습니다. 그 결정들을 그리고 예측하는 것이죠, 아시다시피, 예측 변수가 어떻게 될지 상황이 발생했을 때",
+     "src": "gemini"
+    },
+    {
+     "t": 1378,
+     "page": 5,
+     "en": "things change. And this is very fascinating part of economics. So we can comprehend what AI can do, like AI is very good at reading sample prediction. It is not so good at out of sample prediction. Economic model, how about to go beyond the prediction. Based on that, rationality principle based on the market clearly and those concepts have to move beyond the prediction.",
+     "ko": "예측하는 것입니다. 그리고 이것은 매우 흥미롭습니다. 경제학의 한 부분입니다. 그래서 우리는 AI가 무엇을 할 수 있는지, 예를 들어 AI는 샘플 예측을 잘합니다. 하지만 샘플 외 예측은 잘하지 못합니다. 경제 모델은, 어떻게 하면 샘플을 넘어설 수 있을까요? 그것을 바탕으로 하면, 합리성 원칙에 기반하여 시장은 분명히 그리고 그러한 개념들은 그 이상으로 나아가야 합니다. 예측을 넘어서요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1406,
+     "page": 5,
+     "en": "Okay? And so I need to give them much credit to AI economic model is very useful by the way, it's very useful. But because we are we are learning econometrics. I want to say more about the comparative quantitative econometrics. econometrics. That would move on to another traditional econometric model, which is binary outcome.",
+     "ko": "알겠죠? 그리고 그래서 저는 그들에게 많은 신용을 주어야 합니다. 경제학적 모델은 매우 유용합니다. 그런데, 매우 유용합니다. 하지만 우리는 우리가 배우고 있기 때문에 계량 경제학을 배우고 있습니다. 저는 더 말씀드리고 싶습니다. 비교 정량적 계량 경제학에 대해서요. 그건 다음으로 넘어가서 또 다른 전통적인 계량 경제학 모델인데, 이진 결과입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1432,
+     "page": 5,
+     "en": "And this predicts So we mainly many times why variable is dummy variable. And many times the dummy variable",
+     "ko": "그리고 이것은 예측합니다. 그래서 우리는 주로 여러 번 왜 변수가 인지 더미 변수인지에 대해서입니다. 그리고 많은 경우에 더미 변수는",
+     "src": "gemini"
+    },
+    {
+     "t": 1445,
+     "page": 5,
+     "en": "enter the college or not. And the day work or not, or whether, you know, it's more likely um related to discrete choice. Okay? And it really is a discrete choice. You have to think about um what does a linear model imply? And so I would I would walk through what I mean.",
+     "ko": "대학에 들어가든 아니든. 그리고 그날 일하는 건지 아닌지, 아니면 뭐, 아시다시피 그게 더 그럴 가능성이 높다거나 관련이 있다거나 하는 건 이산적인 선택과 관련이 있죠. 알겠죠? 그리고 정말 이산적인 선택이에요. 당신은 생각해 봐야 해요. 음, 무엇이 선형 모델을 의미하는지 말이죠? 그래서 저는 이걸 설명해 드릴게요. 무슨 뜻인지.",
+     "src": "gemini"
+    },
+    {
+     "t": 1471,
+     "page": 5,
+     "en": "So many outcomes in economics are yes to or no. And I'm going to focus on one particular example, uh um lending. They've like different differences in the uh borrowing opportunity between black and white. in the US. That's going to be my example. But whether the female work or not is also determined by",
+     "ko": "그래서 경제학의 많은 결과는 예 아니면 아니오예요. 그리고 저는 한 가지에 집중할 거예요, 바로 어, 음 대출이요. 그들은 마치 다른 차이점이 있어요. 어, 대출 기회에 대한 차이점이요. 흑인과 백인 사이의 미국에서요. 그게 제 예시가 될 거예요. 하지만 여성이 일하는지 아닌지는 또한 결정돼요.",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "en": "uh whether they have a child or not, also determined by many other outcomes in the This is to show how how to model a binary outcome. Okay? So we want to we want to understand I I I want to clarify still what is model is widely used even with a binary outcome, but I I want you to understand that how much the prediction will change if we use alternative model. And the alternative model has two approach. probit model and logit model. And and then um Let's let's talk about this one. So if we are looking at the dummy variable, let's say that why one or and then what is what this expectation means. We have a 60% level. Out of 100, 60 choose one. And 42 choose zero. If we take it average, what do we have in that example? Let's say 60. Number of individuals who choose one is 60 and 40. And if we take the average, of the Y outcome, then Now, you can say that 60 has outcome one, and 40 have zero. That is the definition of expectation, right? And that we have 100 individuals. Then mean is 0.6. So if we have a dummy variable, then the expected value of Y in the sample refers to how many individuals have a proportion of individuals choose one. In a share of individuals who choose one. So if we look at the labor force participation, the average outcome that implication is that it's the what is the label participation rate. If we look at college graduation, we can we can the expected value is the probability of graduating. or probability of not dropping out. So, what proportion of people who have a college education so the the average value is the proportion. Right? Now, in our in our example, we will look at mortgage debt and income. So this is an interesting So on the whole mortgage disclosure act, US lenders must report every mortgage application and whether it was approved. The data for most of show that black and Hispanic applicants like minority were denied far more often than white applicants. And that data minority groups seems to have less opportunity. But if we want to bring up the issue that there is discrimination, we have to prove it. So how to prove it? You know, that people like bankers say that, oh, the reason why they have a different approval rate is because they have a different credit history. So I can't explain why the denial probability is a bit but it can't be explained that, you know, it is less uh controversial right? But if there's a not large difference after controlling for many relevant components, then we can stop. Think about potential discrimination. So does it make sense? So this is an example that you know, the motivation is that minority has a higher denial probability than majority. Like in terms of race, and then we want to check to what extent that disparity can be explained by observable differences. We can use this and in the context of gender discrimination as well, people want to prove that discrimination in the labor market and talking about and because in some sectors there is so like the the sex ratio is very biased. But if you see, you know, occupation, if you look at the occupation, especially AI related occupation, we know that uh it's a very male dominant occupation nowadays. Um originally state, with evidence, it is it is an evidence of discrimination. We need to further investigation. For instance, that can be explained by observable characteristics. There are major or preferences if we can explain those factors,",
+   "ko": "어, 그들이 아이가 있는지 아닌지, 또한 결정돼요. 다른 많은 결과에 의해. 이것은 어떻게 이진 선택을 모델링하는지 보여주기 위한 거예요. 알겠죠? 그래서 우리는 무엇을 이해하고 싶은지 명확히 하고 싶어요. 아직 무엇이 널리 사용되는 모델인지, 심지어 이진 결과에서도 말이죠. 하지만 저는 여러분이 이해하길 바라요. 얼마나 예측이 변할지, 만약 우리가 다른 모델을 사용한다면. 그리고 대안 모델은 가지고 있어요. 두 가지 접근 방식이요. 프로빗 모델과 로짓 모델이요. 그리고 그런 다음 음, 자, 이것에 대해 이야기해 봅시다. 그래서 만약 우리가 더미 변수를 보고 있다면, 예를 들어 왜 하나가 또는 그리고 무엇이 무엇인지 이 기대값이 무엇을 의미하는지. 우리는 가지고 있어요. 60%의 수준을요. 100명 중 60명은 선택해요. 하나를. 그리고 42명은 0을 선택해요. 평균을 내면, 그 경우에 무엇이 남나요? 자, 예를 들어 60이라고 해보죠. 개인의 수는 60명이고 40명이에요. 그리고 평균을 내면, Y 결과의 평균은 그러면 자, 이렇게 말할 수 있어요. 60 명은 결과가 1이고, 40명은 결과가 0이에요. 그게 정의예요. 기대값의 정의죠, 그렇죠? 그리고 우리는 100명 중 100명이 있어요. 그러면 평균은 0.6이에요. 그래서 만약 우리가 더미 변수를 가지고 있다면, 기대값은 Y의 표본에서 는 것을 의미해요. 얼마나 많은 개인이 비율을 가지고 있는지, 즉 하나를 선택하는지. 어떤 비율의 개인이 하나를 선택하는지. 그래서 만약 우리가 레이블을 노동력 참여를 보면, 그 평균은 결과는 그게 의미하는 바는 그게 레이블이 참여라는 것입니다. 만약 우리가 대학을 보면 졸업, 우리는 우리는 기대값이 그게 확률입니다. 졸업할 확률. 또는 중퇴하지 않을 확률. 그래서, 몇 퍼센트의 대학 학위를 가진 사람이 그래서 평균값은 그 비율입니다. 그렇죠? 자, 우리 예시에서 우리는 모기지 부채와 소득을 살펴볼 것입니다. 그래서 이건 흥미로운 그래서 전체적으로 모기지 공시법에 따르면 미국 대출 기관은 모든 모기지 신청을 보고해야 하며, 승인 여부도 보고해야 합니다. 그 데이터는 대부분의 보여주는데, 흑인과 히스패닉 지원자가 소수자처럼 거절당할 확률이 훨씬 높았습니다. 그리고 그 데이터는 소수자 그룹이 가지고 있는 것 처럼 보입니다. 하지만 우리가 이 문제를 제기하고 싶다면, 차별이 있다는 것을 증명해야 합니다. 그럼 어떻게 증명할까요? 사람들이 은행원처럼 말하길, 오, 그 이유가 그들이 다른 승인 비율을 가진 것은 그들이 다른 신용 기록을 가지고 있기 때문입니다. 그래서 저는 왜 거절 확률이 좀 다른지 설명할 수 없지만, 그것은 설명될 수 없어요, 그게 덜 어 논란의 여지가 없죠, 그렇죠? 하지만 만약 그렇지 않다면 큰 차이가 없다면 통제한 후에도 많은 관련 변수를 고려한 후에도 그러면 멈출 수 있습니다. 생각해 보세요. 잠재적인 차별에 대해. 그래서 이해가 되시나요? 그래서 이것은 아시다시피, 동기는 소수자가 더 높은 거절 확률을 가지고 있다는 것입니다. 다수자보다. 예를 들어 인종 면에서, 그리고 나서 우리는 어느 정도까지 그 격차가 설명될 수 있는지 확인하고 싶습니다. 관찰 가능한 차이로요. 우리는 이것을 사용할 수 있고, 그리고 일반적인 성별 차별의 맥락에서도, 사람들은 차별이 존재한다는 것을 노동 시장에서 증명하고 싶어하고, 왜냐하면 어떤 분야에서는 그래서 성별 비율이 매우 편향되어 있어. 하지만 아시다시피, 직업은, 만약 직업을 보면, 특히 AI 관련 직업을 보면, 우리는 알 수 있습니다. 어, 그것은 매우 남성 중심적인 직업입니다. 음, 원래는 상태가, 증거를 보면, 그것은 그것은 차별의 증거입니다. 우리는 더 많은 조사가 필요합니다. 예를 들어, 그것은 관찰 가능한 특성으로 설명될 수 있습니다. 주요 또는 선호도가 있다면 설명할 수 있습니다. 그런 요인들을,",
+   "pdf": "",
+   "pdfPage": 6,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1501,
+     "page": 6,
+     "en": "uh whether they have a child or not, also determined by many other outcomes in the This is to show how how to model a binary outcome. Okay? So we want to we want to understand I I I want to clarify still what is model is widely used even with a binary outcome, but I I want you to understand that how much the prediction will change if we use alternative model. And the alternative model has two approach.",
+     "ko": "어, 그들이 아이가 있는지 아닌지, 또한 결정돼요. 다른 많은 결과에 의해. 이것은 어떻게 이진 선택을 모델링하는지 보여주기 위한 거예요. 알겠죠? 그래서 우리는 무엇을 이해하고 싶은지 명확히 하고 싶어요. 아직 무엇이 널리 사용되는 모델인지, 심지어 이진 결과에서도 말이죠. 하지만 저는 여러분이 이해하길 바라요. 얼마나 예측이 변할지, 만약 우리가 다른 모델을 사용한다면. 그리고 대안 모델은 가지고 있어요. 두 가지 접근 방식이요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1534,
+     "page": 6,
+     "en": "probit model and logit model. And and then um Let's let's talk about this one.",
+     "ko": "프로빗 모델과 로짓 모델이요. 그리고 그런 다음 음, 자, 이것에 대해 이야기해 봅시다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1548,
+     "page": 6,
+     "en": "So if we are looking at the dummy variable, let's say that why one or and then what is what this expectation means. We have a 60% level. Out of 100, 60 choose one. And 42 choose zero. If we take it average, what do we have in that example?",
+     "ko": "그래서 만약 우리가 더미 변수를 보고 있다면, 예를 들어 왜 하나가 또는 그리고 무엇이 무엇인지 이 기대값이 무엇을 의미하는지. 우리는 가지고 있어요. 60%의 수준을요. 100명 중 60명은 선택해요. 하나를. 그리고 42명은 0을 선택해요. 평균을 내면, 그 경우에 무엇이 남나요?",
+     "src": "gemini"
+    },
+    {
+     "t": 1578,
+     "page": 6,
+     "en": "Let's say 60. Number of individuals who choose one is 60 and 40. And if we take the average, of the Y outcome, then",
+     "ko": "자, 예를 들어 60이라고 해보죠. 개인의 수는 60명이고 40명이에요. 그리고 평균을 내면, Y 결과의 평균은 그러면",
+     "src": "gemini"
+    },
+    {
+     "t": 1593,
+     "page": 6,
+     "en": "Now, you can say that 60 has outcome one, and 40 have zero. That is the definition of expectation, right? And that we have 100 individuals. Then mean is 0.6. So if we have a dummy variable, then the expected value of Y in the sample refers to how many individuals have a proportion of individuals choose one.",
+     "ko": "자, 이렇게 말할 수 있어요. 60 명은 결과가 1이고, 40명은 결과가 0이에요. 그게 정의예요. 기대값의 정의죠, 그렇죠? 그리고 우리는 100명 중 100명이 있어요. 그러면 평균은 0.6이에요. 그래서 만약 우리가 더미 변수를 가지고 있다면, 기대값은 Y의 표본에서 는 것을 의미해요. 얼마나 많은 개인이 비율을 가지고 있는지, 즉 하나를 선택하는지.",
+     "src": "gemini"
+    },
+    {
+     "t": 1623,
+     "page": 6,
+     "en": "In a share of individuals who choose one. So if we look at the labor force participation, the average outcome that implication is that it's the what is the label participation rate. If we look at college graduation, we can we can the expected value is the probability of graduating.",
+     "ko": "어떤 비율의 개인이 하나를 선택하는지. 그래서 만약 우리가 레이블을 노동력 참여를 보면, 그 평균은 결과는 그게 의미하는 바는 그게 레이블이 참여라는 것입니다. 만약 우리가 대학을 보면 졸업, 우리는 우리는 기대값이 그게 확률입니다. 졸업할 확률.",
+     "src": "gemini"
+    },
+    {
+     "t": 1649,
+     "page": 6,
+     "en": "or probability of not dropping out. So, what proportion of people who have a college education so the the average value is the proportion. Right? Now, in our in our example, we will look at mortgage debt and income. So this is an interesting So on the whole mortgage disclosure act, US lenders must report every mortgage application and whether it was approved.",
+     "ko": "또는 중퇴하지 않을 확률. 그래서, 몇 퍼센트의 대학 학위를 가진 사람이 그래서 평균값은 그 비율입니다. 그렇죠? 자, 우리 예시에서 우리는 모기지 부채와 소득을 살펴볼 것입니다. 그래서 이건 흥미로운 그래서 전체적으로 모기지 공시법에 따르면 미국 대출 기관은 모든 모기지 신청을 보고해야 하며, 승인 여부도 보고해야 합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1679,
+     "page": 6,
+     "en": "The data for most of show that black and Hispanic applicants like minority were denied far more often than white applicants. And that data minority groups seems to have less opportunity. But if we want to bring up the issue that there is discrimination, we have to prove it.",
+     "ko": "그 데이터는 대부분의 보여주는데, 흑인과 히스패닉 지원자가 소수자처럼 거절당할 확률이 훨씬 높았습니다. 그리고 그 데이터는 소수자 그룹이 가지고 있는 것 처럼 보입니다. 하지만 우리가 이 문제를 제기하고 싶다면, 차별이 있다는 것을 증명해야 합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1701,
+     "page": 6,
+     "en": "So how to prove it? You know, that people like bankers say that, oh, the reason why they have a different approval rate is because they have a different credit history. So I can't explain why the denial probability is a bit but it can't be explained that, you know, it is less uh controversial right? But if there's a not large difference after controlling for many relevant components, then we can stop.",
+     "ko": "그럼 어떻게 증명할까요? 사람들이 은행원처럼 말하길, 오, 그 이유가 그들이 다른 승인 비율을 가진 것은 그들이 다른 신용 기록을 가지고 있기 때문입니다. 그래서 저는 왜 거절 확률이 좀 다른지 설명할 수 없지만, 그것은 설명될 수 없어요, 그게 덜 어 논란의 여지가 없죠, 그렇죠? 하지만 만약 그렇지 않다면 큰 차이가 없다면 통제한 후에도 많은 관련 변수를 고려한 후에도 그러면 멈출",
+     "src": "gemini"
+    },
+    {
+     "t": 1730,
+     "page": 6,
+     "en": "Think about potential discrimination. So does it make sense? So this is an example that you know, the motivation is that minority has a higher denial probability than majority. Like in terms of race, and then we want to check to what extent that disparity can be explained by observable differences.",
+     "ko": "수 있습니다. 생각해 보세요. 잠재적인 차별에 대해. 그래서 이해가 되시나요? 그래서 이것은 아시다시피, 동기는 소수자가 더 높은 거절 확률을 가지고 있다는 것입니다. 다수자보다. 예를 들어 인종 면에서, 그리고 나서 우리는 어느 정도까지 그 격차가 설명될 수 있는지 확인하고 싶습니다. 관찰 가능한 차이로요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1754,
+     "page": 6,
+     "en": "We can use this and in the context of gender discrimination as well, people want to prove that discrimination in the labor market and talking about and because in some sectors there is so like the the sex ratio is very biased. But if you see, you know, occupation, if you look at the occupation, especially AI related occupation, we know that uh it's a very male dominant occupation nowadays.",
+     "ko": "우리는 이것을 사용할 수 있고, 그리고 일반적인 성별 차별의 맥락에서도, 사람들은 차별이 존재한다는 것을 노동 시장에서 증명하고 싶어하고, 왜냐하면 어떤 분야에서는 그래서 성별 비율이 매우 편향되어 있어. 하지만 아시다시피, 직업은, 만약 직업을 보면, 특히 AI 관련 직업을 보면, 우리는 알 수 있습니다. 어, 그것은 매우 남성 중심적인 직업입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1783,
+     "page": 6,
+     "en": "Um originally state, with evidence, it is it is an evidence of discrimination. We need to further investigation. For instance, that can be explained by observable characteristics. There are major or preferences if we can explain those factors,",
+     "ko": "음, 원래는 상태가, 증거를 보면, 그것은 그것은 차별의 증거입니다. 우리는 더 많은 조사가 필요합니다. 예를 들어, 그것은 관찰 가능한 특성으로 설명될 수 있습니다. 주요 또는 선호도가 있다면 설명할 수 있습니다. 그런 요인들을,",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "en": "then we can understand. Right? But there are still gap that we can question. Okay? So similarly, and so they So the general behavioral goals collectively the information that they actually use to find out which explanation and rational justifies the gap. Okay? So we in order to invest investigate, we can consider two different econometric model specification. So let Y1 be of course money application R is demand and zero otherwise. So this dummy variable takes a value one if it is demand. Okay? Then start with one user payment to income ratio, which means that this is a monthly income, this is how much they have to pay every month. If this ratio is large, then this person borrowed a lot. Right? compared to their income. So they are more risky or they are more vulnerable. So we want to see what we can guess that those with a high ratio like the payment income ratio are those who have lower liquidity, lower credit. lower income and etc. Okay? The monthly payments divided by monthly income. That is this. So we can run it. whether they denied or not based on this linear model. This linear model takes a value if Y is 1 and then we have variable characteristics. They are race, their income, or this is what they use. This is the key variable. This is fair, you know? If the denial rate is higher, if this ratio is high, we The person does not have ability to pay back. Right? So you will use this as a criteria Almost all of them said, what is like a benchmark? Fair denial rate. If it depends on this ratio, we can understand. So this is one of the key control variable and then on top of that, we will include race. Okay? And then we include many other control variables. But the key is that, okay, let's check whether it is denied or not based on this denial rate. This because why is zero or one as I mentioned before, the expected value is going to be the probability. Okay? So getting denied, getting denied, conditional on their characteristics. So the fitted value is the predicted probability. And then beta is the change in the probability of denial when X rises by one unit. So this is a linear probability model, but it is OLS. But before this because Y variable is the value, it has to be interpreted as a probability. We label this a special name, linear probability model, but basically is OLS. When the variable is one or zero, So if we run this OLS, we can do that, right? This is our result. So he says that the he payment ratio predicts the denial rate wherever. Right? So this is the how much additional ratio increase the denial rate. And then this is the constant. So we we don't include race yet, but we include this constant. That means that the prediction says minus. Okay? If we this ratio is zero, if the person has a lot of income, so it's almost zero. Then the probability of denial is minus. Okay? Candidate if the probability probability mathematically, no, probability is always non negative. So zero or positive, which means zero or one. But linear probability model will predict that, oh, a certain group have a negative probability. Oh, getting denied. Okay? So this is the mechanic problem. Because we predict the outcome linearly, and in order to perform well at the average, we will predict that the model will predict that those who have a high income will have a negative probability.",
+   "ko": "그러면 이해할 수 있습니다. 그렇죠? 하지만 여전히 격차가 있어서 의문을 제기할 수 있습니다. 알겠죠? 그래서 마찬가지로, 그리고 그래서 그들은 그래서 일반적인 행동 목표는 집합적으로 정보를 그들이 실제로 사용하는 것입니다. 알아내기 위해서 어떤 것이 설명인지 그리고 합리적인 정당화하는지 그 격차를. 알겠죠? 그래서 우리는 투자하기 위해서 조사할 수 있고, 두 가지를 고려할 수 있습니다. 다른 계량 경제 모델을 지정할 수 있습니다. 그래서 Y1을 라고 하고 물론 돈은 애플리케이션 R이 수요이고 그렇지 않으면 0입니다. 그래서 이 더미 변수는 값이 1이고 수요라면. 알겠죠? 그럼 첫 번째 사용자로 시작해서 결제 대 소득 비율을 보면, 이는 이것이 월별 소득이고, 이것이 그들이 매달 지불해야 하는 금액이라는 뜻입니다. 이 비율이 크면, 이 사람은 많이 빌린 것입니다. 그렇죠? 소득에 비해. 그래서 그들은 더 위험합니다. 또는 그들은 더 취약합니다. 그래서 우리는 무엇이 우리가 추측할 수 있는 것은 비율이 높은 사람들이 결제 대 소득 비율이 높은 사람들이 더 낮은 유동성을 가지고 있거나, 더 낮은 신용을 가지고 있다는 것입니다. 더 낮은 소득 등등. 알겠죠? 월별 금액을 월 소득으로 나눈 것입니다. 이것이 이것입니다. 그래서 우리는 실행할 수 있습니다. 그들이 거부했는지 아닌지 여부에 따라 이 선형 모델을 기반으로 합니다. 이 선형 모델은 값이 1이고 Y가 1이면 그리고 우리는 다양한 변수 특성을 가지고 있습니다. 그것들은 인종, 그들의 소득, 또는 이것이 그들이 사용하는 것입니다. 이것이 핵심 변수입니다. 이것은 공평하죠, 그렇죠? 만약 거부율이 더 높다면, 이 비율이 높으면, 우리는 그 사람은 갚을 능력이 없어요. 그렇죠? 그래서 이걸 사용해서 기준으로 삼을 거예요. 거의 대부분이 말했어요, 벤치마크가 뭐냐고요? 공정한 거절률이요. 만약 그게 어떤 비율에 따라 다르다면, 이해할 수 있어요. 그래서 이게 핵심 통제 변수 중 하나이고, 그 위에 저희는 인종을 포함할 거예요. 알겠죠? 그리고 다른 많은 것들도 포함합니다. 하지만 핵심은 이거예요, 자, 자, 확인해 봅시다. 거절되었는지 아닌지 이 거절률을 기준으로요. 이건 왜냐하면 0이나 1은 제가 앞서 말씀드린 것처럼, 기대값은 확률이 될 거예요. 알겠죠? 그래서 거절당하는 것은, 거절당하는 것은, 조건부로 그들의 특성에 따라 달라요. 그래서 적합된 값은 예측된 확률입니다. 그리고 베타는 확률의 변화입니다. 거절될 확률이 X가 한 단위 증가할 때. 그래서 이것은 선형 확률 모델이지만, OLS입니다. 하지만 이 때문에 Y 변수는 값이어야 하므로, 확률로 해석되어야 합니다. 우리는 이것을 특별한 이름인 선형 확률 모델이라고 부르지만, 기본적으로 OLS입니다. 더미 변수가 1이거나 0일 때, 그래서 이 OLS를 실행하면, 그렇게 할 수 있죠, 그렇죠? 이건 우리 결과입니다. 그래서 그는 이렇게 말합니다, 그 그는 지불 비율이 예측합니다 거절을 거절률을 어디서든. 그렇죠? 그래서 이것은 얼마나 추가적인 비율이 거절률을 높이는지 입니다. 그리고 이것은 입니다. 그 상수입니다. 그래서 우리는 인종을 포함하지 않지만, 우리는 이 상수를 포함합니다. 그 말은 예측된 것이 말하길 마이너스입니다. 알겠죠? 만약 우리가 이것은 비율이 0이라면 그리고 만약 그 사람이 많은 소득이 있다면, 거의 0입니다. 그러면 거절될 확률은 마이너스입니다. 알겠죠? 후보자가 만약 확률이 확률이 수학적으로, 아니요, 확률은 항상 음수가 될 수가 없어요. 그래서 0이나 양수, 즉 0이나 1이죠. 하지만 선형 확률 모델은 예측할 것입니다, 오, 특정 그룹이 음의 확률을 가진다고. 오, 거절당하는 것. 알겠죠? 그래서 이것이 기계적인 문제입니다. 왜냐하면 우리는 결과를 선형적으로 예측하기 때문에, 그리고 잘 수행하기 위해서, 평균적으로, 우리는 모델이 예측할 것이라고 예측할 것입니다, 소득이 높은 사람은 음의 확률을 가질 것이라고.",
+   "pdf": "",
+   "pdfPage": 7,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1801,
+     "page": 7,
+     "en": "then we can understand. Right? But there are still gap that we can question. Okay? So similarly, and so they So the general behavioral goals collectively the information that they actually use to find out which explanation and rational justifies the gap. Okay? So we in order to invest investigate, we can consider two different econometric model specification.",
+     "ko": "그러면 이해할 수 있습니다. 그렇죠? 하지만 여전히 격차가 있어서 의문을 제기할 수 있습니다. 알겠죠? 그래서 마찬가지로, 그리고 그래서 그들은 그래서 일반적인 행동 목표는 집합적으로 정보를 그들이 실제로 사용하는 것입니다. 알아내기 위해서 어떤 것이 설명인지 그리고 합리적인 정당화하는지 그 격차를. 알겠죠? 그래서 우리는 투자하기 위해서 조사할 수 있고, 두 가지를 고려할 수 있습니다. 다른 계량 경제 모델을 지정할 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1837,
+     "page": 7,
+     "en": "So let Y1 be of course money application R is demand and zero otherwise. So this dummy variable takes a value one if it is demand. Okay? Then start with one user payment to income ratio, which means that this is a monthly income, this is how much they have to pay every month.",
+     "ko": "그래서 Y1을 라고 하고 물론 돈은 애플리케이션 R이 수요이고 그렇지 않으면 0입니다. 그래서 이 더미 변수는 값이 1이고 수요라면. 알겠죠? 그럼 첫 번째 사용자로 시작해서 결제 대 소득 비율을 보면, 이는 이것이 월별 소득이고, 이것이 그들이 매달 지불해야",
+     "src": "gemini"
+    },
+    {
+     "t": 1860,
+     "page": 7,
+     "en": "If this ratio is large, then this person borrowed a lot. Right? compared to their income. So they are more risky or they are more vulnerable. So we want to see what we can guess that those with a high ratio like the payment income ratio are those who have lower liquidity, lower credit.",
+     "ko": "하는 금액이라는 뜻입니다. 이 비율이 크면, 이 사람은 많이 빌린 것입니다. 그렇죠? 소득에 비해. 그래서 그들은 더 위험합니다. 또는 그들은 더 취약합니다. 그래서 우리는 무엇이 우리가 추측할 수 있는 것은 비율이 높은 사람들이 결제 대 소득 비율이 높은 사람들이 더 낮은 유동성을 가지고 있거나, 더 낮은 신용을",
+     "src": "gemini"
+    },
+    {
+     "t": 1884,
+     "page": 7,
+     "en": "lower income and etc. Okay? The monthly payments divided by monthly income. That is this. So we can run it. whether they denied or not based on this linear model. This linear model takes a value if Y is 1 and then we have variable characteristics. They are race, their income, or this is what they use.",
+     "ko": "가지고 있다는 것입니다. 더 낮은 소득 등등. 알겠죠? 월별 금액을 월 소득으로 나눈 것입니다. 이것이 이것입니다. 그래서 우리는 실행할 수 있습니다. 그들이 거부했는지 아닌지 여부에 따라 이 선형 모델을 기반으로 합니다. 이 선형 모델은 값이 1이고 Y가 1이면 그리고 우리는 다양한 변수 특성을 가지고 있습니다. 그것들은 인종, 그들의 소득, 또는 이것이 그들이 사용하는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1915,
+     "page": 7,
+     "en": "This is the key variable. This is fair, you know? If the denial rate is higher, if this ratio is high, we",
+     "ko": "이것이 핵심 변수입니다. 이것은 공평하죠, 그렇죠? 만약 거부율이 더 높다면, 이 비율이 높으면, 우리는",
+     "src": "gemini"
+    },
+    {
+     "t": 1925,
+     "page": 7,
+     "en": "The person does not have ability to pay back. Right? So you will use this as a criteria Almost all of them said, what is like a benchmark? Fair denial rate. If it depends on this ratio, we can understand. So this is one of the key control variable and then on top of that, we will include race.",
+     "ko": "그 사람은 갚을 능력이 없어요. 그렇죠? 그래서 이걸 사용해서 기준으로 삼을 거예요. 거의 대부분이 말했어요, 벤치마크가 뭐냐고요? 공정한 거절률이요. 만약 그게 어떤 비율에 따라 다르다면, 이해할 수 있어요. 그래서 이게 핵심 통제 변수 중 하나이고, 그 위에 저희는 인종을 포함할 거예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1948,
+     "page": 7,
+     "en": "Okay? And then we include many other control variables. But the key is that, okay, let's check whether it is denied or not based on this denial rate. This because why is zero or one as I mentioned before, the expected value is going to be the probability. Okay?",
+     "ko": "알겠죠? 그리고 다른 많은 것들도 포함합니다. 하지만 핵심은 이거예요, 자, 자, 확인해 봅시다. 거절되었는지 아닌지 이 거절률을 기준으로요. 이건 왜냐하면 0이나 1은 제가 앞서 말씀드린 것처럼, 기대값은 확률이 될 거예요. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1969,
+     "page": 7,
+     "en": "So getting denied, getting denied, conditional on their characteristics. So the fitted value is",
+     "ko": "그래서 거절당하는 것은, 거절당하는 것은, 조건부로 그들의 특성에 따라 달라요. 그래서 적합된 값은",
+     "src": "gemini"
+    },
+    {
+     "t": 1981,
+     "page": 7,
+     "en": "the predicted probability. And then beta is the change in the probability of denial when X rises by one unit. So this is a linear probability model, but it is OLS. But before this because Y variable is the value, it has to be interpreted as a probability. We label this a special name, linear probability model, but basically is OLS. When the variable is one or zero, So if we run this OLS, we can do that, right?",
+     "ko": "예측된 확률입니다. 그리고 베타는 확률의 변화입니다. 거절될 확률이 X가 한 단위 증가할 때. 그래서 이것은 선형 확률 모델이지만, OLS입니다. 하지만 이 때문에 Y 변수는 값이어야 하므로, 확률로 해석되어야 합니다. 우리는 이것을 특별한 이름인 선형 확률 모델이라고 부르지만, 기본적으로 OLS입니다. 더미 변수가 1이거나 0일 때, 그래서 이 OLS를 실행하면, 그렇게 할 수 있죠,",
+     "src": "gemini"
+    },
+    {
+     "t": 2012,
+     "page": 7,
+     "en": "This is our result. So he says that the he payment ratio predicts the denial rate wherever. Right? So this is the how much additional ratio increase the denial rate. And then this is the constant. So we we don't include race yet, but we include this constant. That means that the prediction says",
+     "ko": "그렇죠? 이건 우리 결과입니다. 그래서 그는 이렇게 말합니다, 그 그는 지불 비율이 예측합니다 거절을 거절률을 어디서든. 그렇죠? 그래서 이것은 얼마나 추가적인 비율이 거절률을 높이는지 입니다. 그리고 이것은 입니다. 그 상수입니다. 그래서 우리는 인종을 포함하지 않지만, 우리는 이 상수를 포함합니다. 그 말은 예측된 것이 말하길",
+     "src": "gemini"
+    },
+    {
+     "t": 2046,
+     "page": 7,
+     "en": "minus. Okay? If we this ratio is zero, if the person has a lot of income, so it's almost zero. Then the probability of denial is minus. Okay? Candidate if the probability probability mathematically, no, probability is always non negative. So zero or positive, which means zero or one.",
+     "ko": "마이너스입니다. 알겠죠? 만약 우리가 이것은 비율이 0이라면 그리고 만약 그 사람이 많은 소득이 있다면, 거의 0입니다. 그러면 거절될 확률은 마이너스입니다. 알겠죠? 후보자가 만약 확률이 확률이 수학적으로, 아니요, 확률은 항상 음수가 될 수가 없어요. 그래서 0이나 양수, 즉 0이나 1이죠.",
+     "src": "gemini"
+    },
+    {
+     "t": 2076,
+     "page": 7,
+     "en": "But linear probability model will predict that, oh, a certain group have a negative probability. Oh, getting denied. Okay? So this is the mechanic problem. Because we predict the outcome linearly, and in order to perform well at the average, we will predict that the model will predict that those who have a high income will have a negative probability.",
+     "ko": "하지만 선형 확률 모델은 예측할 것입니다, 오, 특정 그룹이 음의 확률을 가진다고. 오, 거절당하는 것. 알겠죠? 그래서 이것이 기계적인 문제입니다. 왜냐하면 우리는 결과를 선형적으로 예측하기 때문에, 그리고 잘 수행하기 위해서, 평균적으로, 우리는 모델이 예측할 것이라고 예측할 것입니다, 소득이 높은 사람은 음의 확률을 가질 것이라고.",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "en": "So it's no sensible way to interpret that, what that means. Okay? Same. So those who have a high P, a high ratio, they are likely to be denied very likely to be denied, but their prediction from reality of denier, denied is greater than one. Okay? So the predicted value will be even it will be uh will be uh where we take the value, negative value or greater than one. And then it doesn't make sense. Right? So that's the problem. That is a motivation why you want to have a alternative model. Let me give you a big picture and then we will discuss about it. So this is a probability model. Probably and model has some functional form such that to extreme value is bounded between zero and one. That is one thing. So so we don't have weird prediction like that. We the the specification itself guarantees that the predicted value of Y will be between zero and one. So that's the motivation. And then why this wouldn't ever reach the whereas those models will perform similarly. But at the extreme, we may know very good prediction. Whereas sometimes large overstate or understate. The predicted value at the extreme when X is the extreme value or the not the average value, but the logit model is better in terms of having more accurate prediction at the extreme level. So it extreme value of X, so we will continue. This is very useful. And then another reason why we talk about this is the way we estimate is based on the maximum likelihood. And maximum likelihood once you understand the maximum likelihood, it it what kind of model you can estimate. So linear model based on the assumption that you know, we have IID and then you know, uh like the conditional expectation but the maximum likelihood gives us a lot more flexibility. So this linear model can be estimated based on the maximum likelihood. Once we know that, we can even expand the model further to talk about No complicated part. So this is also the best model under the radar, but I want to um kind of give you some sense that what economists can do in the AI like that that AI cannot do. One is this this discrete choice model. It means that you want to understand the lifecycle choice. or individual. They are they uh their job search and they are married, they are fertility they are retirement, they are job movements during the process. That is very important having economics, right? And you know, what's going on in the real world. And really economics, we can fully model those individual choices and then we can fully estimate it. The model based on the maximum likelihood. And that means that kind of model, and then it it is a very cool because now we can estimate what is a career path of having a child. So let me talk about it. later. So we will have the presentation. So I don't want to have a time presentation. So Oh, something more than that. So",
+   "ko": "그래서 그것을 해석하는 합리적인 방법이 아니며, 그것이 무엇을 의미하는지. 알겠죠? 마찬가지입니다. 그래서 소득이 높은 사람은 P가 높은 비율을 가진 사람은 그들은 거절될 가능성이 매우 높습니다. 하지만 그들의 예측은 현실과 부인하는 사람의 차이가 더 큽니다. 알겠죠? 그래서 예측된 값은 훨씬 더 그럴 것입니다. 어, 그럴 것입니다. 어 어디서 우리가 값을 취할 때, 음수 값이나 1보다 큰 값. 그리고 그건 말이 안 돼요. 그렇죠? 그래서 그게 문제예요. 그게 여러분이 왜 대안을 갖고 싶어하는 동기입니다. 제가 큰 그림을 보여드리고 나서 논의해 보겠습니다. 그래서 이것은 확률 모델입니다. 아마도 모델은 어떤 기능적 형태를 가지고 있어서 극단적인 값이 0과 1 사이로 제한됩니다. 그게 한 가지입니다. 그래서 우리는 이상한 예측을 하지 않습니다. 우리는 그 사양은 그 자체로 보장합니다. 예측된 값 Y가 될 것이라고 0과 1 사이로. 그래서 그게 동기입니다. 그리고 왜 이게 안 될까요? 절대 도달하지 않을 것이고, 반면에 그 모델들은 비슷하게 작동할 것입니다. 하지만 극단적으로는, 우리는 매우 좋은 예측을 할 수 있습니다. 반면에 때로는 큰 과대평가하거나 과소평가할 수 있습니다. 예측된 값이 극단적으로 될 때, X가 극단적인 값일 때나 또는 평균이 아닐 때, 하지만 로짓 모델은 어 더 낫습니다. 어떤 면에서 더 정확한 예측을 할 수 있습니다. 극단적인 수준에서요. 그래서 극단적인 X 값이나 그래서 우리는 계속할 것입니다. 이것은 매우 유용합니다. 그리고 우리가 이것에 대해 이야기하는 또 다른 이유는 우리가 추정하는 방식이 최대 우도에 기반하기 때문입니다. 그리고 최대 우도는 일단 최대 우도를 이해하면, 그것은 어떤 종류의 모델을 추정할 수 있는지입니다. 그래서 선형 모델은 가정에 기반하여 여러분이 아시다시피, 우리는 IID를 가지고 있고, 그리고 아시다시피, 어 조건부 기대값은 하지만 최대 우도는 우리에게 훨씬 더 많은 유연성을 제공합니다. 그래서 이 선형 모델은 추정될 수 있습니다. 최대 우도에 기반하여. 일단 우리가 그것을 알면, 우리는 심지어 모델을 더 확장할 수 있습니다. 더 이야기하기 위해 복잡하지 않은 부분입니다. 그래서 이것도 최고의 모델입니다. 하지만 저는 음 좀 이런 느낌을 드리고 싶어요. 경제학자들이 무엇을 할 수 있는지 AI 분야에서 그런 식으로 AI가 할 수 없는 것들. 하나는 이 이산 선택 모델입니다. 이것은 당신이 이해하고 싶어하는 생애 주기 선택을 의미합니다. 또는 개인을. 그들은 그들은 어 그들의 구직 활동과 그들이 결혼하는 것, 그들이 출산하는 것 그들이 은퇴하는 것, 그들이 직업을 이동하는 것, 그 기간 동안의 일입니다. 그것은 매우 중요한 것입니다. 경제학이 그렇죠? 그리고 무슨 일이 일어나고 있는지 현실에서 그리고 정말 경제학은, 우리가 완전히 모델링할 수 있습니다. 그 개인의 선택을, 그리고 우리는 완전히 추정할 수 있습니다. 모델 기반의 최대 우도 추정은 그리고 그것은 일종의 모델을 의미합니다. 그리고 그것은 매우 멋진 일입니다. 왜냐하면 이제 우리는 경력 경로가 무엇인지 추정할 수 있기 때문입니다. 그래서 그것에 대해 이야기해 볼게요. 그래서 우리는 발표를 할 것입니다. 그래서 저는 시간이 없어서 발표입니다. 그래서 아, 좀 더 그 이상이에요. 그래서",
+   "pdf": "",
+   "pdfPage": 8,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2101,
+     "page": 8,
+     "en": "So it's no sensible way to interpret that, what that means. Okay? Same. So those who have a high P, a high ratio, they are likely to be denied very likely to be denied, but their prediction from reality of denier, denied is greater than one. Okay? So the predicted value will be even it will be uh will be uh where we take the value, negative value or greater than one.",
+     "ko": "그래서 그것을 해석하는 합리적인 방법이 아니며, 그것이 무엇을 의미하는지. 알겠죠? 마찬가지입니다. 그래서 소득이 높은 사람은 P가 높은 비율을 가진 사람은 그들은 거절될 가능성이 매우 높습니다. 하지만 그들의 예측은 현실과 부인하는 사람의 차이가 더 큽니다. 알겠죠? 그래서 예측된 값은 훨씬 더 그럴 것입니다. 어, 그럴 것입니다. 어 어디서 우리가 값을 취할 때, 음수 값이나 1보다 큰 값.",
+     "src": "gemini"
+    },
+    {
+     "t": 2133,
+     "page": 8,
+     "en": "And then it doesn't make sense. Right? So that's the problem. That is a motivation why you want to have a alternative model. Let me give you a big picture and then we will discuss about it. So this is a probability model. Probably and model has some functional form such that to extreme value is bounded between zero and one.",
+     "ko": "그리고 그건 말이 안 돼요. 그렇죠? 그래서 그게 문제예요. 그게 여러분이 왜 대안을 갖고 싶어하는 동기입니다. 제가 큰 그림을 보여드리고 나서 논의해 보겠습니다. 그래서 이것은 확률 모델입니다. 아마도 모델은 어떤 기능적 형태를 가지고 있어서 극단적인 값이 0과 1 사이로 제한됩니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2156,
+     "page": 8,
+     "en": "That is one thing. So so we don't have weird prediction like that. We the the specification itself guarantees that the predicted value of Y will be between zero and one. So that's the motivation. And then why this wouldn't ever reach the whereas those models will perform similarly.",
+     "ko": "그게 한 가지입니다. 그래서 우리는 이상한 예측을 하지 않습니다. 우리는 그 사양은 그 자체로 보장합니다. 예측된 값 Y가 될 것이라고 0과 1 사이로. 그래서 그게 동기입니다. 그리고 왜 이게 안 될까요? 절대 도달하지 않을 것이고, 반면에 그 모델들은 비슷하게 작동할",
+     "src": "gemini"
+    },
+    {
+     "t": 2180,
+     "page": 8,
+     "en": "But at the extreme, we may know very good prediction. Whereas sometimes large overstate or understate. The predicted value at the extreme when X is the extreme value or the not the average value, but the logit model is better in terms of having more accurate prediction at the extreme level.",
+     "ko": "것입니다. 하지만 극단적으로는, 우리는 매우 좋은 예측을 할 수 있습니다. 반면에 때로는 큰 과대평가하거나 과소평가할 수 있습니다. 예측된 값이 극단적으로 될 때, X가 극단적인 값일 때나 또는 평균이 아닐 때, 하지만 로짓 모델은 어 더 낫습니다. 어떤 면에서 더 정확한 예측을 할 수 있습니다. 극단적인 수준에서요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2206,
+     "page": 8,
+     "en": "So it extreme value of X, so we will continue. This is very useful. And then another reason why we talk about this is the way we estimate is based on the maximum likelihood. And maximum likelihood once you understand the maximum likelihood, it it what kind of model you can estimate.",
+     "ko": "그래서 극단적인 X 값이나 그래서 우리는 계속할 것입니다. 이것은 매우 유용합니다. 그리고 우리가 이것에 대해 이야기하는 또 다른 이유는 우리가 추정하는 방식이 최대 우도에 기반하기 때문입니다. 그리고 최대 우도는 일단 최대 우도를 이해하면, 그것은 어떤 종류의 모델을 추정할 수 있는지입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2226,
+     "page": 8,
+     "en": "So linear model based on the assumption that you know, we have IID and then you know, uh like the conditional expectation but the maximum likelihood gives us a lot more flexibility. So this linear model can be estimated based on the maximum likelihood. Once we know that, we can even expand the model further to talk about",
+     "ko": "그래서 선형 모델은 가정에 기반하여 여러분이 아시다시피, 우리는 IID를 가지고 있고, 그리고 아시다시피, 어 조건부 기대값은 하지만 최대 우도는 우리에게 훨씬 더 많은 유연성을 제공합니다. 그래서 이 선형 모델은 추정될 수 있습니다. 최대 우도에 기반하여. 일단 우리가 그것을 알면, 우리는 심지어 모델을 더 확장할 수 있습니다. 더 이야기하기 위해",
+     "src": "gemini"
+    },
+    {
+     "t": 2256,
+     "page": 8,
+     "en": "No complicated part. So this is also the best model under the radar, but I want to um kind of give you some sense that what economists can do in the AI like that that AI cannot do. One is this this discrete choice model. It means that you want to understand the lifecycle choice.",
+     "ko": "복잡하지 않은 부분입니다. 그래서 이것도 최고의 모델입니다. 하지만 저는 음 좀 이런 느낌을 드리고 싶어요. 경제학자들이 무엇을 할 수 있는지 AI 분야에서 그런 식으로 AI가 할 수 없는 것들. 하나는 이 이산 선택 모델입니다. 이것은 당신이 이해하고 싶어하는 생애 주기 선택을",
+     "src": "gemini"
+    },
+    {
+     "t": 2278,
+     "page": 8,
+     "en": "or individual. They are they uh their job search and they are married, they are fertility they are retirement, they are job movements during the process. That is very important having economics, right? And you know, what's going on in the real world. And really economics, we can fully model those individual choices and then we can fully estimate it.",
+     "ko": "의미합니다. 또는 개인을. 그들은 그들은 어 그들의 구직 활동과 그들이 결혼하는 것, 그들이 출산하는 것 그들이 은퇴하는 것, 그들이 직업을 이동하는 것, 그 기간 동안의 일입니다. 그것은 매우 중요한 것입니다. 경제학이 그렇죠? 그리고 무슨 일이 일어나고 있는지 현실에서 그리고 정말 경제학은, 우리가 완전히 모델링할 수 있습니다. 그 개인의 선택을, 그리고 우리는 완전히 추정할 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2309,
+     "page": 8,
+     "en": "The model based on the maximum likelihood. And that means that kind of model, and then it it is a very cool because now we can estimate what is a career path of having a child. So let me talk about it. later. So we will have the presentation. So I don't want to have a time",
+     "ko": "모델 기반의 최대 우도 추정은 그리고 그것은 일종의 모델을 의미합니다. 그리고 그것은 매우 멋진 일입니다. 왜냐하면 이제 우리는 경력 경로가 무엇인지 추정할 수 있기 때문입니다. 그래서 그것에 대해 이야기해 볼게요. 그래서 우리는 발표를 할 것입니다. 그래서 저는 시간이 없어서",
+     "src": "gemini"
+    },
+    {
+     "t": 2354,
+     "page": 8,
+     "en": "presentation. So",
+     "ko": "발표입니다. 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 2373,
+     "page": 8,
+     "en": "Oh, something more than that. So",
+     "ko": "아, 좀 더 그 이상이에요. 그래서",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "en": "Oh, I know it. If you are interested, there are console like We start opportunity. that you can participate. Like if you check the different dates, that there is most of data is issued by some public institute. Right? They offer opportunity to college students to do their research project that you can win. I think that's very good to maybe maybe very important. And there's a console of course, that's why we're here. Um, so so I saw many people like you to try if you have time, because the the thing is that it becomes faster. You know, it's not very difficult to prepare. And analyze the data and so on. We need to just think about the great question and data and you etc. So they will appreciate you will have opportunity to present your paper. And I think that's a great um Of course, I'm interested in how the youth is preparing for their career nowadays. So Seoul Chungnyun is one of the that you have looked looked into it. It has so detailed information of what they're doing, why they are isolated, you know, they are interacting with their friends, their job search opportunity, like job search app. They're plus they are they are like what they're doing actually. So there are so many information out there. So right, I encourage you to participate. If you have any questions, then you can talk to me. I can help you to search. But uh and actually there are so many interesting papers because you guys are really fresh eyes. And then um you can be creative. So I what I remember one project is about the empty houses. in Korea. It's it's a social impact. And then as you as you imagine, we have aging population, lots of cities have population about problem like that is a social issue. And then we have so nice data about those issues. and empty houses, that affect economy, labor market, etc. So that was one of the many other issues. And then New York here is a three actually now I heard that even the undergraduate can publish. And then Korean undergraduate actually published the thesis. So the entry barrier has lower. So and then this class is doing pretty good. It's it's not working. Okay. Uh um Uh I'll get this. And then",
+   "ko": "아, 알아요. 만약 당신이 관심이 있다면, 거기에는 콘솔이 있어요. 우리는 기회를 시작합니다. 그게 당신이 참여할 수 있는 거예요. 예를 들어 다른 날짜를 확인하면, 거기에 대부분의 데이터가 어떤 공공기관에서 발행한 거예요. 그렇죠? 그들은 기회를 제공해요. 대학생들에게 무언가를 연구할 수 있는 기회를요. 당신이 이길 수 있는. 제 생각엔 그게 아주 좋은 것 같아요. 아마도 아마도 매우 중요해요. 그리고 콘솔이 있죠, 그래서 우리가 여기 있는 거예요. 음, 그래서 그래서 저는 많은 당신 같은 사람들이 시도하는 것을 봤어요. 만약 시간이 있다면, 왜냐하면 중요한 건 그게 더 빨라진다는 거예요. 아시다시피, 준비하는 게 그렇게 어렵지 않아요. 그리고 데이터를 분석하고 하는 거죠. 우리는 그냥 좋은 질문에 대해 생각하고 데이터를 생각하면 돼요. 그래서 그들은 감사할 거예요. 당신은 발표할 기회를 얻게 될 거예요. 그리고 제 생각엔 그게 아주 좋은 방법이에요. 물론, 저는 관심이 있어요. 어떻게 젊은이들이 미래를 준비하고 있는지에 대해서요. 요즘은. 그래서 서울 청년회는 어 그 중 하나예요. 당신이 살펴본 것 중에 하나죠. 거기에는 아주 자세한 정보가 있어요. 그들이 무엇을 하고 있는지, 왜 고립되어 있는지, 아시다시피, 그들은 친구들과 교류하고, 구직 기회, 예를 들어 구직 앱 같은 거요. 그들은 게다가 그들은 마치 그들이 실제로 무엇을 하고 있는지 같아요. 그래서 거기에 많은 정보가 있어요. 그래서 맞아요, 저는 당신이 참여하기를 권해요. 만약 질문이 있다면, 그러면 저한테 이야기할 수 있어요. 제가 당신이 검색하는 것을 도울 수 있어요. 하지만 어 그리고 사실 거기에는 아주 흥미로운 논문들이 많아요. 왜냐하면 여러분은 정말 신선한 시각을 가지고 있으니까요. 그리고 당신은 창의적일 수 있어요. 그래서 저는 제가 기억하는 한 프로젝트는 그 빈 집에 대한 것이었어요. 한국의. 그건 사회적 영향이에요. 그리고 당신이 상상하듯이 우리는 고령화된 인구와 많은 도시들이 있어요. 인구가 감소하는 문제 같은 거요. 그건 사회적 문제예요. 그리고 우리는 아주 좋은 데이터가 있어요. 그리고 빈 집들, 그게 경제에 영향을 미치고, 노동 시장 등등. 그래서 그게 그 중 하나였어요. 그리고 뉴욕은 여기 세 가지 사실 지금 들었는데 심지어 학부생들도 출판할 수 있어요. 그리고 한국 학부생들도 실제로 출판했어요. 그래서 그 진입 장벽이 낮아졌어요. 그래서 그리고 이 수업은 꽤 잘하고 있어요. 이건 작동하지 않아요. 알겠습니다. 어 음 어 제가 할게요. 그리고",
+   "pdf": "",
+   "pdfPage": 9,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2477,
+     "page": 9,
+     "en": "Oh, I know it. If you are interested, there are console like We start opportunity. that you can participate. Like if you check the different dates, that there is most of data is issued by some public institute. Right? They offer opportunity to college students to do their research project that you can win.",
+     "ko": "아, 알아요. 만약 당신이 관심이 있다면, 거기에는 콘솔이 있어요. 우리는 기회를 시작합니다. 그게 당신이 참여할 수 있는 거예요. 예를 들어 다른 날짜를 확인하면, 거기에 대부분의 데이터가 어떤 공공기관에서 발행한 거예요. 그렇죠? 그들은 기회를 제공해요. 대학생들에게 무언가를 연구할 수 있는 기회를요. 당신이 이길 수 있는.",
+     "src": "gemini"
+    },
+    {
+     "t": 2507,
+     "page": 9,
+     "en": "I think that's very good to maybe maybe very important. And there's a console of course, that's why we're here. Um, so so I saw many people like you to try if you have time, because the the thing is that it becomes faster. You know, it's not very difficult to prepare.",
+     "ko": "제 생각엔 그게 아주 좋은 것 같아요. 아마도 아마도 매우 중요해요. 그리고 콘솔이 있죠, 그래서 우리가 여기 있는 거예요. 음, 그래서 그래서 저는 많은 당신 같은 사람들이 시도하는 것을 봤어요. 만약 시간이 있다면, 왜냐하면 중요한 건 그게 더 빨라진다는 거예요. 아시다시피, 준비하는 게 그렇게 어렵지 않아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2531,
+     "page": 9,
+     "en": "And analyze the data and so on. We need to just think about the great question and data and you etc. So they will appreciate you will have opportunity to present your paper. And I think that's a great um Of course, I'm interested in how the youth is preparing for their career nowadays.",
+     "ko": "그리고 데이터를 분석하고 하는 거죠. 우리는 그냥 좋은 질문에 대해 생각하고 데이터를 생각하면 돼요. 그래서 그들은 감사할 거예요. 당신은 발표할 기회를 얻게 될 거예요. 그리고 제 생각엔 그게 아주 좋은 방법이에요. 물론, 저는 관심이 있어요. 어떻게 젊은이들이 미래를 준비하고 있는지에 대해서요. 요즘은.",
+     "src": "gemini"
+    },
+    {
+     "t": 2554,
+     "page": 9,
+     "en": "So Seoul Chungnyun is one of the that you have looked looked into it. It has so detailed information of what they're doing, why they are isolated, you know, they are interacting with their friends, their job search opportunity, like job search app. They're plus they are they are like what they're doing actually. So there are so many information out there.",
+     "ko": "그래서 서울 청년회는 어 그 중 하나예요. 당신이 살펴본 것 중에 하나죠. 거기에는 아주 자세한 정보가 있어요. 그들이 무엇을 하고 있는지, 왜 고립되어 있는지, 아시다시피, 그들은 친구들과 교류하고, 구직 기회, 예를 들어 구직 앱 같은 거요. 그들은 게다가 그들은 마치 그들이 실제로 무엇을 하고 있는지 같아요. 그래서 거기에 많은 정보가 있어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2582,
+     "page": 9,
+     "en": "So right, I encourage you to participate. If you have any questions, then you can talk to me. I can help you to search. But uh and actually there are so many interesting papers because you guys are really fresh eyes. And then um you can be creative. So I what I remember one project is about the empty houses.",
+     "ko": "그래서 맞아요, 저는 당신이 참여하기를 권해요. 만약 질문이 있다면, 그러면 저한테 이야기할 수 있어요. 제가 당신이 검색하는 것을 도울 수 있어요. 하지만 어 그리고 사실 거기에는 아주 흥미로운 논문들이 많아요. 왜냐하면 여러분은 정말 신선한 시각을 가지고 있으니까요. 그리고 당신은 창의적일 수 있어요. 그래서 저는 제가 기억하는 한 프로젝트는 그 빈 집에 대한 것이었어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2609,
+     "page": 9,
+     "en": "in Korea. It's it's a social impact. And then as you as you imagine, we have aging population, lots of cities have population about problem like that is a social issue. And then we have so nice data about those issues. and empty houses, that affect economy, labor market, etc.",
+     "ko": "한국의. 그건 사회적 영향이에요. 그리고 당신이 상상하듯이 우리는 고령화된 인구와 많은 도시들이 있어요. 인구가 감소하는 문제 같은 거요. 그건 사회적 문제예요. 그리고 우리는 아주 좋은 데이터가 있어요. 그리고 빈 집들, 그게 경제에 영향을 미치고, 노동 시장 등등.",
+     "src": "gemini"
+    },
+    {
+     "t": 2633,
+     "page": 9,
+     "en": "So that was one of the many other issues. And then New York here is a three actually now I heard that even the undergraduate can publish. And then Korean undergraduate actually published the thesis. So the entry barrier has lower. So and then this class is doing pretty good. It's it's not working.",
+     "ko": "그래서 그게 그 중 하나였어요. 그리고 뉴욕은 여기 세 가지 사실 지금 들었는데 심지어 학부생들도 출판할 수 있어요. 그리고 한국 학부생들도 실제로 출판했어요. 그래서 그 진입 장벽이 낮아졌어요. 그래서 그리고 이 수업은 꽤 잘하고 있어요. 이건 작동하지 않아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2656,
+     "page": 9,
+     "en": "Okay. Uh um",
+     "ko": "알겠습니다. 어 음",
+     "src": "gemini"
+    },
+    {
+     "t": 2666,
+     "page": 9,
+     "en": "Uh I'll get this. And then",
+     "ko": "어 제가 할게요. 그리고",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "en": "How how did you So you can line up to the this the full the え 、 なん か 運命 的 な ね 。 あ 、でも 楽しかったね 。",
+   "ko": "어떻게 했어요? 그래서 줄을 설 수 있어요. 이 전체를 어, 뭔가 운명적이네요. 아, 근데 재밌었어.",
+   "pdf": "",
+   "pdfPage": 10,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2704,
+     "page": 10,
+     "en": "How how did you",
+     "ko": "어떻게 했어요?",
+     "src": "gemini"
+    },
+    {
+     "t": 2821,
+     "page": 10,
+     "en": "So you can line up to the this the full the",
+     "ko": "그래서 줄을 설 수 있어요. 이 전체를",
+     "src": "gemini"
+    },
+    {
+     "t": 2982,
+     "page": 10,
+     "en": "え 、 なん か 運命 的 な ね 。",
+     "ko": "어, 뭔가 운명적이네요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2999,
+     "page": 10,
+     "en": "あ 、でも 楽しかったね 。",
+     "ko": "아, 근데 재밌었어.",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "en": "ね 。 で 、 そうそうそう 。 だからね 、 そうそうそう 。 ね 、そうそう 。 ね 。 で 、 そうそうそう 。 で 、 そうそうそう 。 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそうそう 。 で 、 そのアイテム をすごい欲しがっ てて 、 それも ね 。 そうそう 。 ね 。 で 、私が 結構 こうやって降りて るんさ 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそうそう 。 そうそう 。で 、 でもカルコは そうそう 。 そうそう 。だからね 、 そうそう 。だからね 、 そうそう 。 そうそう 。 そうそう 。 で 、 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。",
+   "ko": "그치? 그래서, 맞아 맞아. 그래서, 맞아 맞아. 그치, 맞아. 그리고, 맞아 맞아. 그래서, 맞아 맞아. 맞아. 그리고, 맞아. 그리고, 맞아. 그리고, 맞아. 그리고, 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아 맞아. 그리고, 그 아이템을 엄청 갖고 싶어 했거든, 그것도 그래. 맞아 맞아. 그래서, 제가 꽤 이렇게 내려서 가는 거야. 맞아 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아 맞아. 그리고, 근데 칼코는 맞아 맞아. 그래서, 맞아 맞아. 맞아. 맞아. 맞아. 그리고, 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아.",
+   "pdf": "",
+   "pdfPage": 11,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 3001,
+     "page": 11,
+     "en": "ね 。 で 、 そうそうそう 。 だからね 、 そうそうそう 。 ね 、そうそう 。 ね 。 で 、 そうそうそう 。 で 、 そうそうそう 。 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 で 、 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。",
+     "ko": "그치? 그래서, 맞아 맞아. 그래서, 맞아 맞아. 그치, 맞아. 그리고, 맞아 맞아. 그래서, 맞아 맞아. 맞아. 그리고, 맞아. 그리고, 맞아. 그리고, 맞아. 그리고, 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아.",
+     "src": "gemini"
+    },
+    {
+     "t": 3060,
+     "page": 11,
+     "en": "そうそうそう 。 で 、 そのアイテム をすごい欲しがっ てて 、 それも ね 。",
+     "ko": "맞아 맞아. 그리고, 그 아이템을 엄청 갖고 싶어 했거든, 그것도 그래.",
+     "src": "gemini"
+    },
+    {
+     "t": 3072,
+     "page": 11,
+     "en": "そうそう 。 ね 。",
+     "ko": "맞아 맞아.",
+     "src": "gemini"
+    },
+    {
+     "t": 3077,
+     "page": 11,
+     "en": "で 、私が 結構 こうやって降りて るんさ 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそうそう 。 そうそう 。で 、 でもカルコは そうそう 。 そうそう 。だからね 、 そうそう 。だからね 、 そうそう 。 そうそう 。 そうそう 。 で 、 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。 そうそう 。",
+     "ko": "그래서, 제가 꽤 이렇게 내려서 가는 거야. 맞아 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아 맞아. 그리고, 근데 칼코는 맞아 맞아. 그래서, 맞아 맞아. 맞아. 맞아. 맞아. 그리고, 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아. 맞아.",
+     "src": "gemini"
+    }
+   ]
+  }
+ ],
+ "savedAt": "2026-11-30T02:29:32.983Z"
+}
