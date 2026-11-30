@@ -1,4 +1,9 @@
 {
+ "savedAt": "2026-11-25T02:44:39.198Z",
+ "base": 0,
+ "docs": [],
+ "weekId": "1507918",
+ "langCode": "en-US",
  "id": "lec_2026-11-25_mwvgamys",
  "course": "계량경제학",
  "title": "계량경제학 13주차",
@@ -9,7 +14,7 @@
  "mode": "online",
  "pdf": "",
  "pages": 14,
- "duration": 4207,
+ "duration": 4209,
  "log": [
   {
    "t": 0,
@@ -1439,6 +1444,5 @@
     }
    ]
   }
- ],
- "savedAt": "2026-11-25T02:44:37.152Z"
+ ]
 }
