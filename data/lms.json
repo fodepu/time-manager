@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:50:13.519Z",
+  "generatedAt": "2026-12-04T07:27:51.337Z",
   "source": "canvas",
   "user": "김주함(2025####72)",
   "courseFiles": {
@@ -578,6 +578,26 @@
             "title": "Assign4_UMacro_26F",
             "indent": 0,
             "url": "https://khcanvas.khu.ac.kr/courses/95555/modules/items/4830203"
+          }
+        ]
+      },
+      {
+        "id": "1507977",
+        "name": "Past Test Questions",
+        "position": 8,
+        "unlock": null,
+        "items": [
+          {
+            "type": "ExternalTool",
+            "title": "FinalExam_UM1_2024F_SCD",
+            "indent": 0,
+            "url": "https://khcanvas.khu.ac.kr/courses/95555/modules/items/4842204"
+          },
+          {
+            "type": "ExternalTool",
+            "title": "FinalExam_UM1_2024SP_SCD",
+            "indent": 0,
+            "url": "https://khcanvas.khu.ac.kr/courses/95555/modules/items/4842205"
           }
         ]
       }
