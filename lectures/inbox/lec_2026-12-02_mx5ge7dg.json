@@ -1,0 +1,3076 @@
+{
+ "id": "lec_2026-12-02_mx5ge7dg",
+ "course": "계량경제학",
+ "title": "계량경제학 14주차",
+ "date": "2026-12-02",
+ "week": 14,
+ "module": "1507919",
+ "lang": "en",
+ "mode": "online",
+ "pdf": "",
+ "pages": 426,
+ "duration": 386224,
+ "log": [
+  {
+   "t": 0,
+   "page": 1
+  },
+  {
+   "t": 300,
+   "page": 2
+  },
+  {
+   "t": 600,
+   "page": 3
+  },
+  {
+   "t": 900,
+   "page": 4
+  },
+  {
+   "t": 1200,
+   "page": 5
+  },
+  {
+   "t": 1500,
+   "page": 6
+  },
+  {
+   "t": 1800,
+   "page": 7
+  },
+  {
+   "t": 2100,
+   "page": 8
+  },
+  {
+   "t": 2400,
+   "page": 9
+  },
+  {
+   "t": 2700,
+   "page": 10
+  },
+  {
+   "t": 3000,
+   "page": 11
+  },
+  {
+   "t": 3300,
+   "page": 12
+  },
+  {
+   "t": 3600,
+   "page": 13
+  },
+  {
+   "t": 3900,
+   "page": 14
+  },
+  {
+   "t": 4219,
+   "page": 15
+  },
+  {
+   "t": 5241,
+   "page": 16
+  },
+  {
+   "t": 6306,
+   "page": 17
+  },
+  {
+   "t": 7279,
+   "page": 18
+  },
+  {
+   "t": 8249,
+   "page": 19
+  },
+  {
+   "t": 9306,
+   "page": 20
+  },
+  {
+   "t": 10243,
+   "page": 21
+  },
+  {
+   "t": 11299,
+   "page": 22
+  },
+  {
+   "t": 12304,
+   "page": 23
+  },
+  {
+   "t": 12919,
+   "page": 24
+  },
+  {
+   "t": 13910,
+   "page": 25
+  },
+  {
+   "t": 14937,
+   "page": 26
+  },
+  {
+   "t": 15849,
+   "page": 27
+  },
+  {
+   "t": 16894,
+   "page": 28
+  },
+  {
+   "t": 17823,
+   "page": 29
+  },
+  {
+   "t": 18598,
+   "page": 30
+  },
+  {
+   "t": 19609,
+   "page": 31
+  },
+  {
+   "t": 20512,
+   "page": 32
+  },
+  {
+   "t": 21509,
+   "page": 33
+  },
+  {
+   "t": 22258,
+   "page": 34
+  },
+  {
+   "t": 23211,
+   "page": 35
+  },
+  {
+   "t": 24223,
+   "page": 36
+  },
+  {
+   "t": 25267,
+   "page": 37
+  },
+  {
+   "t": 25918,
+   "page": 38
+  },
+  {
+   "t": 27002,
+   "page": 39
+  },
+  {
+   "t": 28036,
+   "page": 40
+  },
+  {
+   "t": 29053,
+   "page": 41
+  },
+  {
+   "t": 29578,
+   "page": 42
+  },
+  {
+   "t": 30556,
+   "page": 43
+  },
+  {
+   "t": 31563,
+   "page": 44
+  },
+  {
+   "t": 32473,
+   "page": 45
+  },
+  {
+   "t": 33238,
+   "page": 46
+  },
+  {
+   "t": 33621,
+   "page": 47
+  },
+  {
+   "t": 33921,
+   "page": 48
+  },
+  {
+   "t": 34953,
+   "page": 49
+  },
+  {
+   "t": 35872,
+   "page": 50
+  },
+  {
+   "t": 36823,
+   "page": 51
+  },
+  {
+   "t": 37920,
+   "page": 52
+  },
+  {
+   "t": 38959,
+   "page": 53
+  },
+  {
+   "t": 39306,
+   "page": 54
+  },
+  {
+   "t": 40313,
+   "page": 55
+  },
+  {
+   "t": 41574,
+   "page": 56
+  },
+  {
+   "t": 42573,
+   "page": 57
+  },
+  {
+   "t": 43586,
+   "page": 58
+  },
+  {
+   "t": 44218,
+   "page": 59
+  },
+  {
+   "t": 45331,
+   "page": 60
+  },
+  {
+   "t": 46407,
+   "page": 61
+  },
+  {
+   "t": 47438,
+   "page": 62
+  },
+  {
+   "t": 47878,
+   "page": 63
+  },
+  {
+   "t": 48909,
+   "page": 64
+  },
+  {
+   "t": 49861,
+   "page": 65
+  },
+  {
+   "t": 50902,
+   "page": 66
+  },
+  {
+   "t": 51912,
+   "page": 67
+  },
+  {
+   "t": 52840,
+   "page": 68
+  },
+  {
+   "t": 53827,
+   "page": 69
+  },
+  {
+   "t": 54760,
+   "page": 70
+  },
+  {
+   "t": 55825,
+   "page": 71
+  },
+  {
+   "t": 56852,
+   "page": 72
+  },
+  {
+   "t": 57847,
+   "page": 73
+  },
+  {
+   "t": 58787,
+   "page": 74
+  },
+  {
+   "t": 59832,
+   "page": 75
+  },
+  {
+   "t": 60836,
+   "page": 76
+  },
+  {
+   "t": 61799,
+   "page": 77
+  },
+  {
+   "t": 62126,
+   "page": 78
+  },
+  {
+   "t": 63142,
+   "page": 79
+  },
+  {
+   "t": 64188,
+   "page": 80
+  },
+  {
+   "t": 65194,
+   "page": 81
+  },
+  {
+   "t": 66198,
+   "page": 82
+  },
+  {
+   "t": 67256,
+   "page": 83
+  },
+  {
+   "t": 68335,
+   "page": 84
+  },
+  {
+   "t": 69249,
+   "page": 85
+  },
+  {
+   "t": 70310,
+   "page": 86
+  },
+  {
+   "t": 71258,
+   "page": 87
+  },
+  {
+   "t": 72285,
+   "page": 88
+  },
+  {
+   "t": 73047,
+   "page": 89
+  },
+  {
+   "t": 74115,
+   "page": 90
+  },
+  {
+   "t": 75088,
+   "page": 91
+  },
+  {
+   "t": 76270,
+   "page": 92
+  },
+  {
+   "t": 76709,
+   "page": 93
+  },
+  {
+   "t": 77644,
+   "page": 94
+  },
+  {
+   "t": 78049,
+   "page": 95
+  },
+  {
+   "t": 79004,
+   "page": 96
+  },
+  {
+   "t": 79936,
+   "page": 97
+  },
+  {
+   "t": 80369,
+   "page": 98
+  },
+  {
+   "t": 81368,
+   "page": 99
+  },
+  {
+   "t": 82327,
+   "page": 100
+  },
+  {
+   "t": 83278,
+   "page": 101
+  },
+  {
+   "t": 84029,
+   "page": 102
+  },
+  {
+   "t": 85060,
+   "page": 103
+  },
+  {
+   "t": 86119,
+   "page": 104
+  },
+  {
+   "t": 87079,
+   "page": 105
+  },
+  {
+   "t": 87689,
+   "page": 106
+  },
+  {
+   "t": 88490,
+   "page": 107
+  },
+  {
+   "t": 89806,
+   "page": 108
+  },
+  {
+   "t": 92781,
+   "page": 109
+  },
+  {
+   "t": 96025,
+   "page": 110
+  },
+  {
+   "t": 97112,
+   "page": 111
+  },
+  {
+   "t": 98189,
+   "page": 112
+  },
+  {
+   "t": 99213,
+   "page": 113
+  },
+  {
+   "t": 99685,
+   "page": 114
+  },
+  {
+   "t": 100463,
+   "page": 115
+  },
+  {
+   "t": 100763,
+   "page": 116
+  },
+  {
+   "t": 101821,
+   "page": 117
+  },
+  {
+   "t": 102788,
+   "page": 118
+  },
+  {
+   "t": 103345,
+   "page": 119
+  },
+  {
+   "t": 104226,
+   "page": 120
+  },
+  {
+   "t": 105491,
+   "page": 121
+  },
+  {
+   "t": 105949,
+   "page": 122
+  },
+  {
+   "t": 106903,
+   "page": 123
+  },
+  {
+   "t": 108017,
+   "page": 124
+  },
+  {
+   "t": 109055,
+   "page": 125
+  },
+  {
+   "t": 110108,
+   "page": 126
+  },
+  {
+   "t": 110665,
+   "page": 127
+  },
+  {
+   "t": 111605,
+   "page": 128
+  },
+  {
+   "t": 112592,
+   "page": 129
+  },
+  {
+   "t": 113625,
+   "page": 130
+  },
+  {
+   "t": 114325,
+   "page": 131
+  },
+  {
+   "t": 115407,
+   "page": 132
+  },
+  {
+   "t": 116337,
+   "page": 133
+  },
+  {
+   "t": 117430,
+   "page": 134
+  },
+  {
+   "t": 117985,
+   "page": 135
+  },
+  {
+   "t": 119049,
+   "page": 136
+  },
+  {
+   "t": 120076,
+   "page": 137
+  },
+  {
+   "t": 121073,
+   "page": 138
+  },
+  {
+   "t": 121645,
+   "page": 139
+  },
+  {
+   "t": 122360,
+   "page": 140
+  },
+  {
+   "t": 123307,
+   "page": 141
+  },
+  {
+   "t": 124349,
+   "page": 142
+  },
+  {
+   "t": 125305,
+   "page": 143
+  },
+  {
+   "t": 126329,
+   "page": 144
+  },
+  {
+   "t": 127336,
+   "page": 145
+  },
+  {
+   "t": 128359,
+   "page": 146
+  },
+  {
+   "t": 128966,
+   "page": 147
+  },
+  {
+   "t": 129309,
+   "page": 148
+  },
+  {
+   "t": 130520,
+   "page": 149
+  },
+  {
+   "t": 131497,
+   "page": 150
+  },
+  {
+   "t": 132582,
+   "page": 151
+  },
+  {
+   "t": 133544,
+   "page": 152
+  },
+  {
+   "t": 134504,
+   "page": 153
+  },
+  {
+   "t": 135579,
+   "page": 154
+  },
+  {
+   "t": 136505,
+   "page": 155
+  },
+  {
+   "t": 137500,
+   "page": 156
+  },
+  {
+   "t": 138419,
+   "page": 157
+  },
+  {
+   "t": 139345,
+   "page": 158
+  },
+  {
+   "t": 140363,
+   "page": 159
+  },
+  {
+   "t": 141331,
+   "page": 160
+  },
+  {
+   "t": 142236,
+   "page": 161
+  },
+  {
+   "t": 143144,
+   "page": 162
+  },
+  {
+   "t": 144078,
+   "page": 163
+  },
+  {
+   "t": 145112,
+   "page": 164
+  },
+  {
+   "t": 146198,
+   "page": 165
+  },
+  {
+   "t": 146598,
+   "page": 166
+  },
+  {
+   "t": 147636,
+   "page": 167
+  },
+  {
+   "t": 148710,
+   "page": 168
+  },
+  {
+   "t": 149711,
+   "page": 169
+  },
+  {
+   "t": 150626,
+   "page": 170
+  },
+  {
+   "t": 151694,
+   "page": 171
+  },
+  {
+   "t": 152974,
+   "page": 172
+  },
+  {
+   "t": 153859,
+   "page": 173
+  },
+  {
+   "t": 154892,
+   "page": 174
+  },
+  {
+   "t": 155971,
+   "page": 175
+  },
+  {
+   "t": 156891,
+   "page": 176
+  },
+  {
+   "t": 157518,
+   "page": 177
+  },
+  {
+   "t": 158471,
+   "page": 178
+  },
+  {
+   "t": 159428,
+   "page": 179
+  },
+  {
+   "t": 160333,
+   "page": 180
+  },
+  {
+   "t": 161178,
+   "page": 181
+  },
+  {
+   "t": 162118,
+   "page": 182
+  },
+  {
+   "t": 163125,
+   "page": 183
+  },
+  {
+   "t": 164124,
+   "page": 184
+  },
+  {
+   "t": 164839,
+   "page": 185
+  },
+  {
+   "t": 165838,
+   "page": 186
+  },
+  {
+   "t": 166800,
+   "page": 187
+  },
+  {
+   "t": 167796,
+   "page": 188
+  },
+  {
+   "t": 168498,
+   "page": 189
+  },
+  {
+   "t": 169508,
+   "page": 190
+  },
+  {
+   "t": 170418,
+   "page": 191
+  },
+  {
+   "t": 171356,
+   "page": 192
+  },
+  {
+   "t": 172158,
+   "page": 193
+  },
+  {
+   "t": 173183,
+   "page": 194
+  },
+  {
+   "t": 174180,
+   "page": 195
+  },
+  {
+   "t": 175155,
+   "page": 196
+  },
+  {
+   "t": 175818,
+   "page": 197
+  },
+  {
+   "t": 176905,
+   "page": 198
+  },
+  {
+   "t": 177344,
+   "page": 199
+  },
+  {
+   "t": 177662,
+   "page": 200
+  },
+  {
+   "t": 178141,
+   "page": 201
+  },
+  {
+   "t": 178519,
+   "page": 202
+  },
+  {
+   "t": 178836,
+   "page": 203
+  },
+  {
+   "t": 179478,
+   "page": 204
+  },
+  {
+   "t": 180447,
+   "page": 205
+  },
+  {
+   "t": 181353,
+   "page": 206
+  },
+  {
+   "t": 182584,
+   "page": 207
+  },
+  {
+   "t": 183138,
+   "page": 208
+  },
+  {
+   "t": 184172,
+   "page": 209
+  },
+  {
+   "t": 185156,
+   "page": 210
+  },
+  {
+   "t": 186128,
+   "page": 211
+  },
+  {
+   "t": 186798,
+   "page": 212
+  },
+  {
+   "t": 187774,
+   "page": 213
+  },
+  {
+   "t": 188760,
+   "page": 214
+  },
+  {
+   "t": 189827,
+   "page": 215
+  },
+  {
+   "t": 190458,
+   "page": 216
+  },
+  {
+   "t": 191231,
+   "page": 217
+  },
+  {
+   "t": 192250,
+   "page": 218
+  },
+  {
+   "t": 193167,
+   "page": 219
+  },
+  {
+   "t": 194115,
+   "page": 220
+  },
+  {
+   "t": 195191,
+   "page": 221
+  },
+  {
+   "t": 196137,
+   "page": 222
+  },
+  {
+   "t": 197145,
+   "page": 223
+  },
+  {
+   "t": 197775,
+   "page": 224
+  },
+  {
+   "t": 198841,
+   "page": 225
+  },
+  {
+   "t": 199153,
+   "page": 226
+  },
+  {
+   "t": 200109,
+   "page": 227
+  },
+  {
+   "t": 201061,
+   "page": 228
+  },
+  {
+   "t": 201436,
+   "page": 229
+  },
+  {
+   "t": 202555,
+   "page": 230
+  },
+  {
+   "t": 203481,
+   "page": 231
+  },
+  {
+   "t": 204384,
+   "page": 232
+  },
+  {
+   "t": 205095,
+   "page": 233
+  },
+  {
+   "t": 206119,
+   "page": 234
+  },
+  {
+   "t": 207178,
+   "page": 235
+  },
+  {
+   "t": 208246,
+   "page": 236
+  },
+  {
+   "t": 208756,
+   "page": 237
+  },
+  {
+   "t": 209812,
+   "page": 238
+  },
+  {
+   "t": 210923,
+   "page": 239
+  },
+  {
+   "t": 212171,
+   "page": 240
+  },
+  {
+   "t": 213486,
+   "page": 241
+  },
+  {
+   "t": 214522,
+   "page": 242
+  },
+  {
+   "t": 215541,
+   "page": 243
+  },
+  {
+   "t": 216075,
+   "page": 244
+  },
+  {
+   "t": 217156,
+   "page": 245
+  },
+  {
+   "t": 218066,
+   "page": 246
+  },
+  {
+   "t": 219042,
+   "page": 247
+  },
+  {
+   "t": 220034,
+   "page": 248
+  },
+  {
+   "t": 221023,
+   "page": 249
+  },
+  {
+   "t": 221977,
+   "page": 250
+  },
+  {
+   "t": 223038,
+   "page": 251
+  },
+  {
+   "t": 224095,
+   "page": 252
+  },
+  {
+   "t": 225091,
+   "page": 253
+  },
+  {
+   "t": 226039,
+   "page": 254
+  },
+  {
+   "t": 227001,
+   "page": 255
+  },
+  {
+   "t": 227920,
+   "page": 256
+  },
+  {
+   "t": 228866,
+   "page": 257
+  },
+  {
+   "t": 229947,
+   "page": 258
+  },
+  {
+   "t": 230879,
+   "page": 259
+  },
+  {
+   "t": 231792,
+   "page": 260
+  },
+  {
+   "t": 232814,
+   "page": 261
+  },
+  {
+   "t": 233773,
+   "page": 262
+  },
+  {
+   "t": 234766,
+   "page": 263
+  },
+  {
+   "t": 235752,
+   "page": 264
+  },
+  {
+   "t": 236769,
+   "page": 265
+  },
+  {
+   "t": 237757,
+   "page": 266
+  },
+  {
+   "t": 238771,
+   "page": 267
+  },
+  {
+   "t": 239849,
+   "page": 268
+  },
+  {
+   "t": 240681,
+   "page": 269
+  },
+  {
+   "t": 241705,
+   "page": 270
+  },
+  {
+   "t": 242717,
+   "page": 271
+  },
+  {
+   "t": 243792,
+   "page": 272
+  },
+  {
+   "t": 244121,
+   "page": 273
+  },
+  {
+   "t": 245206,
+   "page": 274
+  },
+  {
+   "t": 246159,
+   "page": 275
+  },
+  {
+   "t": 247158,
+   "page": 276
+  },
+  {
+   "t": 248122,
+   "page": 277
+  },
+  {
+   "t": 249132,
+   "page": 278
+  },
+  {
+   "t": 250091,
+   "page": 279
+  },
+  {
+   "t": 251162,
+   "page": 280
+  },
+  {
+   "t": 252490,
+   "page": 281
+  },
+  {
+   "t": 253183,
+   "page": 282
+  },
+  {
+   "t": 254181,
+   "page": 283
+  },
+  {
+   "t": 255041,
+   "page": 284
+  },
+  {
+   "t": 256106,
+   "page": 285
+  },
+  {
+   "t": 257156,
+   "page": 286
+  },
+  {
+   "t": 258246,
+   "page": 287
+  },
+  {
+   "t": 258701,
+   "page": 288
+  },
+  {
+   "t": 259675,
+   "page": 289
+  },
+  {
+   "t": 260646,
+   "page": 290
+  },
+  {
+   "t": 261586,
+   "page": 291
+  },
+  {
+   "t": 262361,
+   "page": 292
+  },
+  {
+   "t": 263327,
+   "page": 293
+  },
+  {
+   "t": 264441,
+   "page": 294
+  },
+  {
+   "t": 265516,
+   "page": 295
+  },
+  {
+   "t": 266022,
+   "page": 296
+  },
+  {
+   "t": 267087,
+   "page": 297
+  },
+  {
+   "t": 268136,
+   "page": 298
+  },
+  {
+   "t": 269104,
+   "page": 299
+  },
+  {
+   "t": 269683,
+   "page": 300
+  },
+  {
+   "t": 270262,
+   "page": 301
+  },
+  {
+   "t": 271215,
+   "page": 302
+  },
+  {
+   "t": 272257,
+   "page": 303
+  },
+  {
+   "t": 273313,
+   "page": 304
+  },
+  {
+   "t": 274304,
+   "page": 305
+  },
+  {
+   "t": 275371,
+   "page": 306
+  },
+  {
+   "t": 276323,
+   "page": 307
+  },
+  {
+   "t": 276973,
+   "page": 308
+  },
+  {
+   "t": 277939,
+   "page": 309
+  },
+  {
+   "t": 278855,
+   "page": 310
+  },
+  {
+   "t": 279904,
+   "page": 311
+  },
+  {
+   "t": 280633,
+   "page": 312
+  },
+  {
+   "t": 281667,
+   "page": 313
+  },
+  {
+   "t": 282610,
+   "page": 314
+  },
+  {
+   "t": 283551,
+   "page": 315
+  },
+  {
+   "t": 284293,
+   "page": 316
+  },
+  {
+   "t": 285240,
+   "page": 317
+  },
+  {
+   "t": 286238,
+   "page": 318
+  },
+  {
+   "t": 287325,
+   "page": 319
+  },
+  {
+   "t": 287954,
+   "page": 320
+  },
+  {
+   "t": 288993,
+   "page": 321
+  },
+  {
+   "t": 289918,
+   "page": 322
+  },
+  {
+   "t": 290994,
+   "page": 323
+  },
+  {
+   "t": 291613,
+   "page": 324
+  },
+  {
+   "t": 292562,
+   "page": 325
+  },
+  {
+   "t": 293548,
+   "page": 326
+  },
+  {
+   "t": 294469,
+   "page": 327
+  },
+  {
+   "t": 295273,
+   "page": 328
+  },
+  {
+   "t": 296210,
+   "page": 329
+  },
+  {
+   "t": 297160,
+   "page": 330
+  },
+  {
+   "t": 298218,
+   "page": 331
+  },
+  {
+   "t": 298933,
+   "page": 332
+  },
+  {
+   "t": 299842,
+   "page": 333
+  },
+  {
+   "t": 300811,
+   "page": 334
+  },
+  {
+   "t": 301753,
+   "page": 335
+  },
+  {
+   "t": 302593,
+   "page": 336
+  },
+  {
+   "t": 303569,
+   "page": 337
+  },
+  {
+   "t": 304478,
+   "page": 338
+  },
+  {
+   "t": 305472,
+   "page": 339
+  },
+  {
+   "t": 306438,
+   "page": 340
+  },
+  {
+   "t": 307507,
+   "page": 341
+  },
+  {
+   "t": 308592,
+   "page": 342
+  },
+  {
+   "t": 309579,
+   "page": 343
+  },
+  {
+   "t": 310644,
+   "page": 344
+  },
+  {
+   "t": 311618,
+   "page": 345
+  },
+  {
+   "t": 312549,
+   "page": 346
+  },
+  {
+   "t": 313494,
+   "page": 347
+  },
+  {
+   "t": 314704,
+   "page": 348
+  },
+  {
+   "t": 315749,
+   "page": 349
+  },
+  {
+   "t": 316830,
+   "page": 350
+  },
+  {
+   "t": 317903,
+   "page": 351
+  },
+  {
+   "t": 318909,
+   "page": 352
+  },
+  {
+   "t": 319850,
+   "page": 353
+  },
+  {
+   "t": 320834,
+   "page": 354
+  },
+  {
+   "t": 321844,
+   "page": 355
+  },
+  {
+   "t": 322842,
+   "page": 356
+  },
+  {
+   "t": 323894,
+   "page": 357
+  },
+  {
+   "t": 324857,
+   "page": 358
+  },
+  {
+   "t": 325921,
+   "page": 359
+  },
+  {
+   "t": 326919,
+   "page": 360
+  },
+  {
+   "t": 327849,
+   "page": 361
+  },
+  {
+   "t": 328925,
+   "page": 362
+  },
+  {
+   "t": 329422,
+   "page": 363
+  },
+  {
+   "t": 330522,
+   "page": 364
+  },
+  {
+   "t": 330822,
+   "page": 365
+  },
+  {
+   "t": 331873,
+   "page": 366
+  },
+  {
+   "t": 332861,
+   "page": 367
+  },
+  {
+   "t": 333844,
+   "page": 368
+  },
+  {
+   "t": 334782,
+   "page": 369
+  },
+  {
+   "t": 335695,
+   "page": 370
+  },
+  {
+   "t": 336697,
+   "page": 371
+  },
+  {
+   "t": 337754,
+   "page": 372
+  },
+  {
+   "t": 338064,
+   "page": 373
+  },
+  {
+   "t": 339024,
+   "page": 374
+  },
+  {
+   "t": 339979,
+   "page": 375
+  },
+  {
+   "t": 340966,
+   "page": 376
+  },
+  {
+   "t": 341726,
+   "page": 377
+  },
+  {
+   "t": 342738,
+   "page": 378
+  },
+  {
+   "t": 343766,
+   "page": 379
+  },
+  {
+   "t": 344760,
+   "page": 380
+  },
+  {
+   "t": 345386,
+   "page": 381
+  },
+  {
+   "t": 346363,
+   "page": 382
+  },
+  {
+   "t": 347370,
+   "page": 383
+  },
+  {
+   "t": 348343,
+   "page": 384
+  },
+  {
+   "t": 349045,
+   "page": 385
+  },
+  {
+   "t": 350006,
+   "page": 386
+  },
+  {
+   "t": 350959,
+   "page": 387
+  },
+  {
+   "t": 352035,
+   "page": 388
+  },
+  {
+   "t": 352705,
+   "page": 389
+  },
+  {
+   "t": 353775,
+   "page": 390
+  },
+  {
+   "t": 354723,
+   "page": 391
+  },
+  {
+   "t": 355759,
+   "page": 392
+  },
+  {
+   "t": 356365,
+   "page": 393
+  },
+  {
+   "t": 357390,
+   "page": 394
+  },
+  {
+   "t": 358449,
+   "page": 395
+  },
+  {
+   "t": 359002,
+   "page": 396
+  },
+  {
+   "t": 359964,
+   "page": 397
+  },
+  {
+   "t": 360956,
+   "page": 398
+  },
+  {
+   "t": 361868,
+   "page": 399
+  },
+  {
+   "t": 362786,
+   "page": 400
+  },
+  {
+   "t": 363625,
+   "page": 401
+  },
+  {
+   "t": 364614,
+   "page": 402
+  },
+  {
+   "t": 365571,
+   "page": 403
+  },
+  {
+   "t": 366594,
+   "page": 404
+  },
+  {
+   "t": 367285,
+   "page": 405
+  },
+  {
+   "t": 368353,
+   "page": 406
+  },
+  {
+   "t": 369357,
+   "page": 407
+  },
+  {
+   "t": 370382,
+   "page": 408
+  },
+  {
+   "t": 370946,
+   "page": 409
+  },
+  {
+   "t": 371938,
+   "page": 410
+  },
+  {
+   "t": 373030,
+   "page": 411
+  },
+  {
+   "t": 374071,
+   "page": 412
+  },
+  {
+   "t": 374605,
+   "page": 413
+  },
+  {
+   "t": 375691,
+   "page": 414
+  },
+  {
+   "t": 376766,
+   "page": 415
+  },
+  {
+   "t": 377770,
+   "page": 416
+  },
+  {
+   "t": 378265,
+   "page": 417
+  },
+  {
+   "t": 379373,
+   "page": 418
+  },
+  {
+   "t": 380452,
+   "page": 419
+  },
+  {
+   "t": 381554,
+   "page": 420
+  },
+  {
+   "t": 381925,
+   "page": 421
+  },
+  {
+   "t": 382870,
+   "page": 422
+  },
+  {
+   "t": 383921,
+   "page": 423
+  },
+  {
+   "t": 384906,
+   "page": 424
+  },
+  {
+   "t": 385585,
+   "page": 425
+  },
+  {
+   "t": 386212,
+   "page": 426
+  }
+ ],
+ "slides": [
+  {
+   "page": 1,
+   "en": "Right. So, let's talk about that. And makes people very interesting and etc. So, I you to think about this. This is one example. Okay? And this paper uh is It is a little bit of a they they need a lot of analysis comparing Korea and US talking about monetary and non-monetary aspect of work or workplace conditions. So there are a couple of things that we can, you know, I would focus on, okay? So tenure is very important because nowadays um people think about that job security is not guaranteed anymore. So we expect that we will change jobs more often, you know, in the future, or that is not certainly um so we talk about workers and firms, both newly asked question like how can they retain the priorities to workplace. So they change the culture or should they increase the flexibility. Something like that. You can check from the data. In the data nowadays, we have the data with the workers and firms, and then we see how and then there is the panel data. So you can check how the you know, firm's policy affect workers tenure. Um and then this especially I would check like the recent changes in the workplace conditions. Like but now we have more flexibility, like you can claim and pay absence. You are sick, something like that. So there's a lot of flexibility. Um uh there's a lot of training opportunities, so I I I think those are very interesting. So the first thing is I would I would check how the workplace culture or um flexibility affected tenure. And that can be one particular question. Another question I would ask is uh training. There is something about training, training opportunities. How the specific factor then make the workers stay the same job, right? And that is super relevant nowadays. with AI, that has changed tremendously. Like it used to be big companies, recruit college graduate and they invest a lot on each individual. Firms as a specific capital, and then the individual become very loyal. And then they have a high earning. Uh but that you know, I don't know how how much it was today because now people say that labor market will change in a way that they don't like the institutions, workers, but then you you will have some experience somewhere and then once you are good enough, you will be recruited by the firms, right? And then if that is okay, like a previous the so mobility was very low in Korea, but now the job mobility will increase. And then how does that affect the incentive of firms to train their own workers? I think that it is a very complicated. So I would talk about the training. Who need to finance the training? or the workers? And actually, Korea has a training program, government actually noticed that. Firms had less incentive to train workers because there there will be more mobility in the labor market. And then firm has incentive in training their own worker if they know that worker will stay in this firm. Right? Then it is not a waste of their money. It would they train them and they will be good, like they they learn a lot and they move to another firm that is based on their own money. So then you have a less incentive. So that's the reason why government try to help college educate. Uh college experience and then they so if it is like a general human capital should be financed by individual, or the government, and firm specific human capital, is financed by the firm. Now, Korea has a lot of firm specific human capital investment during their, you know, work",
+   "ko": "맞아요. 그럼 그 얘기를 해보죠. 그리고 사람들이 매우 흥미로워하고 등등. 그래서 저는 여러분이 이것에 대해 생각해보길 바랍니다. 이게 한 가지 예입니다. 그리고 이 논문은 어 그건 약간 좀 그들이 많은 것이 필요하다는 분석이 필요해요. 한국과 미국을 비교하는 이야기인데, 주로 통화 및 비통화적 측면에 대한 이야기예요. 직장이나 근무 조건에 대한. 그래서 몇 가지 우리가 할 수 있는 것들이 있는데, 저는 여기에 집중할 거예요, 알겠죠? 그래서 재직 기간은 매우 중요해요. 왜냐하면 요즘 사람들은 생각해요 그 직업이 안정적이라고 보장되지 않는다고 생각해요. 그래서 우리는 직업을 바꿀 것이라고 예상해요, 미래에는요, 아니면 그게 확실하지 않다는 거죠. 그래서 우리는 근로자와 기업에 대해 이야기하는데, 둘 다 새로 요청받은 질문처럼 어떻게 그들이 유지할 수 있는지 우선순위를 직장에 대해. 그래서 그들이 문화를 바꾸는지 아니면 유연성을 높여야 하는지. 그런 식이죠. 여러분은 데이터에서 확인할 수 있어요. 데이터에서 요즘은 우리가 근로자와 기업에 대한 데이터가 있고, 그 다음엔 어떻게 그리고 패널 데이터가 있어요. 그래서 여러분은 확인할 수 있어요, 어떻게 그, 아시잖아요, 기업의 정책이 근로자에게 미치는 영향을. 음, 그리고 이 특히 저는 확인하고 싶어요, 예를 들어 최근의 변화 같은 것들요. 근무 조건의. 하지만 지금은 더 많은 유연성이 있고, 예를 들어 청구할 수 있죠. 그리고 급여를 결근으로. 당신은 아프거나, 그런 식이죠. 그래서 많은 유연성이 있어요. 음, 어 많은 교육 기회가 있어서, 저는 그것들이 매우 흥미롭다고 생각해요. 그래서 첫 번째는 제가 근무 조건이 어떻게 변했는지 아니면 음 유연성이 근무 조건에 미치는 영향이에요. 그리고 그건 하나의 특정 질문이 될 수 있어요. 또 다른 질문은 제가 할 질문은 이거예요. 어 교육이에요. 교육에 대한 내용이 있는데, 교육 기회요. 어떻게 특정 요인이 그러면 근로자가 같은 직장에 머물게 하는지, 맞죠? 그리고 그건 요즘 아주 관련이 깊어요. AI와 함께, 그게 엄청나게 변했죠. 예전에는 대기업이었는데, 신입 사원을 채용하고 그들이 많은 투자를 했어요. 각 개인에게. 기업은 특정 자본으로서, 그리고 그 개인이 매우 충성스러워졌어요. 그리고 그들은 높은 수입을 얻게 되었죠. 하지만 그게 아시잖아요, 그게 얼마나 오늘날인지 모르겠어요, 왜냐하면 지금은 사람들은 이렇게 말해요, 노동 시장이 변할 것이라고, 그들이 좋아하지 않는 제도나 근로자들, 하지만 당신은 어떤 경험을 하게 될 것이고, 일단 충분히 잘하게 되면, 당신은 스카우트될 거예요, 그 기업에 의해, 맞죠? 그리고 그런 다음 만약 그게 괜찮다면, 이전처럼 그 그래서 이동성이 매우 낮았던 한국이지만, 이제는 직업 이동성이 증가할 거예요. 그리고 그러면 그것이 기업의 인센티브에 어떤 영향을 미치는지 궁금해요? 제 생각에는 그게 매우 복잡한 문제예요. 그래서 저는 교육에 대해 이야기하고 싶어요. 누가 교육비를 부담해야 할까요? 아니면 근로자가? 그리고 사실, 한국은 교육 프로그램이 있는데, 정부가 실제로 그걸 알아차렸어요. 기업들은 교육에 대한 인센티브가 적었어요, 왜냐하면 노동 시장에 더 많은 이동성이 있을 테니까요. 그리고 기업은 인센티브가 있어요, 자체 직원을 교육하는 데, 만약 그들이 그 직원이 이 회사에 머물 것이라는 것을 안다면요. 그러면 그들의 자원을 낭비하는 것이 아니죠. 그들이 교육하면 그들은 좋은 상태가 될 것이고, 그들은 많은 것을 배우고 다른 회사로 이직하는데, 그건 그들의 돈을 기반으로 한 것이죠. 그래서 인센티브가 적어지죠. 그래서 정부가 교육을 지원하려고 하는 이유입니다. 대학 교육을요. 어, 대학 경험과 그리고 나서 그들은 그래서 만약 그게 마치 일반적인 인적 자본이라면 누가 부담해야 할까요, 개인인가요, 아니면 정부인가요, 그리고 기업 특화 인적 자본은, 그건 누가 부담해야 할까요, 기업인가요. 이제, 한국에는 많은 기업 특화 인적 자본 투자가 그들의, 뭐 직장 경험",
+   "pdf": "",
+   "pdfPage": 1,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 27,
+     "page": 1,
+     "en": "Right. So, let's talk about that. And makes people very interesting and etc. So, I you to think about this. This is one example. Okay? And this paper uh is It is a little bit of a they they need a lot of analysis comparing Korea and US talking about monetary and non-monetary aspect of work or workplace conditions.",
+     "ko": "맞아요. 그럼 그 얘기를 해보죠. 그리고 사람들이 매우 흥미로워하고 등등. 그래서 저는 여러분이 이것에 대해 생각해보길 바랍니다. 이게 한 가지 예입니다. 그리고 이 논문은 어 그건 약간 좀 그들이 많은 것이 필요하다는 분석이 필요해요. 한국과 미국을 비교하는 이야기인데, 주로 통화 및 비통화적 측면에 대한 이야기예요. 직장이나 근무 조건에 대한.",
+     "src": "gemini"
+    },
+    {
+     "t": 56,
+     "page": 1,
+     "en": "So there are a couple of things that we can, you know, I would focus on, okay? So tenure is very important because nowadays um people think about that job security is not guaranteed anymore. So we expect that we will change jobs more often, you know, in the future, or that is not certainly um so we talk about workers and firms, both newly asked question like how can they retain the priorities to workplace.",
+     "ko": "그래서 몇 가지 우리가 할 수 있는 것들이 있는데, 저는 여기에 집중할 거예요, 알겠죠? 그래서 재직 기간은 매우 중요해요. 왜냐하면 요즘 사람들은 생각해요 그 직업이 안정적이라고 보장되지 않는다고 생각해요. 그래서 우리는 직업을 바꿀 것이라고 예상해요, 미래에는요, 아니면 그게 확실하지 않다는 거죠. 그래서 우리는 근로자와 기업에 대해 이야기하는데, 둘 다 새로 요청받은 질문처럼 어떻게 그들이 유지할 수 있는지 우선순위를 직장에 대해.",
+     "src": "gemini"
+    },
+    {
+     "t": 91,
+     "page": 1,
+     "en": "So they change the culture or should they increase the flexibility. Something like that. You can check from the data. In the data nowadays, we have the data with the workers and firms, and then we see how and then there is the panel data. So you can check how the you know, firm's policy affect workers tenure.",
+     "ko": "그래서 그들이 문화를 바꾸는지 아니면 유연성을 높여야 하는지. 그런 식이죠. 여러분은 데이터에서 확인할 수 있어요. 데이터에서 요즘은 우리가 근로자와 기업에 대한 데이터가 있고, 그 다음엔 어떻게 그리고 패널 데이터가 있어요. 그래서 여러분은 확인할 수 있어요, 어떻게 그, 아시잖아요, 기업의 정책이 근로자에게 미치는 영향을.",
+     "src": "gemini"
+    },
+    {
+     "t": 115,
+     "page": 1,
+     "en": "Um and then this especially I would check like the recent changes in the workplace conditions. Like but now we have more flexibility, like you can claim and pay absence. You are sick, something like that. So there's a lot of flexibility. Um uh there's a lot of training opportunities, so I I I think those are very interesting.",
+     "ko": "음, 그리고 이 특히 저는 확인하고 싶어요, 예를 들어 최근의 변화 같은 것들요. 근무 조건의. 하지만 지금은 더 많은 유연성이 있고, 예를 들어 청구할 수 있죠. 그리고 급여를 결근으로. 당신은 아프거나, 그런 식이죠. 그래서 많은 유연성이 있어요. 음, 어 많은 교육 기회가 있어서, 저는 그것들이 매우 흥미롭다고 생각해요.",
+     "src": "gemini"
+    },
+    {
+     "t": 145,
+     "page": 1,
+     "en": "So the first thing is I would I would check how the workplace culture or um flexibility affected tenure. And that can be one particular question. Another question I would ask is uh training. There is something about training, training opportunities. How the specific factor then make the workers stay the same job, right? And that is super relevant nowadays.",
+     "ko": "그래서 첫 번째는 제가 근무 조건이 어떻게 변했는지 아니면 음 유연성이 근무 조건에 미치는 영향이에요. 그리고 그건 하나의 특정 질문이 될 수 있어요. 또 다른 질문은 제가 할 질문은 이거예요. 어 교육이에요. 교육에 대한 내용이 있는데, 교육 기회요. 어떻게 특정 요인이 그러면 근로자가 같은 직장에 머물게 하는지, 맞죠? 그리고 그건 요즘 아주 관련이",
+     "src": "gemini"
+    },
+    {
+     "t": 174,
+     "page": 1,
+     "en": "with AI, that has changed tremendously. Like it used to be big companies, recruit college graduate and they invest a lot on each individual. Firms as a specific capital, and then the individual become very loyal. And then they have a high earning. Uh but that you know, I don't know how how much it was today because now people say that labor market will change in a way that they don't like the institutions, workers, but then you you will have some experience somewhere and then once you are good enough, you will be recruited",
+     "ko": "깊어요. AI와 함께, 그게 엄청나게 변했죠. 예전에는 대기업이었는데, 신입 사원을 채용하고 그들이 많은 투자를 했어요. 각 개인에게. 기업은 특정 자본으로서, 그리고 그 개인이 매우 충성스러워졌어요. 그리고 그들은 높은 수입을 얻게 되었죠. 하지만 그게 아시잖아요, 그게 얼마나 오늘날인지 모르겠어요, 왜냐하면 지금은 사람들은 이렇게 말해요, 노동 시장이 변할 것이라고, 그들이 좋아하지 않는 제도나 근로자들, 하지만 당신은 어떤 경험을 하게 될 것이고, 일단 충분히 잘하게 되면, 당신은 스카우트될",
+     "src": "gemini"
+    },
+    {
+     "t": 213,
+     "page": 1,
+     "en": "by the firms, right? And then if that is okay, like a previous the so mobility was very low in Korea, but now the job mobility will increase. And then how does that affect the incentive of firms to train their own workers? I think that it is a very complicated.",
+     "ko": "거예요, 그 기업에 의해, 맞죠? 그리고 그런 다음 만약 그게 괜찮다면, 이전처럼 그 그래서 이동성이 매우 낮았던 한국이지만, 이제는 직업 이동성이 증가할 거예요. 그리고 그러면 그것이 기업의 인센티브에 어떤 영향을 미치는지 궁금해요? 제 생각에는 그게 매우 복잡한 문제예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 235,
+     "page": 1,
+     "en": "So I would talk about the training. Who need to finance the training? or the workers? And actually, Korea has a training program, government actually noticed that. Firms had less incentive to train workers because there there will be more mobility in the labor market.",
+     "ko": "그래서 저는 교육에 대해 이야기하고 싶어요. 누가 교육비를 부담해야 할까요? 아니면 근로자가? 그리고 사실, 한국은 교육 프로그램이 있는데, 정부가 실제로 그걸 알아차렸어요. 기업들은 교육에 대한 인센티브가 적었어요, 왜냐하면 노동 시장에 더 많은 이동성이 있을 테니까요.",
+     "src": "gemini"
+    },
+    {
+     "t": 252,
+     "page": 1,
+     "en": "And then firm has incentive in training their own worker if they know that worker will stay in this firm. Right? Then it is not a waste of their money. It would they train them and they will be good, like they they learn a lot and they move to another firm that is based on their own money. So then you have a less incentive.",
+     "ko": "그리고 기업은 인센티브가 있어요, 자체 직원을 교육하는 데, 만약 그들이 그 직원이 이 회사에 머물 것이라는 것을 안다면요. 그러면 그들의 자원을 낭비하는 것이 아니죠. 그들이 교육하면 그들은 좋은 상태가 될 것이고, 그들은 많은 것을 배우고 다른 회사로 이직하는데, 그건 그들의 돈을 기반으로 한 것이죠. 그래서 인센티브가",
+     "src": "gemini"
+    },
+    {
+     "t": 273,
+     "page": 1,
+     "en": "So that's the reason why government try to help college educate. Uh college experience and then they so if it is like a general human capital should be financed by individual, or the government, and firm specific human capital, is financed by the firm. Now, Korea has a lot of firm specific human capital investment during their, you know, work",
+     "ko": "적어지죠. 그래서 정부가 교육을 지원하려고 하는 이유입니다. 대학 교육을요. 어, 대학 경험과 그리고 나서 그들은 그래서 만약 그게 마치 일반적인 인적 자본이라면 누가 부담해야 할까요, 개인인가요, 아니면 정부인가요, 그리고 기업 특화 인적 자본은, 그건 누가 부담해야 할까요, 기업인가요. 이제, 한국에는 많은 기업 특화 인적 자본 투자가 그들의, 뭐 직장 경험",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "en": "experience. I think we will have more investment at general human capital so I think that that's the, you know, new market. And you know, what kind of training program would be good for the society or would it be for the firm and etc. So that's another question I would ask. I think many ideas like, oh, tuition support. Uh that that is a good idea, right? So it says that currently uh workers stay in the firm with tuition support. But I'm not so sure. Whether that will last to be because now if they do, the worker will move to another firm. So then incentive will change. So related to you may you know, share how the training opportunities changes over time after then recently and that would be interesting. Workplace duty is also very relevant. You know that previously union uh like in Korea, we have a strong union, especially in manufacturing sector. Um, but we didn't have unions in like IT sector. But now we do. So it has changed and then once they have union, the firm actually responds. So if you union looking into the union, how it affects the labor market and etc. would be interesting. Maybe but And one thing we need to think about they already discussed it, we we may think about the reverse causality. But I don't know, good points. They are providing high high career opportunity better opportunity to the workers because they know that the workers, they need to do that to recruit better workers. Uh so it's not imposed you know, the match is very good. Or already. Um But they already discussed that and here I don't like that. It would be interesting a topic to see how different companies have different compensation scheme and how that affects the worker mobility. And then I think focusing on IT sector would be very interesting nowadays because we see that you know, um right. There's a variation in terms of how the compensation is is structured. Uh and how Okay. So, yeah, so those details are interesting, but I would repeat one thing. So, with that being said, and self-care is Yeah, people talk about Matthew a lot. Uh but now we do have a more flexible working hours even for males. But it's interesting because even though it's a flexible, people do not choose to take it because there's a competition in the workplace. So I'm not sure. Anyhow, I think this difference, at least orientation, uh is a very very nice overview of what's happening in the market and then what I like about it is that they they focus not only on uh paternity benefits, but also non- paternity benefit and then fringe benefit. And then now, I think that these fringe benefits are so important to recruit better workers. And just to share the recent literature, they there are many papers trying to use job posting data. You know, the or but those those posting sites, they job posting site they report not only pay from culture, and then fringe benefit. And then they use which company have more applicants and then you know, what is the outcome for that and then so that's another margin. And then now we have firms create workplace",
+   "ko": "중에 있어요. 제 생각에는 우리가 더 많은 일반적인 인적 자본 투자를 할 것 같아서, 그게 바로, 아시다시피 새로운 시장이에요. 그리고 어떤 종류의 교육 프로그램이 좋을까요? 사회나 아니면 개인을 위한 것일까요? 그래서 그게 또 다른 질문이에요. 제 생각에는 많은 아이디어가 있어요, 예를 들어, 등록금 지원 같은 거요. 그건 좋은 아이디어예요, 그렇죠? 그래서 이렇게 말해요, 현재는 어, 근로자들이 회사에 머물고 있는데, 등록금 지원을 받으면서요. 하지만 저는 잘 모르겠어요. 그게 계속될지, 왜냐하면 이제 만약 그렇게 하면, 근로자는 다른 회사로 이직할 테니까요. 그래서 그러면 인센티브가 변할 거예요. 그래서 당신이 알고 있을 수도 있는 공유할 수 있는 교육이 어떻게 진행되는지 시간이 지나면서 변하는지 에 대해 이야기해 볼까요? 그리고 최근에 그리고 그건 흥미로울 거예요. 직장 내 의무는 또한 매우 관련이 있어요. 아시다시피 이전에는 노조가 어, 예를 들어 한국에서는 강력한 노조가 있어요, 특히 제조업 분야에서요. 음, 하지만 우리는 노조가 없었어요. 어, 예를 들어 IT 분야 같은 곳에는요. 하지만 이제는 있어요. 그래서 그것이 변했고, 그리고 일단 그들이 노조를 가지게 되면, 기업은 실제로 대응합니다. 그래서 만약 노조를 살펴보면 그것이 어떻게 노동 시장에 영향을 미치는지, 그리고 기타 등등에 대해 흥미로울 것 같아요. 아마도 하지만 그리고 우리가 해야 할 한 가지는 생각해 볼 것은 그들이 이미 논의했다는 것입니다, 우리는 생각할 수도 있습니다 역방향에 대해. 하지만 저는 모르겠어요, 좋은 지적이에요. 그들은 제공하고 있습니다 높은 높은 경력 기회를 더 나은 기회를 노동자들에게 제공합니다 왜냐하면 그들은 노동자들이 필요하다는 것을 알고 있기 때문입니다. 더 나은 인재를 모집하기 위해서죠. 어 그래서 강요된 것이 아니고, 아시다시피 매칭이 아주 좋습니다. 아니면 이미 그렇습니다. 음 하지만 그들은 이미 그것에 대해 논의했고 여기서 저는 그게 마음에 들지 않아요. 흥미로울 것 같아요. 주제로 어떻게 다른 회사들이 다른 보상을 가지고 있는지 그리고 그것이 노동자의 이동성에 어떤 영향을 미치는지. 그리고 제 생각에는 IT 분야에 집중하는 것이 매우 흥미로울 것 같아요. 왜냐하면 우리는 아시다시피 음 그렇죠. 어떤 차이가 있어요. 어떤 면에서냐면 어떻게 보상이 이루어지는지. 구조화되어 있는지. 어 그리고 어떻게 알겠습니다. 그래서, 네, 그래서 그런 세부 사항은 흥미롭지만, 저는 반복할게요. 한 가지를. 그래서, 그런 점에서 자기 관리 는 네, 사람들은 마태복음에 대해 많이 이야기해요. 어, 하지만 이제 우리는 더 유연한 근무 시간을 가지고 있어요, 남성들도요. 하지만 흥미로운 건 비록 그게 유연하더라도, 사람들은 그것을 선택하지 않아요, 왜냐하면 직장에 경쟁이 있기 때문이죠. 그래서 잘 모르겠어요. 어쨌든, 저는 이 차이가, 적어도 성향에 있어서는, 어, 아주 아주 좋은 개요라고 생각해요. 지금 한국에서 무슨 일이 일어나고 있는지, 그리고 제가 마음에 드는 점은 그들이 단지 육아 휴직뿐만 아니라, 또한 비육아 휴직 혜택에도 집중하고 있다는 점이에요. 그리고 부가 혜택도요. 그리고 이제, 저는 이 부가 혜택들이 너무 중요하다고 생각해요. 더 나은 인재를 채용하기 위해서요. 그리고 그냥 공유하자면, 최근에 문헌에 따르면, 그들은 어, 여러 논문들이 직장 내 구인 데이터를 사용하려고 해요. 있잖아요, 그 또는 하지만 그런 것들은 그 구인 사이트들은, 그 구인 사이트들은 그들이 단지 급여뿐만 아니라 문화에서도 그리고 부가 혜택도 보고해요. 그리고 그들은 어떤 회사가 더 많은 지원자를 가지고 있는지, 그리고 결과가 무엇인지 그리고 그래서 그게 또 다른 마진이에요. 그리고 이제 우리는 기업들이 만들고 직장",
+   "pdf": "",
+   "pdfPage": 2,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 301,
+     "page": 2,
+     "en": "experience. I think we will have more investment at general human capital so I think that that's the, you know, new market. And you know, what kind of training program would be good for the society or would it be for the firm and etc. So that's another question I would ask.",
+     "ko": "중에 있어요. 제 생각에는 우리가 더 많은 일반적인 인적 자본 투자를 할 것 같아서, 그게 바로, 아시다시피 새로운 시장이에요. 그리고 어떤 종류의 교육 프로그램이 좋을까요? 사회나 아니면 개인을 위한 것일까요? 그래서 그게 또 다른 질문이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 320,
+     "page": 2,
+     "en": "I think many ideas like, oh, tuition support. Uh that that is a good idea, right? So it says that currently uh workers stay in the firm with tuition support. But I'm not so sure. Whether that will last to be because now if they do, the worker will move to another firm.",
+     "ko": "제 생각에는 많은 아이디어가 있어요, 예를 들어, 등록금 지원 같은 거요. 그건 좋은 아이디어예요, 그렇죠? 그래서 이렇게 말해요, 현재는 어, 근로자들이 회사에 머물고 있는데, 등록금 지원을 받으면서요. 하지만 저는 잘 모르겠어요. 그게 계속될지, 왜냐하면 이제 만약 그렇게 하면, 근로자는 다른 회사로 이직할 테니까요.",
+     "src": "gemini"
+    },
+    {
+     "t": 342,
+     "page": 2,
+     "en": "So then incentive will change.",
+     "ko": "그래서 그러면 인센티브가 변할 거예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 350,
+     "page": 2,
+     "en": "So related to you may you know, share how the training opportunities changes over time after then recently and that would be interesting. Workplace duty is also very relevant. You know that previously union uh like in Korea, we have a strong union, especially in manufacturing sector.",
+     "ko": "그래서 당신이 알고 있을 수도 있는 공유할 수 있는 교육이 어떻게 진행되는지 시간이 지나면서 변하는지 에 대해 이야기해 볼까요? 그리고 최근에 그리고 그건 흥미로울 거예요. 직장 내 의무는 또한 매우 관련이 있어요. 아시다시피 이전에는 노조가 어, 예를 들어 한국에서는 강력한 노조가 있어요, 특히 제조업 분야에서요.",
+     "src": "gemini"
+    },
+    {
+     "t": 371,
+     "page": 2,
+     "en": "Um, but we didn't have unions in like IT sector. But now we do. So it has changed and then once they have union, the firm actually responds. So if you union looking into the union, how it affects the labor market and etc. would be interesting.",
+     "ko": "음, 하지만 우리는 노조가 없었어요. 어, 예를 들어 IT 분야 같은 곳에는요. 하지만 이제는 있어요. 그래서 그것이 변했고, 그리고 일단 그들이 노조를 가지게 되면, 기업은 실제로 대응합니다. 그래서 만약 노조를 살펴보면 그것이 어떻게 노동 시장에 영향을 미치는지, 그리고 기타 등등에 대해 흥미로울 것 같아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 405,
+     "page": 2,
+     "en": "Maybe but",
+     "ko": "아마도 하지만",
+     "src": "gemini"
+    },
+    {
+     "t": 418,
+     "page": 2,
+     "en": "And one thing we need to think about they already discussed it, we we may think about the reverse causality. But I don't know, good points. They are providing high high career opportunity better opportunity to the workers because they know that the workers, they need to do that to recruit better workers.",
+     "ko": "그리고 우리가 해야 할 한 가지는 생각해 볼 것은 그들이 이미 논의했다는 것입니다, 우리는 생각할 수도 있습니다 역방향에 대해. 하지만 저는 모르겠어요, 좋은 지적이에요. 그들은 제공하고 있습니다 높은 높은 경력 기회를 더 나은 기회를 노동자들에게 제공합니다 왜냐하면 그들은 노동자들이 필요하다는 것을 알고 있기 때문입니다. 더 나은 인재를 모집하기 위해서죠.",
+     "src": "gemini"
+    },
+    {
+     "t": 443,
+     "page": 2,
+     "en": "Uh so it's not imposed you know, the match is very good. Or already. Um",
+     "ko": "어 그래서 강요된 것이 아니고, 아시다시피 매칭이 아주 좋습니다. 아니면 이미 그렇습니다. 음",
+     "src": "gemini"
+    },
+    {
+     "t": 454,
+     "page": 2,
+     "en": "But they already discussed that and here I don't like that.",
+     "ko": "하지만 그들은 이미 그것에 대해 논의했고 여기서 저는 그게 마음에 들지 않아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 465,
+     "page": 2,
+     "en": "It would be interesting a topic to see how different companies have different compensation scheme and how that affects the worker mobility. And then I think focusing on IT sector would be very interesting nowadays because we see that you know, um right. There's a variation in terms of how the compensation is is structured.",
+     "ko": "흥미로울 것 같아요. 주제로 어떻게 다른 회사들이 다른 보상을 가지고 있는지 그리고 그것이 노동자의 이동성에 어떤 영향을 미치는지. 그리고 제 생각에는 IT 분야에 집중하는 것이 매우 흥미로울 것 같아요. 왜냐하면 우리는 아시다시피 음 그렇죠. 어떤 차이가 있어요. 어떤 면에서냐면 어떻게 보상이 이루어지는지. 구조화되어 있는지.",
+     "src": "gemini"
+    },
+    {
+     "t": 494,
+     "page": 2,
+     "en": "Uh and how Okay.",
+     "ko": "어 그리고 어떻게 알겠습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 500,
+     "page": 2,
+     "en": "So, yeah, so those details are interesting, but I would repeat one thing.",
+     "ko": "그래서, 네, 그래서 그런 세부 사항은 흥미롭지만, 저는 반복할게요. 한 가지를.",
+     "src": "gemini"
+    },
+    {
+     "t": 507,
+     "page": 2,
+     "en": "So, with that being said, and self-care is",
+     "ko": "그래서, 그런 점에서 자기 관리 는",
+     "src": "gemini"
+    },
+    {
+     "t": 513,
+     "page": 2,
+     "en": "Yeah, people talk about Matthew a lot. Uh but now we do have a more flexible working hours even for males. But it's interesting because even though it's a flexible, people do not choose to take it because there's a competition in the workplace. So I'm not sure.",
+     "ko": "네, 사람들은 마태복음에 대해 많이 이야기해요. 어, 하지만 이제 우리는 더 유연한 근무 시간을 가지고 있어요, 남성들도요. 하지만 흥미로운 건 비록 그게 유연하더라도, 사람들은 그것을 선택하지 않아요, 왜냐하면 직장에 경쟁이 있기 때문이죠. 그래서 잘 모르겠어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 533,
+     "page": 2,
+     "en": "Anyhow, I think this difference, at least orientation, uh is a very very nice overview of what's happening in the market and then what I like about it is that they they focus not only on uh paternity benefits, but also non- paternity benefit and then fringe benefit.",
+     "ko": "어쨌든, 저는 이 차이가, 적어도 성향에 있어서는, 어, 아주 아주 좋은 개요라고 생각해요. 지금 한국에서 무슨 일이 일어나고 있는지, 그리고 제가 마음에 드는 점은 그들이 단지 육아 휴직뿐만 아니라, 또한 비육아 휴직 혜택에도 집중하고 있다는 점이에요. 그리고 부가",
+     "src": "gemini"
+    },
+    {
+     "t": 552,
+     "page": 2,
+     "en": "And then now, I think that these fringe benefits are so important to recruit better workers. And just to share the recent literature, they there are many papers trying to use job posting data. You know, the or but those those posting sites, they job posting site they report not only pay from culture, and then fringe benefit.",
+     "ko": "혜택도요. 그리고 이제, 저는 이 부가 혜택들이 너무 중요하다고 생각해요. 더 나은 인재를 채용하기 위해서요. 그리고 그냥 공유하자면, 최근에 문헌에 따르면, 그들은 어, 여러 논문들이 직장 내 구인 데이터를 사용하려고 해요. 있잖아요, 그 또는 하지만 그런 것들은 그 구인 사이트들은, 그 구인 사이트들은 그들이 단지 급여뿐만 아니라 문화에서도 그리고 부가 혜택도 보고해요.",
+     "src": "gemini"
+    },
+    {
+     "t": 584,
+     "page": 2,
+     "en": "And then they use which company have more applicants and then you know, what is the outcome for that and then so that's another margin. And then now we have firms create workplace",
+     "ko": "그리고 그들은 어떤 회사가 더 많은 지원자를 가지고 있는지, 그리고 결과가 무엇인지 그리고 그래서 그게 또 다른 마진이에요. 그리고 이제 우리는 기업들이 만들고 직장",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "en": "culture. very much nowadays. They create fun culture to recruit young talent and engineers. So uh it's you know, it can be very interesting topic. Anyhow, um um any uh But then I thought on the other hand, on the other direction we can think of is post competition. So who employees are so different. US union is very Korea very strong. US job mobility is high, Korea very low. And traditionally, Korea uh the mobility measure is high. Uh US. And then it's not like usually Korean workers they care a lot about the initial job and then they stay there for their lifetime. Uh because the labor market is quite rigid in Korean market. So that was the reason why the college ranking etc are so important and etc. But I don't know whether that will last. But comparing US and Korea, and uh discuss what is the institution feature that is causing this difference, that would be very interesting. Okay. And another thing I want to share is Oh, this, I already shared this. Right? Okay, so uh I mentioned that there are many research competition out there. And this is a just so few and then you may be able to find more than that. and I strongly encourage you to consider to participate. And you know, I just heard that Fox they don't just care about whether they uh they won the competition or not, you have what specific experiences to share with them and like interview in the say, oh, I prepared for this one because you know, I was interested in social problem or whatever. So I developed something or I did this topic and even though I didn't win, it was you know, a very good experience of that. Like people encourage to do that. So this is just not you can do, even you would like to do some research survey that economic data, you can consider to participate this competition. And you have enough time. With the AI, you can do it. You can imagine, you know, how long it had or hours to do this research. It was a very we we had to do a lot of tedious jobs, like cleaning the data, checking the code, everything very tedious job. It took a long time for you guys. It's so easy. So I think the competition will be you know, uh it will be easier. I think, you know, not severe, but you know, I don't think you need to worry. 개념을 interest. You can submit. If you have anything I can help, I I would be happy. Um so Yeah. And if you know more than that, please uh you can share with me or your friends. Is there anybody who is preparing for any competition or who is considering to be uh entrepreneur? Startup? Nobody? Okay. Are you participating in any school program that help you to think about startup? Startup? Uh no one? Okay. Okay. So That's something I wanted to share. Uh and also I even know how but um So some people actually can develop useful app. You may think that oh it's not so good for business, but actually some people develop a app",
+   "ko": "문화를 만들어요. 아주 많이요, 요즘은. 그들은 재미있는 문화를 만들어서 젊은 인재를 채용해요. 그리고 엔지니어들을요. 그래서 어, 그건 아시다시피, 매우 흥미로운 주제가 될 수 있어요. 어쨌든, 음 음 어쨌든, 어 하지만 그러면 저는 생각했어요. 반면에, 다른 한편으로는 다른 방향으로 생각할 수 있는 것은 포스트 경쟁입니다. 그래서 누가 직원들을 그렇게 다르게 생각하는지. 미국은 노조가 매우 강하고 한국은 매우 약해요. 미국은 직업 이동성이 높고, 한국은 매우 낮아요. 그리고 전통적으로, 한국은 어, 이동성이 매우 낮아요. 그리고 높아요. 어, 미국은. 그리고 그건 보통 한국 근로자들이 많이 신경 쓰는 것은 초기 직업이고, 그 후에는 평생 그곳에 머무는 것이죠. 왜냐하면 노동 시장이 꽤 경직되어 있기 때문이죠. 그래서 그게 바로 대학들이 대학 순위 등을 중요하게 생각하는 이유이고, 등등이죠. 하지만 그게 얼마나 갈지는 모르겠어요. 하지만 미국과 한국을 비교하면, 그리고 어, 논의해 볼 것은 무엇이 기관의 특징인지 그리고 그것이 왜 이런 차이를 유발하는지, 그건 매우 흥미로울 거예요. 네. 그리고 또 다른 점은 제가 공유하고 싶은 것은 는 오, 이거, 제가 이미 공유했어요. 그렇죠? 네, 그래서 어 제가 언급했듯이 많은 연구 대회가 있어요. 그리고 이건 그냥 몇 가지예요. 그리고 여러분은 할 수 있을지도 몰라요, 그 이상을. 그리고 저는 여러분이 꼭 고려해 보시길 바랍니다. 참여하는 것을요. 그리고 아시다시피, 제가 방금 들었는데 폭스 가 그냥 신경 쓰는 게 아니라 그들이 어 그들이 대회에서 우승했는지 아닌지, 여러분은 어떤 구체적인 경험을 공유할 수 있고 인터뷰 같은 것도 할 수 있어요, 예를 들어, 저는 이걸 준비했어요, 왜냐하면 저는 사회 문제나 뭐 그런 것에 관심이 있었거든요. 그래서 저는 뭔가를 개발했거나 이걸 했어요. 이 주제에 대해서요. 그리고 비록 제가 우승하지는 못했지만, 그건 아주 좋은 경험이었어요. 그런 거에 대한. 예를 들어 사람들은 그렇게 하라고 격려해요. 그래서 이건 그냥 할 수 있는 게 아니라, 여러분이 연구를 하고 싶다면 그 경제적 데이터를 조사할 수 있고, 여러분은 참여하는 것을 고려할 수 있어요. 이 대회에. 그리고 여러분은 충분한 시간이 있어요. AI와 함께라면, 여러분은 할 수 있어요. 여러분은 상상할 수 있어요, 얼마나 오래 걸리는지 그리고 또는 몇 시간이 걸리는지 이 연구를 하는 데. 그건 아주 저희는 많은 노력을 해야 했어요, 예를 들어 데이터를 정리하는 것 같은 것들요. 그리고 코드를 확인하고, 그리고 모든 것을 아주 지루한 작업을 해야 했어요. 시간이 많이 걸렸을 거예요. 이건 정말 쉬워요. 그래서 제 생각에는 그 대회가 정말 아시다시피, 어 그건 정말 쉬울 거예요. 제 생각에는, 아시다시피, 심각하진 않지만, 여러분이 그렇게 할 필요는 없다고 생각해요. 관심사. 여러분은 제출할 수 있어요. 제가 도와드릴 게 있다면, 저는 기꺼이 할게요. 음 그래서 네. 그리고 더 많이 알고 계시다면, 제발 어 저랑 공유해 주시거나 친구들과 공유해 주세요. 혹시 준비하고 계신 분이 계신가요? 아니면 고려하고 계신 분이 계신가요? 어 기업가인가요? 스타트업? 아무도 없나요? 네. 혹시 어떤 학교 프로그램에 참여하고 계신가요? 그게 도움이 되나요? 스타트업에 대해 생각하는 것? 스타트업? 어 아무도 없나요? 네. 네. 그래서 그건 제가 공유하고 싶었던 거예요. 어 그리고 또 저는 어떻게 하는지도 모르지만 음 그래서 어떤 사람들은 실제로 개발할 수 있어요. 유용한 앱을. 당신은 오, 그건 별로 안 좋다고 생각할 수도 있지만, 사실은 어떤 사람들은 앱을 개발해서 그게",
+   "pdf": "",
+   "pdfPage": 3,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 600,
+     "page": 3,
+     "en": "culture. very much nowadays. They create fun culture to recruit young talent and engineers. So uh it's you know, it can be very interesting topic. Anyhow, um um any uh But then I thought on the other hand, on the other direction we can think of is post competition.",
+     "ko": "문화를 만들어요. 아주 많이요, 요즘은. 그들은 재미있는 문화를 만들어서 젊은 인재를 채용해요. 그리고 엔지니어들을요. 그래서 어, 그건 아시다시피, 매우 흥미로운 주제가 될 수 있어요. 어쨌든, 음 음 어쨌든, 어 하지만 그러면 저는 생각했어요. 반면에, 다른 한편으로는 다른 방향으로 생각할 수 있는 것은 포스트 경쟁입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 631,
+     "page": 3,
+     "en": "So who employees are so different. US union is very Korea very strong. US job mobility is high, Korea very low. And traditionally, Korea uh the mobility measure is high. Uh US. And then it's not like usually Korean workers they care a lot about the initial job and then they stay there for their lifetime.",
+     "ko": "그래서 누가 직원들을 그렇게 다르게 생각하는지. 미국은 노조가 매우 강하고 한국은 매우 약해요. 미국은 직업 이동성이 높고, 한국은 매우 낮아요. 그리고 전통적으로, 한국은 어, 이동성이 매우 낮아요. 그리고 높아요. 어, 미국은. 그리고 그건 보통 한국 근로자들이 많이 신경 쓰는 것은 초기 직업이고, 그 후에는 평생 그곳에 머무는",
+     "src": "gemini"
+    },
+    {
+     "t": 661,
+     "page": 3,
+     "en": "Uh because the labor market is quite rigid in Korean market. So that was the reason why the college ranking etc are so important and etc. But I don't know whether that will last. But comparing US and Korea, and uh discuss what is the institution feature that is causing this difference, that would be very interesting.",
+     "ko": "것이죠. 왜냐하면 노동 시장이 꽤 경직되어 있기 때문이죠. 그래서 그게 바로 대학들이 대학 순위 등을 중요하게 생각하는 이유이고, 등등이죠. 하지만 그게 얼마나 갈지는 모르겠어요. 하지만 미국과 한국을 비교하면, 그리고 어, 논의해 볼 것은 무엇이 기관의 특징인지 그리고 그것이 왜 이런 차이를 유발하는지, 그건 매우 흥미로울 거예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 689,
+     "page": 3,
+     "en": "Okay. And another thing I want to share is Oh, this, I already shared this.",
+     "ko": "네. 그리고 또 다른 점은 제가 공유하고 싶은 것은 는 오, 이거, 제가 이미 공유했어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 703,
+     "page": 3,
+     "en": "Right?",
+     "ko": "그렇죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 709,
+     "page": 3,
+     "en": "Okay, so uh I mentioned that there are many research competition out there. And this is a just so few and then you may be able to find more than that. and I strongly encourage you to consider to participate. And you know, I just heard that Fox they don't just care about whether they uh they won the competition or not, you have what specific experiences to share with them and like interview in the say, oh, I prepared for this one because you know, I was interested in social problem or whatever.",
+     "ko": "네, 그래서 어 제가 언급했듯이 많은 연구 대회가 있어요. 그리고 이건 그냥 몇 가지예요. 그리고 여러분은 할 수 있을지도 몰라요, 그 이상을. 그리고 저는 여러분이 꼭 고려해 보시길 바랍니다. 참여하는 것을요. 그리고 아시다시피, 제가 방금 들었는데 폭스 가 그냥 신경 쓰는 게 아니라 그들이 어 그들이 대회에서 우승했는지 아닌지, 여러분은 어떤 구체적인 경험을 공유할 수 있고 인터뷰 같은 것도 할 수 있어요, 예를 들어, 저는 이걸 준비했어요, 왜냐하면 저는 사회 문제나 뭐 그런 것에 관심이",
+     "src": "gemini"
+    },
+    {
+     "t": 753,
+     "page": 3,
+     "en": "So I developed something or I did this topic and even though I didn't win, it was you know, a very good experience of that. Like people encourage to do that. So this is just not you can do, even you would like to do some research survey that economic data, you can consider to participate this competition.",
+     "ko": "있었거든요. 그래서 저는 뭔가를 개발했거나 이걸 했어요. 이 주제에 대해서요. 그리고 비록 제가 우승하지는 못했지만, 그건 아주 좋은 경험이었어요. 그런 거에 대한. 예를 들어 사람들은 그렇게 하라고 격려해요. 그래서 이건 그냥 할 수 있는 게 아니라, 여러분이 연구를 하고 싶다면 그 경제적 데이터를 조사할 수 있고, 여러분은 참여하는 것을 고려할 수 있어요. 이 대회에.",
+     "src": "gemini"
+    },
+    {
+     "t": 776,
+     "page": 3,
+     "en": "And you have enough time. With the AI, you can do it. You can imagine, you know, how long it had or hours to do this research. It was a very we we had to do a lot of tedious jobs, like cleaning the data, checking the code, everything very tedious job. It took a long time for you guys.",
+     "ko": "그리고 여러분은 충분한 시간이 있어요. AI와 함께라면, 여러분은 할 수 있어요. 여러분은 상상할 수 있어요, 얼마나 오래 걸리는지 그리고 또는 몇 시간이 걸리는지 이 연구를 하는 데. 그건 아주 저희는 많은 노력을 해야 했어요, 예를 들어 데이터를 정리하는 것 같은 것들요. 그리고 코드를 확인하고, 그리고 모든 것을 아주 지루한 작업을 해야 했어요. 시간이 많이 걸렸을 거예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 805,
+     "page": 3,
+     "en": "It's so easy. So I think the competition will be you know, uh it will be easier. I think, you know, not severe, but you know, I don't think you need to worry.",
+     "ko": "이건 정말 쉬워요. 그래서 제 생각에는 그 대회가 정말 아시다시피, 어 그건 정말 쉬울 거예요. 제 생각에는, 아시다시피, 심각하진 않지만, 여러분이 그렇게 할 필요는 없다고 생각해요.",
+     "src": "gemini"
+    },
+    {
+     "t": 823,
+     "page": 3,
+     "en": "개념을 interest. You can submit. If you have anything I can help, I I would be happy. Um so Yeah. And if you know more than that, please uh you can share with me or your friends. Is there anybody who is preparing for any competition or who is considering to be uh entrepreneur?",
+     "ko": "관심사. 여러분은 제출할 수 있어요. 제가 도와드릴 게 있다면, 저는 기꺼이 할게요. 음 그래서 네. 그리고 더 많이 알고 계시다면, 제발 어 저랑 공유해 주시거나 친구들과 공유해 주세요. 혹시 준비하고 계신 분이 계신가요? 아니면 고려하고 계신 분이 계신가요? 어 기업가인가요?",
+     "src": "gemini"
+    },
+    {
+     "t": 850,
+     "page": 3,
+     "en": "Startup? Nobody? Okay.",
+     "ko": "스타트업? 아무도 없나요? 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 856,
+     "page": 3,
+     "en": "Are you participating in any school program that help you to think about startup? Startup? Uh no one? Okay.",
+     "ko": "혹시 어떤 학교 프로그램에 참여하고 계신가요? 그게 도움이 되나요? 스타트업에 대해 생각하는 것? 스타트업? 어 아무도 없나요? 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 871,
+     "page": 3,
+     "en": "Okay. So",
+     "ko": "네. 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 878,
+     "page": 3,
+     "en": "That's something I wanted to share. Uh and also I even know how but um So some people actually can develop useful app. You may think that oh it's not so good for business, but actually some people develop a app",
+     "ko": "그건 제가 공유하고 싶었던 거예요. 어 그리고 또 저는 어떻게 하는지도 모르지만 음 그래서 어떤 사람들은 실제로 개발할 수 있어요. 유용한 앱을. 당신은 오, 그건 별로 안 좋다고 생각할 수도 있지만, 사실은 어떤 사람들은 앱을 개발해서 그게",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "en": "that increase the efficiency in the public service. Okay. Or, you know, add Yeah, there's a very big company I forgot the name. But some people you know, uh the doctors cannot rely on AI to do the older job. They need their own judgment, right? But what AI can do is that AI can summarize the history and find like research. And then that, you know, some people made that app. to search. the new research, relevant research outcome. And give that information to doctors. And then that app is really, you know, it's it's a huge success. So I'm just saying that we research is not completely irrelevant to running a business nowadays. If you figure out that, you know, organizing information or producting way, how to organize information or productively I think you can do that. All right. So we So, I'm going to um So, the motivation is leading probably more about is has some of that. It is that we want to estimate whether the outcome is one or zero. by changing the control variables, like gender, race, education, and see how the outcome changes. But by nature, if the outcome is dummy variable, the expected value of the outcome is interpreted as a probability. And by nature, probability cannot exceed one or cannot be negative, with linear probability model or the predicted value can go beyond that domain. So, that's one thing and the second thing is that even though OLS would be good, to predict that average effect of the probability, it may be not so good at predicting the probability, how the probability changes when we deviate from the average characteristics. So, in order to have a better fit, people use probit and logit models as well. I'm not saying that we always use probit and logit model. Still, linear probability model is widely used in the literature. But I think this is a good complement. Okay? So probit and logit model actually try to this binary variable. So this is called as a latent variable. Okay? So the probability of Y equals one, X, the probability of some latent variable is which is not observable is is greater than is uh uh Yes. greater than certain cutoff value. Okay? Okay. And this is latent variable is a function of control variable, and the random component. So we don't observe the random component. But we know that the latent variable is combination of a certain characteristic and random component. So this probit model has some structural interpretation is that we we consider a latent variable so that if the latent variable takes value that is greater than zero or whatever number, this is a definition number, usually we we can adjust the constant variable, constant. to make it zero, okay? is greater than zero, then the outcome is going to be one, that is our interpretation. So Y is one if it equals is greater than zero. And this is zero, It will be no, this relationship. We can model this relationship like this. So, if Z",
+   "ko": "수익을 높여주는 공공 부문의 효율성을 높여줘요. 네. 아니면, 뭐, 추가해서 네, 아주 큰 회사가 있는데 이름이 생각 안 나네요. 하지만 어떤 사람들은 어 그러니까 어 그 의사들이 의존할 수 없는 AI에 의존해서 더 오래된 일을 할 수 없어요. 그들은 자신의 판단이 필요하죠, 그렇죠? 하지만 AI가 할 수 있는 것은 AI가 환자의 병력을 요약하고 찾아낼 수 있다는 거예요. 예를 들어 연구 같은 거요. 그리고 어떤 사람들은 그 앱을 만들었어요. 검색하기 위해서요. 새로운 연구, 관련 연구 결과를요. 그리고 그 정보를 의사에게 제공해요. 그리고 그 앱은 정말 그러니까, 그건 엄청난 성공이에요. 그래서 제가 말하려는 건 우리가 연구가 완벽하지 않다는 거예요. 연구를 운영하는 것과 완전히 무관하지 않아요. 만약 당신이 알아낸다면 그건, 그러니까, 정보를 정리하는 것이나 제품을 만드는 방법, 정보를 어떻게 정리하거나 생산적으로 하는 것이 가능하다고 생각해요. 알겠습니다. 그래서 그래서, 음 그래서, 동기 부여는 이끌고 있는 것 같아요. 그건 어느 정도 그래요. 그건 우리가 추정하고 싶은 것이 결과가 1인지 0인지입니다. 변화를 통해 제어 변수를 바꾸는 것, 예를 들어 성별, 인종, 교육, 그리고 결과가 어떻게 변하는지 보는 것입니다. 하지만 본질적으로, 결과가 더미 변수라면, 결과의 기대값은 로 해석됩니다. 확률로요. 그리고 본질적으로 확률은 1을 초과할 수 없거나 음수가 될 수 없으므로, 선형 확률 모델은 또는 예측된 값이 범위를 벗어날 수 있습니다. 그 범위에서. 그래서, 그게 한 가지이고 두 번째는 심지어 OLS가 좋더라도, 예측하는 데는 평균 효과를 예측하는 데는, 그것은 아마도 그럴 것입니다. 그렇게 좋지 않아요, 예측하는 데는 확률이 어떻게 변하는지. 언제 우리가 벗어날 때 평균 특성에서. 그래서, 더 나은 적합도를 얻기 위해, 사람들은 프로빗 및 로짓 모델도 사용합니다. 제가 항상 프로빗과 로짓 모델을 사용한다는 것은 아닙니다. 그래도 선형 확률 모델은 문헌에서 널리 사용됩니다. 하지만 이것은 좋은 보완책입니다. 알겠죠? 그래서 프로빗과 로짓 모델은 실제로 시도합니다. 이것을 이진 변수를. 그래서 이것은 잠재 변수라고 합니다. 알겠죠? 그래서 Y가 1일 확률은, X는 확률은 어떤 잠재 변수가 그것은 관찰할 수 없는 것입니다. 보다 크다 는 것입니다. 어 어 네. 보다 크다 는 특정 기준값. 알겠죠? 네. 그리고 이것은 잠재 변수이고 이것은 제어 변수의 함수입니다, 그리고 무작위 구성 요소입니다. 그래서 우리는 무작위 구성 요소를 관찰할 수 없습니다. 하지만 우리는 알고 있습니다. 잠재 변수는 변수의 조합입니다. 특정 특성과 무작위 구성 요소의. 그래서 이 프로빗 모델은 어느 정도 구조적인 해석이 있습니다. 즉, 우리는 우리는 고려합니다. 잠재 변수가 그래서 만약 잠재 변수가 어떤 값을 가지면 그 값이 0보다 크거나 어떤 숫자라면, 이것은 정의입니다. 보통 우리는 조정할 수 있습니다. 그 상수 변수를 상수, 상수. 그것을 0으로 만들기 위해, 알겠죠? 0보다 크면, 그러면 결과는 1이 될 것입니다, 그것이 우리의 해석입니다. 그래서 Y는 1이고 만약 그것이 같다면 더 크다 0보다. 그리고 이것은 0이고, 그것은 아니요, 이것은 관계입니다. 우리는 이 관계를 모델링할 수 있습니다. 그래서, 만약 Z가",
+   "pdf": "",
+   "pdfPage": 4,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 900,
+     "page": 4,
+     "en": "that increase the efficiency in the public service. Okay.",
+     "ko": "수익을 높여주는 공공 부문의 효율성을 높여줘요. 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 908,
+     "page": 4,
+     "en": "Or, you know, add Yeah, there's a very big company I forgot the name.",
+     "ko": "아니면, 뭐, 추가해서 네, 아주 큰 회사가 있는데 이름이 생각 안 나네요.",
+     "src": "gemini"
+    },
+    {
+     "t": 917,
+     "page": 4,
+     "en": "But some people you know, uh the doctors cannot rely on AI to do the older job. They need their own judgment, right? But what AI can do is that AI can summarize the history and find like research. And then that, you know, some people made that app. to search. the new research, relevant research outcome.",
+     "ko": "하지만 어떤 사람들은 어 그러니까 어 그 의사들이 의존할 수 없는 AI에 의존해서 더 오래된 일을 할 수 없어요. 그들은 자신의 판단이 필요하죠, 그렇죠? 하지만 AI가 할 수 있는 것은 AI가 환자의 병력을 요약하고 찾아낼 수 있다는 거예요. 예를 들어 연구 같은 거요. 그리고 어떤 사람들은 그 앱을 만들었어요. 검색하기 위해서요. 새로운 연구, 관련 연구 결과를요.",
+     "src": "gemini"
+    },
+    {
+     "t": 946,
+     "page": 4,
+     "en": "And give that information to doctors. And then that app is really, you know, it's it's a huge success. So I'm just saying that we research is not completely irrelevant to running a business nowadays. If you figure out that, you know, organizing information or producting way, how to organize information or productively I think you can do that.",
+     "ko": "그리고 그 정보를 의사에게 제공해요. 그리고 그 앱은 정말 그러니까, 그건 엄청난 성공이에요. 그래서 제가 말하려는 건 우리가 연구가 완벽하지 않다는 거예요. 연구를 운영하는 것과 완전히 무관하지 않아요. 만약 당신이 알아낸다면 그건, 그러니까, 정보를 정리하는 것이나 제품을 만드는 방법, 정보를 어떻게 정리하거나 생산적으로 하는 것이 가능하다고 생각해요.",
+     "src": "gemini"
+    },
+    {
+     "t": 983,
+     "page": 4,
+     "en": "All right. So we",
+     "ko": "알겠습니다. 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 988,
+     "page": 4,
+     "en": "So, I'm going to um So, the motivation is leading probably more about is has some of that. It is that we want to estimate whether the outcome is one or zero. by changing the control variables, like gender, race, education, and see how the outcome changes. But by nature, if the outcome is dummy variable, the expected value of the outcome is interpreted as a probability.",
+     "ko": "그래서, 음 그래서, 동기 부여는 이끌고 있는 것 같아요. 그건 어느 정도 그래요. 그건 우리가 추정하고 싶은 것이 결과가 1인지 0인지입니다. 변화를 통해 제어 변수를 바꾸는 것, 예를 들어 성별, 인종, 교육, 그리고 결과가 어떻게 변하는지 보는 것입니다. 하지만 본질적으로, 결과가 더미 변수라면, 결과의 기대값은 로 해석됩니다. 확률로요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1023,
+     "page": 4,
+     "en": "And by nature, probability cannot exceed one or cannot be negative, with linear probability model or the predicted value can go beyond that domain. So, that's one thing and the second thing is that even though OLS would be good, to predict that average effect of the probability, it may be not so good at predicting the probability, how the probability changes when we deviate from the average characteristics.",
+     "ko": "그리고 본질적으로 확률은 1을 초과할 수 없거나 음수가 될 수 없으므로, 선형 확률 모델은 또는 예측된 값이 범위를 벗어날 수 있습니다. 그 범위에서. 그래서, 그게 한 가지이고 두 번째는 심지어 OLS가 좋더라도, 예측하는 데는 평균 효과를 예측하는 데는, 그것은 아마도 그럴 것입니다. 그렇게 좋지 않아요, 예측하는 데는 확률이 어떻게 변하는지. 언제 우리가 벗어날 때 평균 특성에서.",
+     "src": "gemini"
+    },
+    {
+     "t": 1060,
+     "page": 4,
+     "en": "So, in order to have a better fit, people use probit and logit models as well. I'm not saying that we always use probit and logit model. Still, linear probability model is widely used in the literature. But I think this is a good complement. Okay? So probit and logit model actually try to this binary variable.",
+     "ko": "그래서, 더 나은 적합도를 얻기 위해, 사람들은 프로빗 및 로짓 모델도 사용합니다. 제가 항상 프로빗과 로짓 모델을 사용한다는 것은 아닙니다. 그래도 선형 확률 모델은 문헌에서 널리 사용됩니다. 하지만 이것은 좋은 보완책입니다. 알겠죠? 그래서 프로빗과 로짓 모델은 실제로 시도합니다. 이것을 이진 변수를.",
+     "src": "gemini"
+    },
+    {
+     "t": 1087,
+     "page": 4,
+     "en": "So this is called as a latent variable. Okay?",
+     "ko": "그래서 이것은 잠재 변수라고 합니다. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1098,
+     "page": 4,
+     "en": "So the probability of Y equals one, X, the probability of some latent variable is which is not observable is",
+     "ko": "그래서 Y가 1일 확률은, X는 확률은 어떤 잠재 변수가 그것은 관찰할 수 없는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1112,
+     "page": 4,
+     "en": "is greater than is uh uh Yes. greater than certain cutoff value. Okay? Okay. And this is latent variable is a function of control variable, and the random component. So we don't observe the random component. But we know that the latent variable is combination of a certain characteristic and random component.",
+     "ko": "보다 크다 는 것입니다. 어 어 네. 보다 크다 는 특정 기준값. 알겠죠? 네. 그리고 이것은 잠재 변수이고 이것은 제어 변수의 함수입니다, 그리고 무작위 구성 요소입니다. 그래서 우리는 무작위 구성 요소를 관찰할 수 없습니다. 하지만 우리는 알고 있습니다. 잠재 변수는 변수의 조합입니다. 특정 특성과 무작위 구성 요소의.",
+     "src": "gemini"
+    },
+    {
+     "t": 1141,
+     "page": 4,
+     "en": "So this probit model has some structural interpretation is that we we consider a latent variable so that if the latent variable takes value that is greater than zero or whatever number, this is a definition number, usually we we can adjust the constant variable, constant.",
+     "ko": "그래서 이 프로빗 모델은 어느 정도 구조적인 해석이 있습니다. 즉, 우리는 우리는 고려합니다. 잠재 변수가 그래서 만약 잠재 변수가 어떤 값을 가지면 그 값이 0보다 크거나 어떤 숫자라면, 이것은 정의입니다. 보통 우리는 조정할 수 있습니다. 그 상수 변수를 상수, 상수.",
+     "src": "gemini"
+    },
+    {
+     "t": 1169,
+     "page": 4,
+     "en": "to make it zero, okay? is greater than zero, then the outcome is going to be one, that is our interpretation. So Y is one if it equals is greater than zero. And this is zero,",
+     "ko": "그것을 0으로 만들기 위해, 알겠죠? 0보다 크면, 그러면 결과는 1이 될 것입니다, 그것이 우리의 해석입니다. 그래서 Y는 1이고 만약 그것이 같다면 더 크다 0보다. 그리고 이것은 0이고,",
+     "src": "gemini"
+    },
+    {
+     "t": 1192,
+     "page": 4,
+     "en": "It will be no, this relationship. We can model this relationship like this. So, if Z",
+     "ko": "그것은 아니요, 이것은 관계입니다. 우리는 이 관계를 모델링할 수 있습니다. 그래서, 만약 Z가",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "en": "is greater than zero, then uh this one, How about the f is minus epsilon? And if epsilon follows a certain distribution, then we can rewrite this as this. If we assume symmetry, uh epsilon Okay. Okay. So That is if you look at worry about this detail, but this equation is based on like this analysis, based on the assumption that epsilon will may change that specific case, but essentially what he wants to do is that we want to connect our likely Y takes a value one based on the linear relationship or control variable like how likely that is the variable changes when education changes by one unit. Then the change is from black to white, something like that. So we consider all confounding factors that affect the probability and then write the probability in terms of linear model. And then we define this as a latent variable that determines the likelihood. So that is our probability model and logic model. And then the reason why we do two different model is that we if uh distribution for this latent variable, so if if follows the normal distribution, if epsilon follows normal distribution, it is a probability model. And if it follows the logistic distribution, then it's a model. So we have two one why do we use the model? Uh in this context. And the key characteristic of those model is that the cumulative distribution function of this distribution is like bounded between zero and one. And it has a shape. So we use the model to predict the probability like like as a proxy to this the linear relationship. But this model has a bound between zero and one. And then we need it better at predicting value at this point and at this point at the extreme. Me, it's actually very close to the linear model, but at the extreme, the prediction is better for uh better for uh other models probably. So Okay. Um, so these these how the model differently? in terms of the denial probability? And you can if we use OLS, the probability increase linearly with respect to one of the control variables, this is our key control variable. The payment to income ratio, if it is large, then this person borrowed a lot compared to his old income. So more vulnerable with a high risk individuals. And then obviously the denial probability after loan application will be higher, but OLS will predict the probability that the probability like this, and then probably model will predict like according to this blue line. So they are at the critical how the denial rate increases faster. at the tail. Okay. Right? And then technically, if we estimate the linear model, then we can probably estimate so the what more is this is a C or normal distribution. So this is estimated coefficient. Once we know the estimated coefficient, then we can plug the specific number for this payment income ratio and the individual characteristic to recover the potential outcome at the individual level, right? So we can predict potential outcome at the individual level. We can plug that potential outcome at the estimated",
+   "ko": "0보다 크면 그러면 어 이것은 1이고, 그럼 f 가 마이너스인 경우는 어때요? 그리고 만약 엡실론이 특정 분포를 따른다면, 그러면 우리는 이것을 이렇게 다시 쓸 수 있습니다. 만약 우리가 대칭성을 가정한다면, 어 엡실론이 네. 네. 그래서 그건 만약 여러분이 이 걱정을 한다면 이 세부 사항에 대해, 하지만 이 방정식은 무엇을 기반으로 하냐면 이런 분석을 기반으로 하냐면, 가정에 따라 엡실론이 변할 수 있다는 그 특정 경우를, 하지만 본질적으로 그가 하고 싶은 것은 우리가 우리의 삶을 연결하고 싶다는 것입니다, Y는 1이라는 값을 가지는데, 이는 선형 관계나 제어 변수에 기반합니다. 얼마나 그럴듯한지 입니다. 변수가 변할 때 어떻게 교육이 1만큼 변할 때입니다. 그러면 그 변화는 검은색에서 흰색으로, 뭐 그런 식이죠. 그래서 우리는 모든 교란 요인을 고려합니다. 그리고 그런 다음 확률을 적습니다. 선형 모델의 관점에서. 그리고 우리는 이것을 잠재 변수로 정의합니다. 이것이 가능성을 결정합니다. 그래서 그것이 우리의 확률 모델이자 로직 모델입니다. 그리고 우리가 두 가지 다른 모델을 하는 이유는 우리가 만약 어 분포가 에 대한 이 잠재 변수에 대해, 그래서 만약 만약 정규 분포를 따른다면, 만약 엡실론이 따른다면 정규 분포를 따른다면, 그것은 확률 모델입니다. 그리고 만약 그것이 로지스틱 분포를 따른다면, 그것은 모델입니다. 그래서 우리는 두 가지가 있는데, 왜 모델을 사용할까요? 어 이 맥락에서요. 그리고 핵심은 특징은 그 모델들의 특징은 그 누적 분포 함수가 이것의 분포가 입니다. 마치 경계가 0과 1 사이인 것처럼. 그리고 그것은 모양을 가지고 있습니다. 그래서 우리는 모델을 사용하여 확률을 예측합니다. 마치 이것에 대한 대리 변수로요. 선형 관계에 대한. 하지만 이 모델은 경계가 0과 1 사이에 있습니다. 그리고 우리는 그것이 값을 예측하는 데 더 나은 것이 필요하고 이 시점과 이 시점에서 극단적입니다. 저는, 사실 매우 선형 모델에 가깝지만, 극단적인 경우에는 예측이 더 나은 것이 어, 더 나은 것이 어, 다른 모델일 것 같아요. 그래서 알겠습니다. 음, 그래서 이것들은 어떻게 그 모델이 다르게? 어떤 면에서 거부하는 확률인가요? 그리고 우리가 만약 OLS를 사용한다면, 그 확률이 선형적으로 증가합니다. 제어 변수 중 하나에 대해, 이것이 우리의 핵심 제어 변수입니다. 그 소득 대비 지불 비율이, 만약 크다면, 그러면 이 사람은 많은 돈을 빌린 것입니다. 그의 이전 소득에 비해. 그래서 더 취약한 상태이고, 고위험 개인입니다. 그리고 분명히 거부 확률이 더 높습니다. 대출 후 거부 확률이 더 높겠지만, OLS는 선형적으로 예측할 것입니다. 확률이 이렇다는 것을요. 그리고 아마도 모델은 예측할 것입니다. 예를 들어 이 파란색 선에 따라. 그래서 그들은 임계점에 어떻게 거부 비율이 더 빨리 증가합니다. 꼬리 부분에서요. 알겠습니다. 그렇죠? 그리고 기술적으로, 만약 우리가 추정한다면 선형 모델을, 그러면 우리는 아마도 추정할 수 있을 것입니다. 그래서 그 무엇을 더 많이 이것은 C 또는 정규 분포입니다. 그래서 이건 추정치인데, 일단 추정치를 알면 그 계수를 알게 되고, 그러면 우리는 대입할 수 있습니다. 특정 숫자를 이 여기에 대입할 수 있습니다. 지급 소득 비율을 그리고 개인 특성을 복구하기 위해 잠재적인 결과를 개인 수준에서 말이죠, 그래서 우리는 예측할 수 있습니다. 개인 수준에서 잠재적인 결과를. 우리는 그것을 대입할 수 있습니다. 추정된 잠재적",
+   "pdf": "",
+   "pdfPage": 5,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1201,
+     "page": 5,
+     "en": "is greater than zero, then uh this one,",
+     "ko": "0보다 크면 그러면 어 이것은 1이고,",
+     "src": "gemini"
+    },
+    {
+     "t": 1211,
+     "page": 5,
+     "en": "How about the f is minus epsilon? And if epsilon follows a certain distribution, then we can rewrite this as this. If we assume symmetry, uh epsilon Okay.",
+     "ko": "그럼 f 가 마이너스인 경우는 어때요? 그리고 만약 엡실론이 특정 분포를 따른다면, 그러면 우리는 이것을 이렇게 다시 쓸 수 있습니다. 만약 우리가 대칭성을 가정한다면, 어 엡실론이 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 1233,
+     "page": 5,
+     "en": "Okay. So",
+     "ko": "네. 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 1237,
+     "page": 5,
+     "en": "That is if you look at worry about this detail, but this equation is based on like this analysis, based on the assumption that epsilon will may change that specific case, but essentially what he wants to do is that we want to connect our likely Y takes a value one based on the linear relationship or control variable like how likely that is the variable changes when education changes by one unit.",
+     "ko": "그건 만약 여러분이 이 걱정을 한다면 이 세부 사항에 대해, 하지만 이 방정식은 무엇을 기반으로 하냐면 이런 분석을 기반으로 하냐면, 가정에 따라 엡실론이 변할 수 있다는 그 특정 경우를, 하지만 본질적으로 그가 하고 싶은 것은 우리가 우리의 삶을 연결하고 싶다는 것입니다, Y는 1이라는 값을 가지는데, 이는 선형 관계나 제어 변수에 기반합니다. 얼마나 그럴듯한지 입니다. 변수가 변할 때 어떻게 교육이 1만큼 변할 때입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1270,
+     "page": 5,
+     "en": "Then the change is from black to white, something like that. So we consider all confounding factors that affect the probability and then write the probability in terms of linear model. And then we define this as a latent variable that determines the likelihood.",
+     "ko": "그러면 그 변화는 검은색에서 흰색으로, 뭐 그런 식이죠. 그래서 우리는 모든 교란 요인을 고려합니다. 그리고 그런 다음 확률을 적습니다. 선형 모델의 관점에서. 그리고 우리는 이것을 잠재 변수로 정의합니다. 이것이 가능성을 결정합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1288,
+     "page": 5,
+     "en": "So that is our probability model and logic model. And then the reason why we do two different model is that we if uh distribution for this latent variable, so if if follows the normal distribution, if epsilon follows normal distribution, it is a probability model.",
+     "ko": "그래서 그것이 우리의 확률 모델이자 로직 모델입니다. 그리고 우리가 두 가지 다른 모델을 하는 이유는 우리가 만약 어 분포가 에 대한 이 잠재 변수에 대해, 그래서 만약 만약 정규 분포를 따른다면, 만약 엡실론이 따른다면 정규 분포를 따른다면, 그것은 확률 모델입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1315,
+     "page": 5,
+     "en": "And if it follows the logistic distribution, then it's a model. So we have two one why do we use the model? Uh in this context. And the key characteristic of those model is that the cumulative distribution function of this distribution is like bounded between zero and one.",
+     "ko": "그리고 만약 그것이 로지스틱 분포를 따른다면, 그것은 모델입니다. 그래서 우리는 두 가지가 있는데, 왜 모델을 사용할까요? 어 이 맥락에서요. 그리고 핵심은 특징은 그 모델들의 특징은 그 누적 분포 함수가 이것의 분포가 입니다. 마치 경계가 0과 1 사이인 것처럼.",
+     "src": "gemini"
+    },
+    {
+     "t": 1344,
+     "page": 5,
+     "en": "And it has a shape. So we use the model to predict the probability like like as a proxy to this the linear relationship. But this model has a bound between zero and one. And then we need it better at predicting value at this point and at this point at the extreme.",
+     "ko": "그리고 그것은 모양을 가지고 있습니다. 그래서 우리는 모델을 사용하여 확률을 예측합니다. 마치 이것에 대한 대리 변수로요. 선형 관계에 대한. 하지만 이 모델은 경계가 0과 1 사이에 있습니다. 그리고 우리는 그것이 값을 예측하는 데 더 나은 것이 필요하고 이 시점과 이 시점에서 극단적입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1366,
+     "page": 5,
+     "en": "Me, it's actually very close to the linear model, but at the extreme, the prediction is better for uh better for uh other models probably. So Okay.",
+     "ko": "저는, 사실 매우 선형 모델에 가깝지만, 극단적인 경우에는 예측이 더 나은 것이 어, 더 나은 것이 어, 다른 모델일 것 같아요. 그래서 알겠습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1385,
+     "page": 5,
+     "en": "Um, so these these how the model differently? in terms of the denial probability? And you can if we use OLS, the probability increase linearly with respect to one of the control variables, this is our key control variable. The payment to income ratio, if it is large, then this person borrowed a lot compared to his old income. So more vulnerable with a high risk individuals. And then obviously the denial probability after loan application will be higher, but OLS will predict the probability that the probability like this,",
+     "ko": "음, 그래서 이것들은 어떻게 그 모델이 다르게? 어떤 면에서 거부하는 확률인가요? 그리고 우리가 만약 OLS를 사용한다면, 그 확률이 선형적으로 증가합니다. 제어 변수 중 하나에 대해, 이것이 우리의 핵심 제어 변수입니다. 그 소득 대비 지불 비율이, 만약 크다면, 그러면 이 사람은 많은 돈을 빌린 것입니다. 그의 이전 소득에 비해. 그래서 더 취약한 상태이고, 고위험 개인입니다. 그리고 분명히 거부 확률이 더 높습니다. 대출 후 거부 확률이 더 높겠지만, OLS는 선형적으로 예측할 것입니다. 확률이 이렇다는 것을요.",
+     "src": "gemini"
+    },
+    {
+     "t": 1430,
+     "page": 5,
+     "en": "and then probably model will predict like according to this blue line. So they are at the critical how the denial rate increases faster. at the tail. Okay. Right? And then technically, if we estimate the linear model, then we can probably estimate so the what more is this is a C or normal distribution.",
+     "ko": "그리고 아마도 모델은 예측할 것입니다. 예를 들어 이 파란색 선에 따라. 그래서 그들은 임계점에 어떻게 거부 비율이 더 빨리 증가합니다. 꼬리 부분에서요. 알겠습니다. 그렇죠? 그리고 기술적으로, 만약 우리가 추정한다면 선형 모델을, 그러면 우리는 아마도 추정할 수 있을 것입니다. 그래서 그 무엇을 더 많이 이것은 C 또는 정규 분포입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1474,
+     "page": 5,
+     "en": "So this is estimated coefficient. Once we know the estimated coefficient, then we can plug the specific number for this payment income ratio and the individual characteristic to recover the potential outcome at the individual level, right? So we can predict potential outcome at the individual level.",
+     "ko": "그래서 이건 추정치인데, 일단 추정치를 알면 그 계수를 알게 되고, 그러면 우리는 대입할 수 있습니다. 특정 숫자를 이 여기에 대입할 수 있습니다. 지급 소득 비율을 그리고 개인 특성을 복구하기 위해 잠재적인 결과를 개인 수준에서 말이죠, 그래서 우리는 예측할 수 있습니다. 개인 수준에서 잠재적인 결과를.",
+     "src": "gemini"
+    },
+    {
+     "t": 1497,
+     "page": 5,
+     "en": "We can plug that potential outcome at the estimated",
+     "ko": "우리는 그것을 대입할 수 있습니다. 추정된 잠재적",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "en": "outcome in the normal distribution to predict the predicted probability of denial when a person takes this characteristic. So okay? So here, the big difference between OLS model and model is that the coefficient does not tell us the marginal marginal effect of probability. This is a marginal effect of the potential outcome. So it does not have any specific concrete in our context. It's just a number. It's just a uh um We don't understand the impact of the probability. We have to probably predict the linear function with the individual characteristic. into the normal distribution, we can calculate the probability. And this is a probit model. We use a normal distribution this is a logistic distribution. This type wants extreme uh distribution, but you know, different distribution, but don't need to worry about that. So it's a very similar function if you look at this um graph. So this and are very similar. The logic has slightly fatter tails. Okay? And then probit has a little bit more concentrated in the middle. has a little bit more dispersed. Okay? So but then both of cases they give us a similar coefficient, similar result, so you don't need to worry about that. But logit will be very useful when you have more than one choices. If we have one choice, probit, it creates almost but when you have more than one choice, has advantage for because it gives us explicit formula how to calculate the probability. Okay? So we okay. So that's uh Okay, so let's talk about this. All right. And now we talk about how do we estimate this logistic model? Because it's not linear, we cannot apply X inverse X prime Y to estimate that. This is all that, right? This is valid only if is a function of X and some error. But now, why is not a function of X and linear function of X and error, because uh here, we model the probability. And the relationship is a probability of Y being equal to one is a function of uh this potential outcome, but this potential outcome should be an element in the cumulative distribution function, which is highly non linear. So we cannot estimate this coefficient based on um linear relationship cannot do that. How do we do that? We do maximum likelihood method. So this is alternative estimation method. Why do we use it in the matrix? If the model is already a complicated, we maximize likelihood of observing our sample. Okay? So let me explain what is likelihood. So which observation we can estimate the likelihood of Y equals one. Now, likelihood is when Y equals one, what is the uh what is the probability of observing this data. Let's see. Choose the best one. Okay. So for a which beta, we can estimate calculate it. The predictive value is the predicted value.",
+   "ko": "결과에 정규 분포에서 대입하여 예측할 수 있습니다. 예측된 거부 확률을 사람이 이것을 받을 때 이 특성을. 그래서 알겠죠? 그래서 여기서는, 큰 차이점은 OLS와 프로빗 모델의 차이점은 계수가 우리에게 한계 효과를 알려주지 않는다는 것입니다. 이것은 한계 효과입니다. 잠재적인 결과의. 그래서 그것은 어떤 특정 구체적인 것이 없습니다. 우리 상황에서는. 그냥 숫자일 뿐입니다. 그냥 어 음 우리는 이해하지 못합니다. 확률의 영향을 우리는 아마도 예측해야 합니다. 선형 함수를 개인과 함께 특성을. 정규 분포에 대입하여, 우리는 계산할 수 있습니다. 그리고 이것은 프로빗 모델입니다. 우리는 정규 분포를 사용하고, 이것은 로지스틱 분포입니다. 이 유형은 극단적인 어 분포를 원하지만, 아시다시피, 다른 분포입니다. 하지만 걱정할 필요는 없습니다. 그래서 매우 비슷한 함수입니다. 이걸 보시면 어 그래프입니다. 그래서 이것은 그리고 은 매우 비슷합니다. 로직은 약간 더 두꺼운 꼬리를 가지고 있습니다. 알겠죠? 그리고 프로빗은 가지고 있습니다. 약간 더 집중되어 있습니다. 가운데에. 약간 더 분산되어 있습니다. 알겠죠? 그래서 하지만 두 경우 모두 우리에게 비슷한 계수를 제공하고, 비슷한 결과를 제공하므로 걱정할 필요는 없습니다. 하지만 로지스틱은 매우 유용할 것입니다. 하나 이상의 선택지가 있을 때. 만약 우리가 하나의 선택지가 있다면, 프로빗은 거의 같지만, 하나 이상의 선택지가 있을 때, 로지스틱은 장점이 있습니다. 왜냐하면 그것은 우리에게 명확한 함수를 제공하기 때문입니다. 어떻게 계산하는지. 알겠죠? 그래서 우리는 알겠습니다. 그래서 그게 네, 그럼 이에 대해 이야기해 봅시다. 좋아요. 그리고 이제 어떻게 이 로지스틱을 추정하는지 이야기해 봅시다. 왜냐하면 선형이 아니기 때문에, 우리는 적용할 수 없습니다. X를 역행렬 X 프라임 Y를 추정하는 데에. 이것은 전부 다 그렇죠? 이것은 오직 만약 이가 의 함수라면 그리고 약간의 오차가 있다면. 하지만 지금은, 왜 함수가 X와 X의 선형 함수가 아닌가요, 오차와 함께, 왜냐하면 어, 여기서는, 우리는 모델링합니다. 확률을. 그리고 그 관계는 확률입니다. Y가 1이 될 확률은 의 함수입니다. 어, 이 잠재적인 결과이지만, 이 잠재적인 결과는 어 의 요소여야 합니다. 누적 분포 함수에서, 이것은 매우 비선형적입니다. 그래서 우리는 추정할 수 없습니다. 이 계수를 기반으로 해서 음 선형 관계를 그렇게 할 수 없습니다. 어떻게 해야 할까요? 우리는 최대 우도법을 사용합니다. 그래서 이것은 대안적인 추정 방법입니다. 왜 우리는 그것을 사용하나요? 행렬에서? 만약 모델이 이미 복잡하다면, 우리는 최대화합니다. 우도를 관찰하는 것의 우리 샘플을. 알겠죠? 그래서 제가 설명해 드릴게요. 우도란 무엇인지. 그래서 어떤 관찰이 우리가 추정할 수 있는 것은 우도입니다. Y가 1이 될 확률은. 자, 우도란 언제냐면 Y가 1일 때, 무엇이 어 무엇이 확률인가요? 이것을 관찰할 확률은. 어디 보자. 가장 좋은 걸 골라봐요. 알겠죠? 그래서 에 대해서는 어 어떤 베타가, 우리가 추정할 수 있는 것은 계산하는 것입니다. 그 예측적인 값은 예측된 값입니다.",
+   "pdf": "",
+   "pdfPage": 6,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1501,
+     "page": 6,
+     "en": "outcome in the normal distribution to predict the predicted probability of denial when a person takes this characteristic. So okay? So here, the big difference between OLS model and model is that the coefficient does not tell us the marginal marginal effect of probability.",
+     "ko": "결과에 정규 분포에서 대입하여 예측할 수 있습니다. 예측된 거부 확률을 사람이 이것을 받을 때 이 특성을. 그래서 알겠죠? 그래서 여기서는, 큰 차이점은 OLS와 프로빗 모델의 차이점은 계수가 우리에게 한계 효과를 알려주지 않는다는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1522,
+     "page": 6,
+     "en": "This is a marginal effect of the potential outcome. So it does not have any specific concrete in our context. It's just a number. It's just a uh um We don't understand the impact of the probability. We have to probably predict the linear function with the individual characteristic.",
+     "ko": "이것은 한계 효과입니다. 잠재적인 결과의. 그래서 그것은 어떤 특정 구체적인 것이 없습니다. 우리 상황에서는. 그냥 숫자일 뿐입니다. 그냥 어 음 우리는 이해하지 못합니다. 확률의 영향을 우리는 아마도 예측해야 합니다. 선형 함수를 개인과 함께 특성을.",
+     "src": "gemini"
+    },
+    {
+     "t": 1546,
+     "page": 6,
+     "en": "into the normal distribution, we can calculate the probability.",
+     "ko": "정규 분포에 대입하여, 우리는 계산할 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1553,
+     "page": 6,
+     "en": "And this is a probit model. We use a normal distribution this is a logistic distribution. This type wants extreme uh distribution, but you know, different distribution, but don't need to worry about that. So it's a very similar function if you look at this um graph.",
+     "ko": "그리고 이것은 프로빗 모델입니다. 우리는 정규 분포를 사용하고, 이것은 로지스틱 분포입니다. 이 유형은 극단적인 어 분포를 원하지만, 아시다시피, 다른 분포입니다. 하지만 걱정할 필요는 없습니다. 그래서 매우 비슷한 함수입니다. 이걸 보시면 어 그래프입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1574,
+     "page": 6,
+     "en": "So this and are very similar. The logic has slightly fatter tails. Okay? And then probit has a little bit more concentrated in the middle. has a little bit more dispersed. Okay? So but then both of cases they give us a similar coefficient, similar result, so you don't need to worry about that.",
+     "ko": "그래서 이것은 그리고 은 매우 비슷합니다. 로직은 약간 더 두꺼운 꼬리를 가지고 있습니다. 알겠죠? 그리고 프로빗은 가지고 있습니다. 약간 더 집중되어 있습니다. 가운데에. 약간 더 분산되어 있습니다. 알겠죠? 그래서 하지만 두 경우 모두 우리에게 비슷한 계수를 제공하고, 비슷한 결과를 제공하므로 걱정할",
+     "src": "gemini"
+    },
+    {
+     "t": 1599,
+     "page": 6,
+     "en": "But logit will be very useful when you have more than one choices. If we have one choice, probit, it creates almost but when you have more than one choice, has advantage for because it gives us explicit formula how to calculate the probability. Okay?",
+     "ko": "필요는 없습니다. 하지만 로지스틱은 매우 유용할 것입니다. 하나 이상의 선택지가 있을 때. 만약 우리가 하나의 선택지가 있다면, 프로빗은 거의 같지만, 하나 이상의 선택지가 있을 때, 로지스틱은 장점이 있습니다. 왜냐하면 그것은 우리에게 명확한 함수를 제공하기 때문입니다. 어떻게 계산하는지. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1624,
+     "page": 6,
+     "en": "So we okay. So that's uh",
+     "ko": "그래서 우리는 알겠습니다. 그래서 그게",
+     "src": "gemini"
+    },
+    {
+     "t": 1655,
+     "page": 6,
+     "en": "Okay, so let's talk about this.",
+     "ko": "네, 그럼 이에 대해 이야기해 봅시다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1661,
+     "page": 6,
+     "en": "All right. And now we talk about how do we estimate this logistic model? Because it's not linear, we cannot apply X inverse X prime Y to estimate that. This is all that, right? This is valid only if is a function of X and some error. But now, why is not a function of X and linear function of X and error, because uh here, we model the probability.",
+     "ko": "좋아요. 그리고 이제 어떻게 이 로지스틱을 추정하는지 이야기해 봅시다. 왜냐하면 선형이 아니기 때문에, 우리는 적용할 수 없습니다. X를 역행렬 X 프라임 Y를 추정하는 데에. 이것은 전부 다 그렇죠? 이것은 오직 만약 이가 의 함수라면 그리고 약간의 오차가 있다면. 하지만 지금은, 왜 함수가 X와 X의 선형 함수가 아닌가요, 오차와 함께, 왜냐하면 어, 여기서는, 우리는 모델링합니다. 확률을.",
+     "src": "gemini"
+    },
+    {
+     "t": 1694,
+     "page": 6,
+     "en": "And the relationship is a probability of Y being equal to one is a function of uh this potential outcome, but this potential outcome should be an element in the cumulative distribution function, which is highly non linear. So we cannot estimate this coefficient based on um linear relationship cannot do that.",
+     "ko": "그리고 그 관계는 확률입니다. Y가 1이 될 확률은 의 함수입니다. 어, 이 잠재적인 결과이지만, 이 잠재적인 결과는 어 의 요소여야 합니다. 누적 분포 함수에서, 이것은 매우 비선형적입니다. 그래서 우리는 추정할 수 없습니다. 이 계수를 기반으로 해서 음 선형 관계를 그렇게 할 수 없습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1721,
+     "page": 6,
+     "en": "How do we do that? We do maximum likelihood method. So this is alternative estimation method. Why do we use it in the matrix? If the model is already a complicated, we maximize likelihood of observing our sample. Okay? So let me explain what is likelihood. So which observation we can estimate the likelihood of Y equals one.",
+     "ko": "어떻게 해야 할까요? 우리는 최대 우도법을 사용합니다. 그래서 이것은 대안적인 추정 방법입니다. 왜 우리는 그것을 사용하나요? 행렬에서? 만약 모델이 이미 복잡하다면, 우리는 최대화합니다. 우도를 관찰하는 것의 우리 샘플을. 알겠죠? 그래서 제가 설명해 드릴게요. 우도란 무엇인지. 그래서 어떤 관찰이 우리가 추정할 수 있는 것은 우도입니다. Y가 1이 될 확률은.",
+     "src": "gemini"
+    },
+    {
+     "t": 1752,
+     "page": 6,
+     "en": "Now, likelihood is when",
+     "ko": "자, 우도란 언제냐면",
+     "src": "gemini"
+    },
+    {
+     "t": 1762,
+     "page": 6,
+     "en": "Y equals one, what is the uh what is the probability of observing this data.",
+     "ko": "Y가 1일 때, 무엇이 어 무엇이 확률인가요? 이것을 관찰할 확률은.",
+     "src": "gemini"
+    },
+    {
+     "t": 1779,
+     "page": 6,
+     "en": "Let's see. Choose the best one. Okay. So for a which beta, we can estimate calculate it. The predictive value is the predicted value.",
+     "ko": "어디 보자. 가장 좋은 걸 골라봐요. 알겠죠? 그래서 에 대해서는 어 어떤 베타가, 우리가 추정할 수 있는 것은 계산하는 것입니다. 그 예측적인 값은 예측된 값입니다.",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "en": "Y equals one, so X is here, right? We can predict the value observing this combination. So individuals like if I take one or zero, we depend on this beta. We can calculate what is the probability of observing one and what is the probability of observing zero. So probability of observing one is probability of Z equals zero, right? And probability of observing zero is given that uh this X, this person Then how potential outcome which is less than zero. And this potential outcome is linear function of plus this random component. We can calculate the probability for either case. Okay? And the likelihood function is that if this the outcome observed outcome is actually defined, we take this probability, okay? If the observed uh outcome is zero, then we know that this was the case for this image. So we added different probability depending on the realization of the Y and some those probability over different individuals. And that is how likely we observe this pair of X Y in the data. In the data we have and on individuals, they have a different characteristic and different Y outcome. But we already know whether Y takes the value one or zero. Okay? The key method, we don't know we cannot predict for sure whether the outcome will be one or zero. It is predicted only probability, right? probability. Only we know only probability, right? So we write the probability So so uh likelihood is the probability of observing our outcome. The key method, uh if Y equals one, we calculate this. So If we release the the model, we probably just better at it here. That is the G. And then um we see the probability of why it was given X. And then one minus G uh G is a one minus beta X, which is a probability of why equals one given X. So for each individual, we pick either this one or this one depending on what is that actual realization and some probability of over individuals. And here, now like why we some low probability that that is a next step. So the probability of given beta. So we pick a beta as given. Now we can write a probability right? Why probability X and Y and then we the way we find that beta is we find by beta that maximize it. The likelihood Like the rule of observation okay? So for this data, And this probability of course, is a probability of individual one to three, four, and and at least one is there. This individual, for instance, says that X1 and Y equals one, then the likelihood of observing this outcome is beta X1, right? So if second individual, takes Y equals zero, and X equals X2, then the likelihood of this observation is 1 minus P X2. So each individual, contributes different",
+   "ko": "Y가 1일 때, 그래서 X는 여기 있죠, 맞죠? 우리는 값을 예측할 수 있습니다. 관찰하는 이것을 조합을. 그래서 개인들은 예를 들어 만약 제가 1이나 0을 취하면, 우리는 의존합니다. 이 베타에. 우리는 계산할 수 있습니다. 무엇이 확률인가요? 관찰하는 것이 1이고 무엇이 확률인가요? 관찰하는 것이 0인 것이. 그래서 1을 관찰할 확률은 확률입니다. 의 Z가 0일 때 맞죠? 그리고 1을 관찰할 확률은 주어진 어 이 X, 이 사람이 그럼 어떻게 잠재적 결과가 0보다 작을까요? 그리고 이 잠재적 결과는 어 선형 함수입니다. 플러스 이 무작위 요소입니다. 우리는 이 확률을 계산할 수 있습니다. 어느 쪽이든 말이죠. 알겠죠? 그리고 우도 함수는 만약 이것이 결과가 관찰된 결과가 실제로 정의된다면, 우리는 이 확률을 취합니다, 알겠죠? 만약 관찰된 어 결과가 0이라면, 그러면 우리는 이것이 이 경우였다는 것을 압니다. 그래서 우리는 다른 확률을 추가했습니다. 실제 y의 실현에 따라 다르고, 어떤 확률은 다른 개인에 따라 다릅니다. 그리고 그것이 얼마나 우리가 이 쌍을 관찰할 가능성인지입니다. X, Y 에서 데이터에서. 데이터에서 우리는 그리고 개인에 따라 다릅니다, 그들은 다른 특성을 가지고 있고 다른 Y 결과를 가집니다. 하지만 우리는 이미 y가 어떤 값을 취하는지 알고 있습니다. 알겠죠? 핵심 방법은, 우리는 모릅니다 우리는 예측할 수 없습니다 결과가 1이 될지 0이 될지 확실히 예측할 수 없습니다. 오직 확률로 예측될 뿐이죠, 맞죠? 우리는 오직 확률만 알고 있습니다, 맞죠? 그래서 우리는 확률을 씁니다 그래서 그래서 어 우도는 확률입니다 우리의 관찰된 결과의. 핵심 방법은, 어 만약 Y가 1이라면, 우리는 이것을 계산합니다. 그래서 만약 우리가 모델을 공개하면, 아마 그냥 여기서 더 잘할 거예요. 그게 G예요. 그리고 나서 음 저희가 그 가능성을 보는데 왜냐하면 그게 왜 주어졌는지 X예요. 그리고 나서 1 빼기 G 어 G 는 1 빼기 베타 X, 즉 y가 1일 확률 주어진 X예요. 그래서 각 개인에 대해, 우리는 이거 아니면 이거를 선택하는데, 그게 실제 실현값인지 그리고 어떤 확률인지에 따라 달라져요. 각 개인에 대해. 그리고 여기서, 이제 음 왜 우리가 어떤 낮은 확률이 있는지 그게 다음 단계예요. 그래서 확률은 주어진 베타. 그래서 우리는 주어진 베타를 선택합니다. 이제 확률을 쓸 수 있죠? 왜냐하면 확률 X 그리고 Y 그리고 나서 우리가 그걸 찾는 방법은 베타가 우리가 찾는 것입니다. 베타로 그게 최대화하는 것입니다. 그 가능성 마치 관측의 규칙처럼 알겠죠? 그래서 이 데이터에 대해, 그리고 이 확률은 물론, 확률입니다. 각 개인의 1부터 3까지, 4까지, 그리고 그리고 적어도 하나는 거기에 있습니다. 이 개인은, 예를 들어, X1이 그리고 Y가 1이라고 하면, 그 관측의 가능성은 P입니다. 베타 X1, 그렇죠? 그래서 두 번째 개인은, Y가 0이라고 하면, 그리고 X가 X2라고 하면, 그러면 그 관측의 가능성은 1 빼기 P X2입니다. 그래서 각 개인은, 기여합니다. 다른",
+   "pdf": "",
+   "pdfPage": 7,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 1803,
+     "page": 7,
+     "en": "Y equals one, so X is here, right? We can predict the value observing this combination. So individuals like if I take one or zero, we depend on this beta. We can calculate what is the probability of observing one and what is the probability of observing zero. So probability of observing one is probability of Z equals zero, right?",
+     "ko": "Y가 1일 때, 그래서 X는 여기 있죠, 맞죠? 우리는 값을 예측할 수 있습니다. 관찰하는 이것을 조합을. 그래서 개인들은 예를 들어 만약 제가 1이나 0을 취하면, 우리는 의존합니다. 이 베타에. 우리는 계산할 수 있습니다. 무엇이 확률인가요? 관찰하는 것이 1이고 무엇이 확률인가요? 관찰하는 것이 0인 것이. 그래서 1을 관찰할 확률은 확률입니다. 의 Z가 0일 때 맞죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 1839,
+     "page": 7,
+     "en": "And probability of observing zero is given that uh this X, this person",
+     "ko": "그리고 1을 관찰할 확률은 주어진 어 이 X, 이 사람이",
+     "src": "gemini"
+    },
+    {
+     "t": 1849,
+     "page": 7,
+     "en": "Then how potential outcome which is less than zero. And this potential outcome is linear function of plus this random component. We can calculate the probability for either case. Okay? And the likelihood function is that if this the outcome observed outcome is actually defined, we take this probability, okay? If the observed uh outcome is zero, then we know that this was the case for this image.",
+     "ko": "그럼 어떻게 잠재적 결과가 0보다 작을까요? 그리고 이 잠재적 결과는 어 선형 함수입니다. 플러스 이 무작위 요소입니다. 우리는 이 확률을 계산할 수 있습니다. 어느 쪽이든 말이죠. 알겠죠? 그리고 우도 함수는 만약 이것이 결과가 관찰된 결과가 실제로 정의된다면, 우리는 이 확률을 취합니다, 알겠죠? 만약 관찰된 어 결과가 0이라면, 그러면 우리는 이것이 이 경우였다는 것을 압니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1884,
+     "page": 7,
+     "en": "So we added different probability depending on the realization of the Y and some those probability over different individuals. And that is how likely we observe this pair of X Y in the data. In the data we have and on individuals, they have a different characteristic and different Y outcome.",
+     "ko": "그래서 우리는 다른 확률을 추가했습니다. 실제 y의 실현에 따라 다르고, 어떤 확률은 다른 개인에 따라 다릅니다. 그리고 그것이 얼마나 우리가 이 쌍을 관찰할 가능성인지입니다. X, Y 에서 데이터에서. 데이터에서 우리는 그리고 개인에 따라 다릅니다, 그들은 다른 특성을 가지고 있고 다른 Y 결과를 가집니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1910,
+     "page": 7,
+     "en": "But we already know whether Y takes the value one or zero. Okay? The key method, we don't know we cannot predict for sure whether the outcome will be one or zero. It is predicted only probability, right? probability. Only we know only probability, right? So we write the probability So so uh likelihood is the probability of observing our outcome. The key method, uh if Y equals one, we calculate this.",
+     "ko": "하지만 우리는 이미 y가 어떤 값을 취하는지 알고 있습니다. 알겠죠? 핵심 방법은, 우리는 모릅니다 우리는 예측할 수 없습니다 결과가 1이 될지 0이 될지 확실히 예측할 수 없습니다. 오직 확률로 예측될 뿐이죠, 맞죠? 우리는 오직 확률만 알고 있습니다, 맞죠? 그래서 우리는 확률을 씁니다 그래서 그래서 어 우도는 확률입니다 우리의 관찰된 결과의. 핵심 방법은, 어 만약 Y가 1이라면, 우리는 이것을 계산합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 1945,
+     "page": 7,
+     "en": "So",
+     "ko": "그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 1949,
+     "page": 7,
+     "en": "If we release the the model, we probably just better at it here. That is the G. And then um we see the probability of why it was given X. And then one minus G uh G is a one minus beta X, which is a probability of why equals one given X. So for each individual, we pick either this one or this one depending on what is that actual realization and some probability of over individuals. And here, now like why we some low probability that that is a next step. So the probability of",
+     "ko": "만약 우리가 모델을 공개하면, 아마 그냥 여기서 더 잘할 거예요. 그게 G예요. 그리고 나서 음 저희가 그 가능성을 보는데 왜냐하면 그게 왜 주어졌는지 X예요. 그리고 나서 1 빼기 G 어 G 는 1 빼기 베타 X, 즉 y가 1일 확률 주어진 X예요. 그래서 각 개인에 대해, 우리는 이거 아니면 이거를 선택하는데, 그게 실제 실현값인지 그리고 어떤 확률인지에 따라 달라져요. 각 개인에 대해. 그리고 여기서, 이제 음 왜 우리가 어떤 낮은 확률이 있는지 그게 다음 단계예요. 그래서 확률은",
+     "src": "gemini"
+    },
+    {
+     "t": 2026,
+     "page": 7,
+     "en": "given beta. So we pick a beta as given. Now we can write a probability right? Why probability X and Y and then we the way we find that beta is we find by beta that maximize it. The likelihood Like the rule of observation okay? So for this data,",
+     "ko": "주어진 베타. 그래서 우리는 주어진 베타를 선택합니다. 이제 확률을 쓸 수 있죠? 왜냐하면 확률 X 그리고 Y 그리고 나서 우리가 그걸 찾는 방법은 베타가 우리가 찾는 것입니다. 베타로 그게 최대화하는 것입니다. 그 가능성 마치 관측의 규칙처럼 알겠죠? 그래서 이 데이터에 대해,",
+     "src": "gemini"
+    },
+    {
+     "t": 2059,
+     "page": 7,
+     "en": "And this probability of course, is a probability of individual one to three, four, and and at least one is there. This individual, for instance, says that X1 and Y equals one, then the likelihood of observing this outcome is beta X1, right? So if second individual, takes Y equals zero, and X equals X2, then the likelihood of this observation is 1 minus P X2.",
+     "ko": "그리고 이 확률은 물론, 확률입니다. 각 개인의 1부터 3까지, 4까지, 그리고 그리고 적어도 하나는 거기에 있습니다. 이 개인은, 예를 들어, X1이 그리고 Y가 1이라고 하면, 그 관측의 가능성은 P입니다. 베타 X1, 그렇죠? 그래서 두 번째 개인은, Y가 0이라고 하면, 그리고 X가 X2라고 하면, 그러면 그 관측의 가능성은 1 빼기 P X2입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2097,
+     "page": 7,
+     "en": "So each individual, contributes different",
+     "ko": "그래서 각 개인은, 기여합니다. 다른",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "en": "probability. And then we have to multiply all the probability to construct the likelihood of observing this entire sample. Right? So it's independent outcomes, we multiply the probability. If the probability of occurring the first event is P one and occurring the second event is P two, and then they are independent, then we multiply the probability to to calculate the joint probability, right? So the probability of having this event and this event at the same time. So it actually have to multiply all the probability which means that the entire likelihood is like the rule of observation first instance, second person, and the end person. And this likelihood is again, G or or 1 minus G C is why it was one by two. Okay? But this one is too complicated, so they translate this into the log function. So if we take a log function, then we can have additive separable function, which makes it easier for us to handle. So that was and then to and then So makes some likelihood maximize find the set of beta that maximize this log likelihood. And then so this is a function of beta and or X uh X I Y I I to the end. So this entire observational and the combination of beta will determine the likelihood function. So we'll find out the beta that maximize this likelihood. So essentially what we are doing is that um for different values of beta, the probability of observing our sample outcome will be different. So we will choose the set of beta that maximize this likelihood. So okay? That is the intuition. So this is different. So it's like a optimization problem and this has to be concave. And etc. For us to have a unique solution. Okay? So that is the maximum likelihood estimate. Choose the beta that makes the observed outcome as a probable as possible. In other words, we define the likelihood function for each observation and then the joint likelihood should be multiplication of all the likelihood function. But to make the calculation easier, we take the log function. That's it. Right? So here the notation is not very complicated here. Most complicated is not. If the individual takes value one, then the likelihood function is this one. Because it is a probability of observing one. And if it was zero, then this is a likelihood of of function of that individual, observing zero. Given X, so we have the one of them is zero. If y equals one, then the second term is zero. Okay? Uh so statistical inference is different as well. So we have to have a large enough sample in order to uh have we just like a consistent estimate for beta. We need we need a large enough sample, but you really is not a big deal. And uh and then standard error is not from is not from the you know, variable X. or the various uh regressor is from how likely you change this value. That is so the idea is that if suppose that your beta change a little bit, but then the likelihood function changes a lot. That means that your beta is very critical to determine the probability of observing the outcome. So we have precise estimate for that beta. So if beta if the likelihood function changes more sensitively to beta, then beta can be more precise. So then the error is lower. So that is the intuition. But those are",
+   "ko": "확률을. 그리고 나서 우리는 곱해야 합니다. 모든 확률을 곱해서 가능성을 구성합니다. 관측의 가능성은 이 전체 샘플입니다. 그렇죠? 그래서 독립적인 결과들이니까, 우리는 확률을 곱합니다. 만약 확률이 첫 번째 사건이 P1이고 두 번째 사건이 P2라면, 그리고 그들이 독립적이라면, 우리는 곱합니다. 확률을 곱해서 계산합니다. 결합 확률을, 그렇죠? 그래서 확률은 이 사건이 발생하고 이 사건이 동시에 발생할 확률. 그래서 실제로 곱해야 합니다. 모든 확률을 곱해서, 즉 그 전체 가능성은 마치 관측의 규칙처럼 첫 번째, 두 번째 사람, 그리고 마지막 사람. 그리고 이 가능성은 다시, G 또는 또는 1 빼기 G C 는 왜냐하면 그게 1 곱하기 2였기 때문입니다. 알겠죠? 하지만 이건 너무 복잡해서, 그래서 그들은 이것을 로그 함수로 변환합니다. 그래서 로그를 취하면, 우리는 가산적인 분리 가능한 함수를 가질 수 있는데, 이는 우리가 다루기 더 쉽게 해줍니다. 그래서 그게 그리고 그런 다음 로 그리고 그런 다음 그래서 이해가 되는 어떤 가능성 을 최대화하는 것을 찾고 그 베타 세트를 최대화하는 것을 찾고 이 로그 가능성을 찾습니다. 그리고 그런 다음 그래서 이것은 베타의 함수입니다. 그리고 또는 X입니다. 어 X I Y I I에서 끝까지입니다. 그래서 이 전체 관측적 그리고 조합은 베타의 결정할 것입니다. 가능성 함수를. 그래서 우리는 알아낼 것입니다. 어떤 베타가 이 로그 가능성을 최대화하는지. 그래서 본질적으로 우리가 하고 있는 것은 이것입니다. 음 다른 값에 대해 베타의 관측 확률이 우리 표본을 관측할 확률이 될 것입니다. 그래서 우리는 선택할 것입니다. 어떤 베타 세트가 이 로그 가능성을 최대화하는지. 그래서 알겠죠? 그게 직관입니다. 그래서 이것은 다릅니다. 그래서 마치 최적화 문제와 같고 이것은 반드시 오목해야 합니다. 그리고 등등. 우리가 고유한 해를 갖기 위해서. 알겠죠? 그래서 그것이 최대 가능성 추정치입니다. 베타를 선택하여 관측치를 가장 그럴듯하게 만듭니다. 다시 말해, 우리는 가능성을 정의합니다. 각 관측치에 대해 그리고 그런 다음 그 결합 가능성은 곱셈이어야 합니다. 모든 가능성 함수의. 하지만 이것을 계산하기 쉽게 하기 위해 로그를 취합니다. 그게 다입니다. 그렇죠? 그래서 여기서 표기법은 그다지 복잡하지 않습니다. 대부분 복잡하지 않습니다. 만약 그 개인이 값 1을 취하면, 그러면 가능성 함수는 이것입니다. 왜냐하면 그것은 관측할 확률이기 때문입니다. 그리고 만약 0이었다면, 이것은 가능성입니다. 무엇의 그것의 함수입니다. 그 개인의, 0을 관측하는. 주어진 X에 대해, 그래서 우리는 그 중 하나가 0입니다. 만약 y가 1이라면, 그러면 두 번째 항은 0입니다. 알겠죠? 어, 그래서 통계적 추론도 마찬가지로 다릅니다. 그래서 우리는 충분히 큰 표본이 있어야 합니다. 어, 가지려면 우리는 마치 일관된 추정치 베타에 대한. 우리는 충분히 큰 표본이 필요하지만, 정말 큰 문제는 아니에요. 그리고 어, 그리고 표준 오차는 에서 온 게 아니라 그, 아시다시피 변수 X에서 온 게 아니거나 다양한 어, 회귀 변수에서 온 게 아니라 얼마나 이 값을 바꾸느냐에 따라 달라집니다. 그게 그래서 아이디어는 이렇습니다. 만약 당신의 베타가 조금 변하더라도, 그러면 우도 함수가 많이 변합니다. 그 말은 당신의 베타가 매우 결정하는 데 중요하고 그 확률을 결정하는 데 중요합니다. 그래서 우리는 정확한 추정치를 가지고 있습니다. 그래서 만약 베타가 우도 함수가 더 합리적으로 변한다면 베타에 대해, 그러면 베타는 더 정확할 수 있습니다. 그래서 오차가 더 낮습니다. 그것이 직관입니다. 하지만 그것들은",
+   "pdf": "",
+   "pdfPage": 8,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2100,
+     "page": 8,
+     "en": "probability. And then we have to multiply all the probability to construct the likelihood of observing this entire sample. Right? So it's independent outcomes, we multiply the probability. If the probability of occurring the first event is P one and occurring the second event is P two, and then they are independent, then we multiply the probability to to calculate the joint probability, right? So the probability of having this event and this event at the same time.",
+     "ko": "확률을. 그리고 나서 우리는 곱해야 합니다. 모든 확률을 곱해서 가능성을 구성합니다. 관측의 가능성은 이 전체 샘플입니다. 그렇죠? 그래서 독립적인 결과들이니까, 우리는 확률을 곱합니다. 만약 확률이 첫 번째 사건이 P1이고 두 번째 사건이 P2라면, 그리고 그들이 독립적이라면, 우리는 곱합니다. 확률을 곱해서 계산합니다. 결합 확률을, 그렇죠? 그래서 확률은 이 사건이 발생하고 이 사건이 동시에 발생할",
+     "src": "gemini"
+    },
+    {
+     "t": 2135,
+     "page": 8,
+     "en": "So it actually have to multiply all the probability which means that the entire likelihood is like the rule of observation first instance, second person, and the end person. And this likelihood is again, G or or 1 minus G C is why it was one by two. Okay? But this one is too complicated, so they translate this into the log function. So if we take a log function, then we can have additive separable function, which makes it easier for us to handle.",
+     "ko": "확률. 그래서 실제로 곱해야 합니다. 모든 확률을 곱해서, 즉 그 전체 가능성은 마치 관측의 규칙처럼 첫 번째, 두 번째 사람, 그리고 마지막 사람. 그리고 이 가능성은 다시, G 또는 또는 1 빼기 G C 는 왜냐하면 그게 1 곱하기 2였기 때문입니다. 알겠죠? 하지만 이건 너무 복잡해서, 그래서 그들은 이것을 로그 함수로 변환합니다. 그래서 로그를 취하면, 우리는 가산적인 분리 가능한 함수를 가질 수 있는데, 이는 우리가 다루기 더",
+     "src": "gemini"
+    },
+    {
+     "t": 2182,
+     "page": 8,
+     "en": "So that was and then to and then So makes some likelihood maximize find the set of beta that maximize this log likelihood. And then so this is a function of beta and or X uh X I Y I I to the end. So this entire observational and the combination of beta will determine the likelihood function.",
+     "ko": "쉽게 해줍니다. 그래서 그게 그리고 그런 다음 로 그리고 그런 다음 그래서 이해가 되는 어떤 가능성 을 최대화하는 것을 찾고 그 베타 세트를 최대화하는 것을 찾고 이 로그 가능성을 찾습니다. 그리고 그런 다음 그래서 이것은 베타의 함수입니다. 그리고 또는 X입니다. 어 X I Y I I에서 끝까지입니다. 그래서 이 전체 관측적 그리고 조합은 베타의 결정할 것입니다. 가능성 함수를.",
+     "src": "gemini"
+    },
+    {
+     "t": 2221,
+     "page": 8,
+     "en": "So we'll find out the beta that maximize this likelihood. So essentially what we are doing is that um for different values of beta, the probability of observing our sample outcome will be different. So we will choose the set of beta that maximize this likelihood.",
+     "ko": "그래서 우리는 알아낼 것입니다. 어떤 베타가 이 로그 가능성을 최대화하는지. 그래서 본질적으로 우리가 하고 있는 것은 이것입니다. 음 다른 값에 대해 베타의 관측 확률이 우리 표본을 관측할 확률이 될 것입니다. 그래서 우리는 선택할 것입니다. 어떤 베타 세트가 이 로그 가능성을 최대화하는지.",
+     "src": "gemini"
+    },
+    {
+     "t": 2242,
+     "page": 8,
+     "en": "So okay? That is the intuition. So this is different. So it's like a optimization problem and this has to be concave. And etc. For us to have a unique solution. Okay? So that is the maximum likelihood estimate. Choose the beta that makes the observed outcome as a probable as possible.",
+     "ko": "그래서 알겠죠? 그게 직관입니다. 그래서 이것은 다릅니다. 그래서 마치 최적화 문제와 같고 이것은 반드시 오목해야 합니다. 그리고 등등. 우리가 고유한 해를 갖기 위해서. 알겠죠? 그래서 그것이 최대 가능성 추정치입니다. 베타를 선택하여 관측치를 가장 그럴듯하게 만듭니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2267,
+     "page": 8,
+     "en": "In other words, we define the likelihood function for each observation and then the joint likelihood should be multiplication of all the likelihood function. But to make the calculation easier, we take the log function. That's it. Right? So here the notation is not very complicated here.",
+     "ko": "다시 말해, 우리는 가능성을 정의합니다. 각 관측치에 대해 그리고 그런 다음 그 결합 가능성은 곱셈이어야 합니다. 모든 가능성 함수의. 하지만 이것을 계산하기 쉽게 하기 위해 로그를 취합니다. 그게 다입니다. 그렇죠? 그래서 여기서 표기법은 그다지 복잡하지 않습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2292,
+     "page": 8,
+     "en": "Most complicated is not. If the individual takes value one, then the likelihood function is this one. Because it is a probability of observing one. And if it was zero, then this is a likelihood of of function of that individual, observing zero. Given X, so we have the one of them is zero.",
+     "ko": "대부분 복잡하지 않습니다. 만약 그 개인이 값 1을 취하면, 그러면 가능성 함수는 이것입니다. 왜냐하면 그것은 관측할 확률이기 때문입니다. 그리고 만약 0이었다면, 이것은 가능성입니다. 무엇의 그것의 함수입니다. 그 개인의, 0을 관측하는. 주어진 X에 대해, 그래서 우리는 그 중 하나가 0입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2318,
+     "page": 8,
+     "en": "If y equals one, then the second term is zero. Okay?",
+     "ko": "만약 y가 1이라면, 그러면 두 번째 항은 0입니다. 알겠죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 2327,
+     "page": 8,
+     "en": "Uh so statistical inference is different as well. So we have to have a large enough sample in order to uh have we just like a consistent",
+     "ko": "어, 그래서 통계적 추론도 마찬가지로 다릅니다. 그래서 우리는 충분히 큰 표본이 있어야 합니다. 어, 가지려면 우리는 마치 일관된",
+     "src": "gemini"
+    },
+    {
+     "t": 2343,
+     "page": 8,
+     "en": "estimate for beta. We need we need a large enough sample, but you really is not a big deal. And uh and then standard error is not from is not from the you know, variable X. or the various uh regressor is from how likely you change this value. That is so the idea is that if suppose that your beta change a little bit, but then the likelihood function changes a lot.",
+     "ko": "추정치 베타에 대한. 우리는 충분히 큰 표본이 필요하지만, 정말 큰 문제는 아니에요. 그리고 어, 그리고 표준 오차는 에서 온 게 아니라 그, 아시다시피 변수 X에서 온 게 아니거나 다양한 어, 회귀 변수에서 온 게 아니라 얼마나 이 값을 바꾸느냐에 따라 달라집니다. 그게 그래서 아이디어는 이렇습니다. 만약 당신의 베타가 조금 변하더라도, 그러면 우도 함수가 많이 변합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2376,
+     "page": 8,
+     "en": "That means that your beta is very critical to determine the probability of observing the outcome. So we have precise estimate for that beta. So if beta if the likelihood function changes more sensitively to beta, then beta can be more precise. So then the error is lower. So that is the intuition.",
+     "ko": "그 말은 당신의 베타가 매우 결정하는 데 중요하고 그 확률을 결정하는 데 중요합니다. 그래서 우리는 정확한 추정치를 가지고 있습니다. 그래서 만약 베타가 우도 함수가 더 합리적으로 변한다면 베타에 대해, 그러면 베타는 더 정확할 수 있습니다. 그래서 오차가 더 낮습니다. 그것이 직관입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2399,
+     "page": 8,
+     "en": "But those are",
+     "ko": "하지만 그것들은",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "en": "technical points. Uh yeah. And the inverse function of the higher derivative of like likelihood with respect to that. Uh and then the decision is choosing And this is really to the how and we are going complicated the model. How can you tell whether we can estimate that confidently? Okay? We want to know that whether the complicated model gives us the precise estimate for beta, we have to say how changes in beta affect the likelihood. Okay, if likelihood does not change by beta, beta is not important factor, that part of the so the sensitivity matter. And this idea is used in many other and we have a more complicated model to estimate the model in economics, but the way we check whether your parameter is estimated like estimated precisely, is is to check how the data variation changes by changing the, you know, condition. With that, if the prediction changes a lot, by your parameter, that parameter is very important to predict what's going on. in that system. Okay. So that is the intuition. Um, so yeah, so I But what about the previous presentation, uh and uh you know, something else. So we didn't talk much about the lecture. So I will do it next time. So we I want to have enough time for the presentation so we can have a presentation and Okay. Seriously, even though you don't ask question, try to think about how to you Okay? And that's exactly what to do in the interview. You ask to think about, you know, in you know, like at the moment, you need to think about how to do it. So you know, uh okay, so so okay. Ah, don't worry. Don't worry. Uh I mean, uh she's doing like a research project for her master thesis. Like she want to interview students from Yonsei University who is in their fourth to share about their, you know, anything, college, you know, experience, their preparation and etc. So would you help her? or I think it would be very, you know, interesting to have some conversation. So if you you can approach her, um you know, the students who will give the interview. If you know anyone who is student, I would love to know. Of course, no pressure. It's it's research, so you have all the rights to be refused to do anything unanswered questions. I speak Korean so some later and I can translate so it's like you know, no pressure about having to speak person to person or something. Uh you can also do it on uh interview. Of course, I prefer like have more English but it's okay. Um but in case if you have even slight curiosity you can reach out like it's not like you will time you on anything. I mean, we don't have a place to do the interview, but if you want to hear more, uh you can talk to me. Okay. Uh hello everyone. So today I going to present uh team research project. which is by a female education and uh gender gaps in the workplace. So online question is does female education reduces gender gaps in the workplace? So So we chose this topic because",
+   "ko": "기술적인 부분입니다. 어, 네. 그리고 역함수는 의 역함수는 그 더 높은 도함수는 마치 우도와 관련이 있습니다. 어, 그리고 결정은 선택하는 것입니다. 그리고 이건 정말 어떻게에 대한 것이고, 우리는 그것을 복잡하게 만들고 있습니다. 어떻게 알 수 있나요, 우리가 추정할 수 있는지 확신할 수 있나요? 알겠죠? 우리는 그것을 알고 싶어요, 그게 복잡한 모델인지 아니면 우리에게 정확한 추정치를 제공하는지, 우리는 변화가 어떻게 베타에 영향을 미치는지 말해야 합니다. 가능성을요. 알겠죠, 만약 가능성이 베타에 따라 변하지 않는다면, 베타는 중요한 요인이 아니며, 그 부분은 그래서 민감도에 대해 중요합니다. 그리고 이 아이디어는 많은 다른 응용 분야에서도 사용되며, 우리는 더 복잡한 모델을 사용하여 모델을 추정합니다. 경제학에서, 하지만 우리가 확인하는 방법은 당신의 파라미터가 추정되는지 확인하는 것입니다. 예를 들어, 정확하게 추정되는지 확인하는 것입니다. 그것은 확인하는 것입니다. 데이터가 어떻게 변하는지 확인하는 것입니다. 변화에 따라 어떻게 변하는지 확인하는 것입니다. 만약 예측이 많이 변한다면, 당신의 파라미터에 따라, 그 파라미터는 매우 중요합니다. 예측하는 데 무엇이 중요한지. 그 시스템에서. 알겠죠. 그래서 그게 직관입니다. 음, 그래서 네, 그래서 저는 하지만 이전의 발표는 어땠나요? 어, 그리고 다른 것도요. 그래서 우리는 강의에 대해 많이 이야기하지 않았어요. 그래서 다음에는 할게요. 그래서 저는 충분한 시간을 갖고 싶어요. 그래서 발표를 할 수 있도록요. 그리고 알겠습니다. 진심으로, 질문을 안 하셔도 되지만, 질문을 해보려고 노력하세요. 어떻게 당신에게 알겠죠? 그리고 그게 바로 무엇을 해야 하는지입니다. 면접에서. 당신은 질문합니다. 생각해보라고. 그러니까, 음, 예를 들어 그 자리에서 당신은 생각해야 합니다. 어떻게 해야 하는지. 그래서 그러니까, 어, 알겠습니다, 그래서 알겠습니다. 아, 걱정 마세요. 걱정 마세요. 어, 그러니까, 어, 그녀는 하고 있어요. 연구 프로젝트 같은 걸 하고 있어요. 석사 논문을 위해서요. 그녀는 인터뷰하고 싶어해요. 연세대학교 학생들을 인터뷰하고 싶어해요. 4학년인 학생들을요. 그리고 그들의 경험을 공유하고 싶어해요. 뭐든지요, 대학 생활이나, 경험, 그들의 준비 과정이나 그런 것들을요. 그래서 도와주실 수 있으세요? 아니면 제 생각엔 아주 흥미로울 거예요, 대화를 나누는 게. 그래서 만약 당신이 그녀에게 다가갈 수 있다면, 음, 당신은 알다시피, 학생들은 인터뷰를 할 거예요. 만약 당신이 4학년인 사람을 안다면, 저는 알고 싶어요. 물론, 부담 갖지 마세요. 이건 연구니까, 당신은 모든 권리가 있어요. 거절할 권리가 있어요. 대답하지 않을 권리가요. 저는 한국어를 하니까, 나중에 좀 하고 번역할 수 있으니까 부담 갖지 마세요. 대화하는 것에 대해 부담 갖지 마세요. 직접 만나거나 그런 거요. 온라인으로도 할 수 있어요. 인터뷰를 물론, 저는 더 많은 영어를 하고 싶지만 괜찮아요. 음, 하지만 혹시 조금이라도 궁금한 점이 있다면 연락주세요. 마치 당신이 시간을 낭비하는 건 아니니까요. 제 말은, 저희는 인터뷰할 장소가 없지만, 만약 더 듣고 싶으시다면, 어 저랑 얘기할 수 있어요. 네. 어, 안녕하세요 여러분. 그래서 오늘 저는 발표할 팀에 대해 말씀드리겠습니다. 그건 여성 교육에 관한 것입니다. 그리고 성별 격차에 관한 것입니다. 그래서 온라인 질문은 여성 교육이 성별 격차를 줄이는가 하는 것입니다. 그래서 그래서 저희는 이 주제를 선택했는데,",
+   "pdf": "",
+   "pdfPage": 9,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2400,
+     "page": 9,
+     "en": "technical points. Uh yeah. And the inverse function of the higher derivative of like likelihood with respect to that.",
+     "ko": "기술적인 부분입니다. 어, 네. 그리고 역함수는 의 역함수는 그 더 높은 도함수는 마치 우도와 관련이 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2423,
+     "page": 9,
+     "en": "Uh and then the decision is choosing",
+     "ko": "어, 그리고 결정은 선택하는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2429,
+     "page": 9,
+     "en": "And this is really to the how and we are going complicated the model. How can you tell whether we can estimate that confidently? Okay? We want to know that whether the complicated model gives us the precise estimate for beta, we have to say how changes in beta affect the likelihood.",
+     "ko": "그리고 이건 정말 어떻게에 대한 것이고, 우리는 그것을 복잡하게 만들고 있습니다. 어떻게 알 수 있나요, 우리가 추정할 수 있는지 확신할 수 있나요? 알겠죠? 우리는 그것을 알고 싶어요, 그게 복잡한 모델인지 아니면 우리에게 정확한 추정치를 제공하는지, 우리는 변화가 어떻게 베타에 영향을 미치는지 말해야 합니다. 가능성을요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2453,
+     "page": 9,
+     "en": "Okay, if likelihood does not change by beta, beta is not important factor, that part of the so the sensitivity matter. And this idea is used in many other and we have a more complicated model to estimate the model in economics, but the way we check whether your parameter is estimated like estimated precisely, is is to check how the data variation changes by changing the, you know, condition. With that, if the prediction changes a lot, by your parameter, that parameter is very important to predict what's going on.",
+     "ko": "알겠죠, 만약 가능성이 베타에 따라 변하지 않는다면, 베타는 중요한 요인이 아니며, 그 부분은 그래서 민감도에 대해 중요합니다. 그리고 이 아이디어는 많은 다른 응용 분야에서도 사용되며, 우리는 더 복잡한 모델을 사용하여 모델을 추정합니다. 경제학에서, 하지만 우리가 확인하는 방법은 당신의 파라미터가 추정되는지 확인하는 것입니다. 예를 들어, 정확하게 추정되는지 확인하는 것입니다. 그것은 확인하는 것입니다. 데이터가 어떻게 변하는지 확인하는 것입니다. 변화에 따라 어떻게 변하는지 확인하는 것입니다. 만약 예측이 많이 변한다면, 당신의 파라미터에 따라, 그 파라미터는 매우 중요합니다. 예측하는 데 무엇이 중요한지.",
+     "src": "gemini"
+    },
+    {
+     "t": 2497,
+     "page": 9,
+     "en": "in that system. Okay. So that is the intuition. Um, so yeah, so I But what about the previous presentation, uh and uh you know, something else. So we didn't talk much about the lecture. So I will do it next time. So we I want to have enough time for the presentation so we can have a presentation and Okay.",
+     "ko": "그 시스템에서. 알겠죠. 그래서 그게 직관입니다. 음, 그래서 네, 그래서 저는 하지만 이전의 발표는 어땠나요? 어, 그리고 다른 것도요. 그래서 우리는 강의에 대해 많이 이야기하지 않았어요. 그래서 다음에는 할게요. 그래서 저는 충분한 시간을 갖고 싶어요. 그래서 발표를 할 수 있도록요. 그리고 알겠습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2523,
+     "page": 9,
+     "en": "Seriously, even though you don't ask question, try to think about how to you Okay? And that's exactly what to do in the interview. You ask to think about, you know, in you know, like at the moment, you need to think about how to do it. So you know, uh okay, so so okay.",
+     "ko": "진심으로, 질문을 안 하셔도 되지만, 질문을 해보려고 노력하세요. 어떻게 당신에게 알겠죠? 그리고 그게 바로 무엇을 해야 하는지입니다. 면접에서. 당신은 질문합니다. 생각해보라고. 그러니까, 음, 예를 들어 그 자리에서 당신은 생각해야 합니다. 어떻게 해야 하는지. 그래서 그러니까, 어, 알겠습니다, 그래서 알겠습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2556,
+     "page": 9,
+     "en": "Ah, don't worry. Don't worry. Uh I mean, uh she's doing like a research project for her master thesis. Like she want to interview students from Yonsei University who is in their fourth to share about their, you know, anything, college, you know, experience, their preparation and etc.",
+     "ko": "아, 걱정 마세요. 걱정 마세요. 어, 그러니까, 어, 그녀는 하고 있어요. 연구 프로젝트 같은 걸 하고 있어요. 석사 논문을 위해서요. 그녀는 인터뷰하고 싶어해요. 연세대학교 학생들을 인터뷰하고 싶어해요. 4학년인 학생들을요. 그리고 그들의 경험을 공유하고 싶어해요. 뭐든지요, 대학 생활이나, 경험, 그들의 준비 과정이나 그런 것들을요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2581,
+     "page": 9,
+     "en": "So would you help her? or I think it would be very, you know, interesting to have some conversation. So if you you can approach her, um you know, the students who will give the interview. If you know anyone who is student, I would love to know. Of course, no pressure. It's it's research, so you have all the rights to be refused to do anything unanswered questions.",
+     "ko": "그래서 도와주실 수 있으세요? 아니면 제 생각엔 아주 흥미로울 거예요, 대화를 나누는 게. 그래서 만약 당신이 그녀에게 다가갈 수 있다면, 음, 당신은 알다시피, 학생들은 인터뷰를 할 거예요. 만약 당신이 4학년인 사람을 안다면, 저는 알고 싶어요. 물론, 부담 갖지 마세요. 이건 연구니까, 당신은 모든 권리가 있어요. 거절할 권리가 있어요. 대답하지 않을 권리가요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2607,
+     "page": 9,
+     "en": "I speak Korean so some later and I can translate so it's like you know, no pressure about having to speak person to person or something. Uh you can also do it on uh interview. Of course, I prefer like have more English but it's okay. Um but in case if you have even slight curiosity you can reach out like it's not like you will time you on anything.",
+     "ko": "저는 한국어를 하니까, 나중에 좀 하고 번역할 수 있으니까 부담 갖지 마세요. 대화하는 것에 대해 부담 갖지 마세요. 직접 만나거나 그런 거요. 온라인으로도 할 수 있어요. 인터뷰를 물론, 저는 더 많은 영어를 하고 싶지만 괜찮아요. 음, 하지만 혹시 조금이라도 궁금한 점이 있다면 연락주세요. 마치 당신이 시간을 낭비하는 건 아니니까요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2630,
+     "page": 9,
+     "en": "I mean, we don't have a place to do the interview, but if you want to hear more, uh you can talk to me. Okay.",
+     "ko": "제 말은, 저희는 인터뷰할 장소가 없지만, 만약 더 듣고 싶으시다면, 어 저랑 얘기할 수 있어요. 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 2678,
+     "page": 9,
+     "en": "Uh hello everyone. So today I going to present uh team research project. which is by a female education and uh gender gaps in the workplace. So online question is does female education reduces gender gaps in the workplace? So So we chose this topic because",
+     "ko": "어, 안녕하세요 여러분. 그래서 오늘 저는 발표할 팀에 대해 말씀드리겠습니다. 그건 여성 교육에 관한 것입니다. 그리고 성별 격차에 관한 것입니다. 그래서 온라인 질문은 여성 교육이 성별 격차를 줄이는가 하는 것입니다. 그래서 그래서 저희는 이 주제를 선택했는데,",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "en": "even though education opportunities for women have improved in many countries, women and men still do not participate equally at the same level. So we wanted to investigate whether higher education for women is associated with smaller gap between male and female in the workforce. So So we chose this topic. We focused on aspects First, education. We wanted to understand whether higher education can keep women with access to environment. So gender markets. Uh we wanted to see whether women and men participate in the workforce similarly, the results. And finally, finally, occupation. So even when women participate in the labor market, they might not work in the same field and type of tasks. And these two aspects are connected to our main question which is which female education and gender in the workplace. So So online question is whether higher female education contributes to smaller gender gap in the labor force participation. So we will do two hypotheses. First hypothesis which is online hypothesis, is that higher female education is associated with smaller gender gap. So idea is that education can improve women's skills and opportunities which is easier for them to participate in the labor market. So second hypothesis is that higher productivity is associated with the labor market. So gender gap This is because having children can increase child care responsibilities and part-time which may affect women's participation more than men's. So the expected return for education is negative or the expected coefficient for fertility is positive. So we test whether the data support this. So, before we look at the data, uh we need to understand why education could influence fertility. So the labor market So we identify three possible channels that make this. First, female capital, uh education equals knowledge and which can make them attractive on the market. The second potential is higher education leads to better jobs, making a woman more national attractive. And for opportunities, education can make women more mobile. or to professional management of decision. So education can improve skills and opportunities. which may make women on the market. However, this is only true if explanations or economist analysis would actually observe an association between education and fertility. So now I'm going to describe our data. So so we collected data from three sources. The World Bank, uh and uh uh United Nations is the country meaning that each observation represents one country, We used data from 2022 and 2021 as we did for economic statistics. So, we have this country example we chose of course sectional which mean that we compare different countries at one point in time. rather than following the same countries over the years. And finally, we only take countries with no missing values. But what about the value? Right, this is a question mark. Okay. Well, I this slide is the standard variable of analysis. So, all the different variables are generally consistent. Yeah. Uh we can keep this one because it's also consistent from the middle weights. This means that the smaller gap represents a more equal distribution of between the main Okay, independence however is discrimination. We measure it as a percentage of total age by the rule. But at least the question is And we also include two contextual variables, GDP per capita and fertility rates. GDP per capita but unfortunately in economic development is and fertility we can measure the average births but for women and",
+   "ko": "교육이 기회가 여성들에게 많이 개선되었지만 많은 나라에서, 여성과 남성은 여전히 동등하게 참여하지 않습니다. 그래서 저희는 이 주제를 조사하고 싶었습니다. 고등 교육이 여성에게 관련이 있는지 더 작은 남녀 간의 격차와 관련이 있는지 조사하고 싶었습니다. 그래서 그래서 저희는 이 주제를 선택했습니다. 저희는 측면에 집중했습니다. 첫째, 교육입니다. 저희는 왜 고등 교육이 도움이 될 수 있는지 이해하고 싶었습니다. 여성들이 환경에 접근할 수 있는지. 그래서 성별 시장입니다. 어, 저희는 여성과 남성이 동등하게 참여하는지 보고 싶었습니다. 결과는요. 그리고 마지막으로, 마지막으로, 직업입니다. 그래서 여성들이 노동 시장에 참여하더라도 그들이 같은 분야에서 일하지 않거나 같은 종류의 업무를 하지 않을 수도 있습니다. 그리고 이 두 가지 측면은 저희의 주요 질문인, 여성 교육이 성별 격차를 줄이는가에 대한 것입니다. 그래서 그래서 온라인 질문은 고등 교육이 여성에게 성별 격차를 줄이는 데 기여하는가 하는 것입니다. 노동 시장에서 참여하는 데 있어서요. 그래서 저희는 두 가지 가설을 세울 것입니다. 첫 번째 가설은 온라인 질문 가설인데, 고등 교육이 여성에게 관련이 있다는 가설입니다. 더 작은 성별 격차입니다. 그래서 아이디어는 교육이 여성의 기술을 향상시킬 수 있다는 것이고, 환경을 개선하고 기회를 제공하는 것이 그들이 참여하는 데 더 쉽다는 것입니다. 그래서 두 번째 가설은 고등 교육이 생산성을 높이는 것과 관련이 있다는 것입니다. 노동 시장과요. 그래서 성별 격차는 이것은 아이를 갖는 것이 여성의 육아 부담을 증가시킬 수 있고, 파트타임 일자리를 늘릴 수 있는데, 이것이 여성의 참여에 영향을 미칠 수 있습니다. 그래서 예상되는 교육에 대한 수익은 부정적일 수 있거나 예상되는 계수가 출산율에 대해 양수일 수 있습니다. 그래서 우리는 데이터가 이를 뒷받침하는지 확인합니다. 그래서, 데이터를 보기 전에, 어 우리는 왜 교육이 출산율에 영향을 미칠 수 있는지 이해해야 합니다. 그래서 노동 시장은 그래서 우리는 세 가지 가능한 경로를 확인합니다. 첫째, 여성 자본, 어 교육은 지식과 같고 그리고 이것은 그들이 더 매력적으로 보이게 할 수 있습니다. 두 번째 잠재적인 것은 고등 교육이 더 나은 일자리로 이어지고, 여성이 더 국가적으로 매력적으로 보이게 합니다. 그리고 기회에 대해서는, 교육은 여성이 더 이동하기 쉽게 만들거나 더 전문적인 관리나 결정을 할 수 있게 합니다. 그래서 교육은 기술을 향상시키고 기회를 제공합니다. 이것은 여성이 더 시장에 참여하게 됩니다. 하지만 이것은 오직 설명이 또는 경제학자의 분석이 실제로 관찰될 때만 관련성이 있습니다. 교육과 출산율 사이에. 그래서 이제 저는 우리 데이터를 설명할 것입니다. 그래서 우리는 세 가지 출처에서 데이터를 수집했습니다. 세계은행, 그리고 어 유엔 은 국가 단위로, 즉 각 관측치가 한 국가를 저희는 2022년 과 2021년 데이터를 사용했는데, 경제 통계도 마찬가지였습니다. 그래서 저희는 이 나라가 예를 들어 저희가 물론 선택한 단면적인 것인데, 이는 저희가 비교한다는 뜻입니다. 한 시점에 다른 나라들을 비교하는 것이지, 같은 나라들을 계속 추적하는 것은 아닙니다. 그리고 마지막으로, 저희는 데이터가 누락되지 않은 나라들만 포함합니다. 하지만 가치는 어떨까요? 맞아요, 이건 물음표입니다. 네. 음, 이 슬라이드는 표준적인 변수입니다. 분석의. 그래서, 모든 다른 변수들은 일반적으로 일관성이 있습니다. 네. 어, 우리가 이걸 계속 할 수 있는 건 이것도 마찬가지로 일관성이 있기 때문입니다. 중간 가중치에서요. 이는 더 작은 격차가 더 평등한 분배를 나타낸다는 뜻입니다. 주요한 알겠습니다, 독립성은 하지만 차별입니다. 저희는 이것을 전체의 비율로 측정합니다. 규칙에 따라. 하지만 적어도 질문은 그리고 저희는 두 가지 상황 변수를 포함합니다, 1인당 GDP와 그리고 출산율입니다. GDP는 1인당 그리고 하지만 안타깝게도 에서 경제 개발은 그리고 출산율은 저희가 측정할 수 있는 평균 출생아 수입니다. 하지만 여성의 경우 그리고",
+   "pdf": "",
+   "pdfPage": 10,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 2700,
+     "page": 10,
+     "en": "even though education opportunities for women have improved in many countries, women and men still do not participate equally at the same level. So we wanted to investigate whether higher education for women is associated with smaller gap between male and female in the workforce.",
+     "ko": "교육이 기회가 여성들에게 많이 개선되었지만 많은 나라에서, 여성과 남성은 여전히 동등하게 참여하지 않습니다. 그래서 저희는 이 주제를 조사하고 싶었습니다. 고등 교육이 여성에게 관련이 있는지 더 작은 남녀 간의 격차와 관련이 있는지 조사하고 싶었습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2719,
+     "page": 10,
+     "en": "So So we chose this topic. We focused on aspects First, education. We wanted to understand whether higher education can keep women with access to environment. So gender markets. Uh we wanted to see whether women and men participate in the workforce similarly, the results.",
+     "ko": "그래서 그래서 저희는 이 주제를 선택했습니다. 저희는 측면에 집중했습니다. 첫째, 교육입니다. 저희는 왜 고등 교육이 도움이 될 수 있는지 이해하고 싶었습니다. 여성들이 환경에 접근할 수 있는지. 그래서 성별 시장입니다. 어, 저희는 여성과 남성이 동등하게 참여하는지 보고 싶었습니다. 결과는요.",
+     "src": "gemini"
+    },
+    {
+     "t": 2742,
+     "page": 10,
+     "en": "And finally, finally, occupation. So even when women participate in the labor market, they might not work in the same field and type of tasks. And these two aspects are connected to our main question which is which female education and gender in the workplace. So",
+     "ko": "그리고 마지막으로, 마지막으로, 직업입니다. 그래서 여성들이 노동 시장에 참여하더라도 그들이 같은 분야에서 일하지 않거나 같은 종류의 업무를 하지 않을 수도 있습니다. 그리고 이 두 가지 측면은 저희의 주요 질문인, 여성 교육이 성별 격차를 줄이는가에 대한 것입니다. 그래서",
+     "src": "gemini"
+    },
+    {
+     "t": 2765,
+     "page": 10,
+     "en": "So online question is whether higher female education contributes to smaller gender gap in the labor force participation. So we will do two hypotheses. First hypothesis which is online hypothesis, is that higher female education is associated with smaller gender gap. So idea is that education can improve women's skills and opportunities which is easier for them to participate in the labor market.",
+     "ko": "그래서 온라인 질문은 고등 교육이 여성에게 성별 격차를 줄이는 데 기여하는가 하는 것입니다. 노동 시장에서 참여하는 데 있어서요. 그래서 저희는 두 가지 가설을 세울 것입니다. 첫 번째 가설은 온라인 질문 가설인데, 고등 교육이 여성에게 관련이 있다는 가설입니다. 더 작은 성별 격차입니다. 그래서 아이디어는 교육이 여성의 기술을 향상시킬 수 있다는 것이고, 환경을 개선하고 기회를 제공하는 것이 그들이 참여하는 데 더 쉽다는 것입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2797,
+     "page": 10,
+     "en": "So second hypothesis is that higher productivity is associated with the labor market. So gender gap This is because having children can increase child care responsibilities and part-time which may affect women's participation more than men's. So the expected return for education is negative or the expected coefficient for fertility is positive.",
+     "ko": "그래서 두 번째 가설은 고등 교육이 생산성을 높이는 것과 관련이 있다는 것입니다. 노동 시장과요. 그래서 성별 격차는 이것은 아이를 갖는 것이 여성의 육아 부담을 증가시킬 수 있고, 파트타임 일자리를 늘릴 수 있는데, 이것이 여성의 참여에 영향을 미칠 수 있습니다. 그래서 예상되는 교육에 대한 수익은 부정적일 수 있거나 예상되는 계수가 출산율에 대해 양수일 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2823,
+     "page": 10,
+     "en": "So we test whether the data support this.",
+     "ko": "그래서 우리는 데이터가 이를 뒷받침하는지 확인합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2830,
+     "page": 10,
+     "en": "So, before we look at the data, uh we need to understand why education could influence fertility. So the labor market So we identify three possible channels that make this. First, female capital, uh education equals knowledge and which can make them attractive on the market.",
+     "ko": "그래서, 데이터를 보기 전에, 어 우리는 왜 교육이 출산율에 영향을 미칠 수 있는지 이해해야 합니다. 그래서 노동 시장은 그래서 우리는 세 가지 가능한 경로를 확인합니다. 첫째, 여성 자본, 어 교육은 지식과 같고 그리고 이것은 그들이 더 매력적으로 보이게 할 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2851,
+     "page": 10,
+     "en": "The second potential is higher education leads to better jobs, making a woman more national attractive. And for opportunities, education can make women more mobile. or to professional management of decision. So education can improve skills and opportunities. which may make women on the market.",
+     "ko": "두 번째 잠재적인 것은 고등 교육이 더 나은 일자리로 이어지고, 여성이 더 국가적으로 매력적으로 보이게 합니다. 그리고 기회에 대해서는, 교육은 여성이 더 이동하기 쉽게 만들거나 더 전문적인 관리나 결정을 할 수 있게 합니다. 그래서 교육은 기술을 향상시키고 기회를 제공합니다. 이것은 여성이 더 시장에 참여하게",
+     "src": "gemini"
+    },
+    {
+     "t": 2876,
+     "page": 10,
+     "en": "However, this is only true if explanations or economist analysis would actually observe an association between education and fertility.",
+     "ko": "됩니다. 하지만 이것은 오직 설명이 또는 경제학자의 분석이 실제로 관찰될 때만 관련성이 있습니다. 교육과 출산율 사이에.",
+     "src": "gemini"
+    },
+    {
+     "t": 2890,
+     "page": 10,
+     "en": "So now I'm going to describe our data. So so we collected data from three sources. The World Bank, uh and uh uh United Nations is the country meaning that each observation represents one country,",
+     "ko": "그래서 이제 저는 우리 데이터를 설명할 것입니다. 그래서 우리는 세 가지 출처에서 데이터를 수집했습니다. 세계은행, 그리고 어 유엔 은 국가 단위로, 즉 각 관측치가 한 국가를",
+     "src": "gemini"
+    },
+    {
+     "t": 2911,
+     "page": 10,
+     "en": "We used data from 2022 and 2021 as we did for economic statistics. So, we have this country example we chose of course sectional which mean that we compare different countries at one point in time. rather than following the same countries over the years. And finally, we only take countries with no missing values. But what about the value?",
+     "ko": "저희는 2022년 과 2021년 데이터를 사용했는데, 경제 통계도 마찬가지였습니다. 그래서 저희는 이 나라가 예를 들어 저희가 물론 선택한 단면적인 것인데, 이는 저희가 비교한다는 뜻입니다. 한 시점에 다른 나라들을 비교하는 것이지, 같은 나라들을 계속 추적하는 것은 아닙니다. 그리고 마지막으로, 저희는 데이터가 누락되지 않은 나라들만 포함합니다. 하지만 가치는",
+     "src": "gemini"
+    },
+    {
+     "t": 2937,
+     "page": 10,
+     "en": "Right, this is a question mark. Okay. Well, I this slide is the standard variable of analysis. So, all the different variables are generally consistent. Yeah. Uh we can keep this one because it's also consistent from the middle weights. This means that the smaller gap represents a more equal distribution of between the main Okay, independence however is discrimination.",
+     "ko": "어떨까요? 맞아요, 이건 물음표입니다. 네. 음, 이 슬라이드는 표준적인 변수입니다. 분석의. 그래서, 모든 다른 변수들은 일반적으로 일관성이 있습니다. 네. 어, 우리가 이걸 계속 할 수 있는 건 이것도 마찬가지로 일관성이 있기 때문입니다. 중간 가중치에서요. 이는 더 작은 격차가 더 평등한 분배를 나타낸다는 뜻입니다. 주요한 알겠습니다, 독립성은 하지만 차별입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 2970,
+     "page": 10,
+     "en": "We measure it as a percentage of total age by the rule. But at least the question is And we also include two contextual variables, GDP per capita and fertility rates. GDP per capita but unfortunately in economic development is and fertility we can measure the average births but for women and",
+     "ko": "저희는 이것을 전체의 비율로 측정합니다. 규칙에 따라. 하지만 적어도 질문은 그리고 저희는 두 가지 상황 변수를 포함합니다, 1인당 GDP와 그리고 출산율입니다. GDP는 1인당 그리고 하지만 안타깝게도 에서 경제 개발은 그리고 출산율은 저희가 측정할 수 있는 평균 출생아 수입니다. 하지만 여성의 경우 그리고",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "en": "the countries higher fertility rates tend to have a higher status. This variable allows to investigate the relationship between education and the gender gap. Uh why consider the economic situation? True. So, we go with the regression which was looked at this statistics. But to get an overview of data and see how much we don't know, so first I'll talk about the education. Um and I'll talk about the age finally, okay, at least the the or the which was 6 and 24 percent. So we have different countries. Well, I don't market is uh 52% 57 women. This gives us an age, the gender gap of 17 percent, but the gap also consider from countries which is 72 percent. And finally, the average fertility rate is around 50 percent. So and overall this statistics show that all countries differ quite significantly. Education, economic development and gender. This data is also consistent. Because that was for example when we talked about education. So to see the relationship between female education and the gender gap, we saw the equation. We have two different models. In the first one, we only include female education as the explanatory variable. This is a equation, it's always to see the relationship between education and gender gap. We thought that in particular, and we wanted to, and we actually showed that we are able to predict rates. Now, the reason this is a two-model is to see whether the education education and the gender gap changes, the question is is the factor for example, countries with higher education, then also have higher GDP per capita. If you do not control for economic development, we might miss the attribute of the relationship between education. And we therefore compare the education in both models. In the first equation, the equation only includes after controls, this would provide um to show that education is the factor. By the way, education is a more than or the we we're going to talk about the education so we're going to then we're going to So, I'll be the one to talk about the about one by one. The equation education is it's 0.5 7. This means that if for one for female education is associated with 0.5 0. 5. So the but the equation is negative, which is consistent with the hypothesis. And so we also look at the value, it's 0. 49. So the relationship in the model is the the So that's it. But after I added the and to education and and the so that's it. So the relationship one is seven. It's also increases to 0.8 for eight, which is much higher than 0.1. So 0.5 meaning that the relationship between female education and the gender gap is significant. So that's it. So that's it. So in other words, we do not have enough statistics to prove that female education is associated with the gap. But in the end, of course, the time is great. We can also look at the factor in the equation. It is negative at 0. 61. So to it's opposite to or the relationship. Or the value is 0. 57, so it's not significant. And then we'll conclude that the is relationship with the And finally, we got the R square value, but they want the R square value on the 0.8, meaning it's explained. So we go to the validation. And then the why do not not to explain the person. So I've done the two things now,",
+   "ko": "국가들은 더 높은 출산율을 보이는 경향이 있습니다. 그리고 상태가 더 높습니다. 이 변수는 조사할 수 있게 해줍니다. 관계를 교육과 성별 격차 사이의. 어, 왜 경제를 고려해야 할까요? 맞아요. 그래서, 저희는 회귀 분석을 사용했는데, 이것을 살펴본 통계입니다. 하지만 전반적인 내용을 파악하고 얼마나 많은 부분이 알려지지 않았는지 보기 위해, 먼저 교육에 대해 이야기하겠습니다. 음, 그리고 에 대해 이야기하겠습니다. 연령에 대해 마지막으로, 알겠습니다, 적어도 그 또는 어떤 것이 6%였고 24%였습니다. 그래서 저희는 다른 국가들을 가지고 있습니다. 음, 저는 시장 이 어 52% 57 여성입니다. 이것은 우리에게 연령, 그리고 17의 성별 격차를 보여주지만, 격차는 또한 고려합니다. 국가들로부터 72% 입니다. 그리고 마지막으로, 평균 출산율은 입니다. 약 50% 입니다. 그래서 전반적으로 이 통계는 모든 국가가 상당히 다르다는 것을 보여줍니다. 교육, 경제 발전, 그리고 성별. 이 데이터는 또한 일관성이 있습니다. 왜냐하면 그것은 예를 들어 우리가 이야기했을 때 교육에 대해. 그래서 교육과 여성의 교육과 성별 격차 사이의 관계를 보기 위해 방정식을 사용했습니다. 두 가지 다른 모델이 있습니다. 첫 번째 모델에서는 여성 교육만을 설명 변수로 포함합니다. 이것은 방정식이며, 항상 관계를 보기 위한 것입니다. 교육과 성별 격차 사이의. 우리는 특히, 그리고 우리는 하고 싶었고, 실제로 우리가 할 수 있다는 것을 보여주었습니다. 예측할 수 있습니다. 이제, 이것이 두 가지 모델인 이유는 교육이 교육인지 성별 격차인지 변화하는지 질문은 이것이 요인인지 예를 들어, 교육 수준이 높은 국가들, 그러면 또한 더 높은 1인당 GDP를 가지고 있습니다. 만약 통제하지 않으면 경제적 발전을, 우리는 놓칠 수 있습니다. 속성을 관계의 사이의 교육. 그리고 따라서 우리는 비교합니다. 교육 두 모델 모두에서. 첫 번째 모델에서는 방정식에서, 방정식은 오직 포함합니다. 그 후에 통제하고, 이것은 제공할 것입니다. 교육이 라는 것을 보여주기 위해. 그런데, 교육은 하나의 그 이상입니다. 또는 그 우리는 이야기할 것입니다. 그 교육에 대해 그래서 우리는 그 다음 우리는 그래서, 제가 이야기할게요. 그 에 대해 하나씩. 방정식은 교육이 그것은 0.5 7입니다. 이것은 만약 1에 대해 여성 교육이 관련되어 있다는 것을 의미합니다. 0.5 0. 5. 그래서 하지만 방정식은 음수이며, 이는 일관됩니다. 가설과. 그래서 우리는 또한 값을 봅니다, 0. 49입니다. 그래서 관계는 모델에서 그 그 그래서 그게 다입니다. 하지만 제가 추가한 후에는 교육에 그리고 그리고 그 그래서 그게 다입니다. 그래서 관계는 하나 7입니다. 그것은 또한 0으로 증가합니다. 8에 대해, 이는 훨씬 더 높습니다. 그래서 0.5 즉 관계가 교육과 성별 격차 사이의 관계가 유의미하다는 것을 의미합니다. 그래서 그게 다입니다. 그래서 그게 다입니다. 그래서 다른 말로 하면, 우리는 충분한 통계가 없어서 증명할 수 없습니다. 여성 교육이 관련되어 있다는 것을 의미합니다. 격차와. 하지만 결국, 물론, 시간은 훌륭합니다. 우리는 또한 그 요인을 볼 수 있습니다. 방정식에서. 그것은 음수입니다. 0. 61입니다. 그래서 그것은 반대입니다. 또는 그 관계입니다. 또는 그 값은 0. 57입니다, 그래서 유의미하지 않습니다. 그리고 우리는 결론을 내릴 것입니다. 그것은 관계입니다. 그 그리고 마지막으로, 우리는 R 제곱 값을 얻었지만, 그들은 R 제곱 값을 원합니다. 그 0.8, 즉 설명된다는 뜻입니다. 그래서 검증으로 갑니다. 그리고 왜 안 되는지 설명하지 않겠습니다. 그 사람을 설명하지 않겠습니다. 그래서 두 가지를 다 했습니다. 이제,",
+   "pdf": "",
+   "pdfPage": 11,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 3000,
+     "page": 11,
+     "en": "the countries higher fertility rates tend to have a higher status. This variable allows to investigate the relationship between education and the gender gap. Uh why consider the economic situation? True. So, we go with the regression which was looked at this statistics.",
+     "ko": "국가들은 더 높은 출산율을 보이는 경향이 있습니다. 그리고 상태가 더 높습니다. 이 변수는 조사할 수 있게 해줍니다. 관계를 교육과 성별 격차 사이의. 어, 왜 경제를 고려해야 할까요? 맞아요. 그래서, 저희는 회귀 분석을 사용했는데, 이것을 살펴본 통계입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3022,
+     "page": 11,
+     "en": "But to get an overview of data and see how much we don't know, so first I'll talk about the education. Um and I'll talk about the age finally, okay, at least the the or the which was 6 and 24 percent. So we have different countries. Well, I don't market is uh 52% 57 women.",
+     "ko": "하지만 전반적인 내용을 파악하고 얼마나 많은 부분이 알려지지 않았는지 보기 위해, 먼저 교육에 대해 이야기하겠습니다. 음, 그리고 에 대해 이야기하겠습니다. 연령에 대해 마지막으로, 알겠습니다, 적어도 그 또는 어떤 것이 6%였고 24%였습니다. 그래서 저희는 다른 국가들을 가지고 있습니다. 음, 저는 시장 이 어 52% 57 여성입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3053,
+     "page": 11,
+     "en": "This gives us an age, the gender gap of 17 percent, but the gap also consider from countries which is 72 percent. And finally, the average fertility rate is around 50 percent. So and overall this statistics show that all countries differ quite significantly. Education, economic development and gender.",
+     "ko": "이것은 우리에게 연령, 그리고 17의 성별 격차를 보여주지만, 격차는 또한 고려합니다. 국가들로부터 72% 입니다. 그리고 마지막으로, 평균 출산율은 입니다. 약 50% 입니다. 그래서 전반적으로 이 통계는 모든 국가가 상당히 다르다는 것을 보여줍니다. 교육, 경제 발전, 그리고 성별.",
+     "src": "gemini"
+    },
+    {
+     "t": 3077,
+     "page": 11,
+     "en": "This data is also consistent. Because that was for example when we talked about education.",
+     "ko": "이 데이터는 또한 일관성이 있습니다. 왜냐하면 그것은 예를 들어 우리가 이야기했을 때 교육에 대해.",
+     "src": "gemini"
+    },
+    {
+     "t": 3088,
+     "page": 11,
+     "en": "So to see the relationship between female education and the gender gap, we saw the equation. We have two different models. In the first one, we only include female education as the explanatory variable. This is a equation, it's always to see the relationship between education and gender gap. We thought that in particular, and we wanted to, and we actually showed that we are able to predict rates.",
+     "ko": "그래서 교육과 여성의 교육과 성별 격차 사이의 관계를 보기 위해 방정식을 사용했습니다. 두 가지 다른 모델이 있습니다. 첫 번째 모델에서는 여성 교육만을 설명 변수로 포함합니다. 이것은 방정식이며, 항상 관계를 보기 위한 것입니다. 교육과 성별 격차 사이의. 우리는 특히, 그리고 우리는 하고 싶었고, 실제로 우리가 할 수 있다는 것을 보여주었습니다. 예측할 수 있습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3115,
+     "page": 11,
+     "en": "Now, the reason this is a two-model is to see whether the education education and the gender gap changes, the question is is the factor for example, countries with higher education, then also have higher GDP per capita. If you do not control for economic development, we might miss the attribute of the relationship between education.",
+     "ko": "이제, 이것이 두 가지 모델인 이유는 교육이 교육인지 성별 격차인지 변화하는지 질문은 이것이 요인인지 예를 들어, 교육 수준이 높은 국가들, 그러면 또한 더 높은 1인당 GDP를 가지고 있습니다. 만약 통제하지 않으면 경제적 발전을, 우리는 놓칠 수 있습니다. 속성을 관계의 사이의 교육.",
+     "src": "gemini"
+    },
+    {
+     "t": 3140,
+     "page": 11,
+     "en": "And we therefore compare the education in both models. In the first equation, the equation only includes after controls, this would provide um to show that education is the factor. By the way, education is a more than or the we we're going to talk about the education so we're going to then we're going to",
+     "ko": "그리고 따라서 우리는 비교합니다. 교육 두 모델 모두에서. 첫 번째 모델에서는 방정식에서, 방정식은 오직 포함합니다. 그 후에 통제하고, 이것은 제공할 것입니다. 교육이 라는 것을 보여주기 위해. 그런데, 교육은 하나의 그 이상입니다. 또는 그 우리는 이야기할 것입니다. 그 교육에 대해 그래서 우리는 그 다음 우리는",
+     "src": "gemini"
+    },
+    {
+     "t": 3173,
+     "page": 11,
+     "en": "So, I'll be the one to talk about the about one by one. The equation education is it's 0.5 7. This means that if for one for female education is associated with 0.5 0. 5. So the but the equation is negative, which is consistent with the hypothesis. And so we also look at the value, it's 0.",
+     "ko": "그래서, 제가 이야기할게요. 그 에 대해 하나씩. 방정식은 교육이 그것은 0.5 7입니다. 이것은 만약 1에 대해 여성 교육이 관련되어 있다는 것을 의미합니다. 0.5 0. 5. 그래서 하지만 방정식은 음수이며, 이는 일관됩니다. 가설과. 그래서 우리는 또한 값을 봅니다, 0.",
+     "src": "gemini"
+    },
+    {
+     "t": 3204,
+     "page": 11,
+     "en": "49. So the relationship in the model is the the So that's it. But after I added the and to education and and the so that's it. So the relationship one is seven. It's also increases to 0.8 for eight, which is much higher than 0.1. So 0.5 meaning that the relationship between female education and the gender gap is significant.",
+     "ko": "49입니다. 그래서 관계는 모델에서 그 그 그래서 그게 다입니다. 하지만 제가 추가한 후에는 교육에 그리고 그리고 그 그래서 그게 다입니다. 그래서 관계는 하나 7입니다. 그것은 또한 0으로 증가합니다. 8에 대해, 이는 훨씬 더 높습니다. 그래서 0.5 즉 관계가 교육과 성별 격차 사이의 관계가 유의미하다는",
+     "src": "gemini"
+    },
+    {
+     "t": 3239,
+     "page": 11,
+     "en": "So that's it. So that's it. So in other words, we do not have enough statistics to prove that female education is associated with the gap. But in the end, of course, the time is great. We can also look at the factor in the equation. It is negative at 0. 61. So to it's opposite to or the relationship.",
+     "ko": "것을 의미합니다. 그래서 그게 다입니다. 그래서 그게 다입니다. 그래서 다른 말로 하면, 우리는 충분한 통계가 없어서 증명할 수 없습니다. 여성 교육이 관련되어 있다는 것을 의미합니다. 격차와. 하지만 결국, 물론, 시간은 훌륭합니다. 우리는 또한 그 요인을 볼 수 있습니다. 방정식에서. 그것은 음수입니다. 0. 61입니다. 그래서 그것은 반대입니다. 또는 그 관계입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3268,
+     "page": 11,
+     "en": "Or the value is 0. 57, so it's not significant. And then we'll conclude that the is relationship with the And finally, we got the R square value, but they want the R square value on the 0.8, meaning it's explained. So we go to the validation. And then the why do not not to explain the person.",
+     "ko": "또는 그 값은 0. 57입니다, 그래서 유의미하지 않습니다. 그리고 우리는 결론을 내릴 것입니다. 그것은 관계입니다. 그 그리고 마지막으로, 우리는 R 제곱 값을 얻었지만, 그들은 R 제곱 값을 원합니다. 그 0.8, 즉 설명된다는 뜻입니다. 그래서 검증으로 갑니다. 그리고 왜 안 되는지 설명하지 않겠습니다. 그 사람을 설명하지 않겠습니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3297,
+     "page": 11,
+     "en": "So I've done the two things now,",
+     "ko": "그래서 두 가지를 다 했습니다. 이제,",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "en": "however, X usually increases when the value, probably about. So that's the that's just volume. Um which leads to another explanation. So, that's just actually increase. So so so But this just that I think because I feel like this is not important. And then to justify this additional issue. And we'll do the relationship between education and the gender gap, so that should be okay. Okay. Um, based on this result, we can now evaluate which one is the so which one is expected to have female education to be significant. So the gender gap but we obviously so it's and then the value is negative and statistics basically between education and the gender gap. However, we already did the results and we did the and the question because the statistics is significant. So we said that the we we say we were about the education. And for H2, we expected the to be associated with gender. gender gap. Um, but we still have to support this hypothesis. Uh the Я думаю, что это как бы осознанность. И это тоже такая вещь, что вот если ты начинаешь что-то делать, э, как бы это ситуация, э, иметь какой-то информацию, то есть как бы вот это как бы ситуация, и профессионал ситуация, это как бы ситуация, это ситуация. Э, по-моему, это как бы ситуация, то есть это как бы ситуация, то есть как бы ситуация, то есть это э, это как бы ситуация, то есть это ситуация. Э, то есть это как бы ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация. Э, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть и наконец, осознанность и это как бы ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация. Э, то есть это и чтобы подчеркнуть, что это ситуация. Э, то есть это ситуация. И образование это это как бы ситуация, то есть это ситуация. Э, по-моему, это ситуация, то есть это ситуация. Э, то есть это ситуация, то есть это ситуация. Э, то есть это и наконец, осознанность и это как бы ситуация, то есть это ситуация. Э, то есть и другие факторы, то есть то есть то есть это ситуация. Э, то есть это как бы ситуация, то есть это ситуация. Well, Harry, interesting. Nice presentation. What I appreciate from the presentation is that it's so transparent. So clear what you have done. So you're like, you know, she had summary table, right? So summary statistics, you must have it. And you have the presentation is always better to provide the information about, you know, the characteristic of the sample and the number of observation. Then we can think about what kind of characteristic of the sample you drew in the region. So I think that presentation was really nice. And then the question is very clearly defined and then you're",
+   "ko": "하지만 X 보통 증가합니다. 그 값이, 아마도요. 그래서 그게 그냥 볼륨입니다. 음 그게 로 이어집니다. 또 다른 설명으로요. 그래서, 그건 그냥 실제로 증가합니다. 그래서 그래서 그래서 하지만 이건 그냥 제 생각에 제가 이게 아니라고 생각해서요. 그리고 이걸 정당화하기 위해 추가적인 문제입니다. 그리고 우리는 관계를 교육과 성별 사이의 관계를 할 것입니다, 그래서 괜찮을 것입니다. 네. 음, 이 결과를 바탕으로 이제 어떤 것이 더 나은지 평가할 수 있습니다. 그래서 어떤 것이 더 나은지 평가할 수 있습니다. 그래서 여성 교육이 유의미할 것입니다. 그래서 성별 격차는 분명히 그래서 그리고 그 값은 음수이고 통계적으로 기본적으로 사이에서 교육과 성별 격차 사이입니다. 하지만 우리는 이미 결과를 냈고 우리는 그리고 질문은 왜냐하면 통계가 유의미하기 때문입니다. 그래서 우리는 우리가 말하길 우리가 그에 대해 교육에 대해 이야기했습니다. 그리고 H2에 대해서는, 우리는 그것이 관련이 있을 것으로 예상했습니다. 성별 격차. 음, 하지만 우리는 여전히 이 가설을 지지해야 합니다. 제 생각엔 이게 좀 의식적인 것 같아요. 그리고 이것도 그런 것 같아요. 왜냐하면 만약 당신이 시작하면 뭔가를, 어, 그러니까 이게 상황인데, 어, 다른 어떤 정보를 가지고 있는 것, 그러니까 어 이렇게 이게 그러니까 상황인데, 그리고 전문가가 상황인데, 이게 그러니까 상황인데, 이게 상황이에요. 어, 제 생각엔 이게 그러니까 상황인데, 그러니까 이게 그러니까 상황인데, 그러니까 이게 그러니까 이게 상황이에요. 어, 이게 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황인데, 그러니까 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요. 어, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요. 어, 그리고 마지막으로, 의식적인 것과 이것은 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요. 어, 그러니까 이게 그리고 그래서 강조하자면, 이게 그러니까 상황이에요. 어, 그러니까 이게 상황이에요. 그리고 교육은 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 제 생각엔 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그리고 마지막으로, 의식적인 것과 이것은 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 그리고 다른 요인들, 그러니까 그러니까 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황이에요. 음, 해리, 흥미롭네요. 발표 잘 들었어요. 제가 발표에서 감사하게 생각하는 건 정말 투명하다는 거예요. 아주 명확하게 무엇을 했는지 알 수 있어요. 그러니까, 뭐랄까, 그녀는 요약표가 있었고, 그렇죠? 그래서 요약 통계, 반드시 있어야 해요. 그리고 발표도 항상 더 나은 것 같아요. 제공하는 것은 정보를 제공하는 것이고, 다음은, 뭐랄까, 표본의 특성에 대한 정보와 관측 수입니다. 그러면 생각해 볼 수 있어요. 어떤 종류의 표본의 특성을 그 지역에서 뽑았는지. 그래서 제 생각에는 그 발표가 정말 좋았어요. 그리고 그 다음 질문은 매우 명확하게 정의되어 있고,",
+   "pdf": "",
+   "pdfPage": 12,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 3300,
+     "page": 12,
+     "en": "however, X usually increases when the value, probably about. So that's the that's just volume. Um which leads to another explanation. So, that's just actually increase. So so so But this just that I think because I feel like this is not important. And then to justify this additional issue.",
+     "ko": "하지만 X 보통 증가합니다. 그 값이, 아마도요. 그래서 그게 그냥 볼륨입니다. 음 그게 로 이어집니다. 또 다른 설명으로요. 그래서, 그건 그냥 실제로 증가합니다. 그래서 그래서 그래서 하지만 이건 그냥 제 생각에 제가 이게 아니라고 생각해서요. 그리고 이걸 정당화하기 위해 추가적인 문제입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3330,
+     "page": 12,
+     "en": "And we'll do the relationship between education and the gender gap, so that should be okay. Okay.",
+     "ko": "그리고 우리는 관계를 교육과 성별 사이의 관계를 할 것입니다, 그래서 괜찮을 것입니다. 네.",
+     "src": "gemini"
+    },
+    {
+     "t": 3341,
+     "page": 12,
+     "en": "Um, based on this result, we can now evaluate which one is the so which one is expected to have female education to be significant. So the gender gap but we obviously so it's and then the value is negative and statistics basically between education and the gender gap. However, we already did the results and we did the and the question because the statistics is significant.",
+     "ko": "음, 이 결과를 바탕으로 이제 어떤 것이 더 나은지 평가할 수 있습니다. 그래서 어떤 것이 더 나은지 평가할 수 있습니다. 그래서 여성 교육이 유의미할 것입니다. 그래서 성별 격차는 분명히 그래서 그리고 그 값은 음수이고 통계적으로 기본적으로 사이에서 교육과 성별 격차 사이입니다. 하지만 우리는 이미 결과를 냈고 우리는 그리고 질문은 왜냐하면 통계가 유의미하기 때문입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3370,
+     "page": 12,
+     "en": "So we said that the we we say we were about the education. And for H2, we expected the to be associated with gender. gender gap. Um, but we still have to support this hypothesis. Uh the",
+     "ko": "그래서 우리는 우리가 말하길 우리가 그에 대해 교육에 대해 이야기했습니다. 그리고 H2에 대해서는, 우리는 그것이 관련이 있을 것으로 예상했습니다. 성별 격차. 음, 하지만 우리는 여전히 이 가설을 지지해야 합니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3390,
+     "page": 12,
+     "en": "Я думаю, что это как бы осознанность. И это тоже такая вещь, что вот если ты начинаешь что-то делать, э, как бы это ситуация, э, иметь какой-то информацию, то есть как бы вот это как бы ситуация, и профессионал ситуация, это как бы ситуация, это ситуация. Э, по-моему, это как бы ситуация, то есть это как бы ситуация, то есть как бы ситуация, то есть это э, это как бы ситуация, то есть это ситуация.",
+     "ko": "제 생각엔 이게 좀 의식적인 것 같아요. 그리고 이것도 그런 것 같아요. 왜냐하면 만약 당신이 시작하면 뭔가를, 어, 그러니까 이게 상황인데, 어, 다른 어떤 정보를 가지고 있는 것, 그러니까 어 이렇게 이게 그러니까 상황인데, 그리고 전문가가 상황인데, 이게 그러니까 상황인데, 이게 상황이에요. 어, 제 생각엔 이게 그러니까 상황인데, 그러니까 이게 그러니까 상황인데, 그러니까 이게 그러니까 이게 상황이에요. 어, 이게 그러니까 상황인데, 그러니까 이게 상황이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3444,
+     "page": 12,
+     "en": "Э, то есть это как бы ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация. Э, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация, то есть и наконец, осознанность и это как бы ситуация, то есть это ситуация, то есть это ситуация, то есть это ситуация.",
+     "ko": "어, 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황인데, 그러니까 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요. 어, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요. 어, 그리고 마지막으로, 의식적인 것과 이것은 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 이게 상황이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3490,
+     "page": 12,
+     "en": "Э, то есть это и чтобы подчеркнуть, что это ситуация. Э, то есть это ситуация. И образование это это как бы ситуация, то есть это ситуация. Э, по-моему, это ситуация, то есть это ситуация. Э, то есть это ситуация, то есть это ситуация. Э, то есть это и наконец, осознанность и это как бы ситуация, то есть это ситуация.",
+     "ko": "어, 그러니까 이게 그리고 그래서 강조하자면, 이게 그러니까 상황이에요. 어, 그러니까 이게 상황이에요. 그리고 교육은 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황이에요. 어, 제 생각엔 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 상황인데, 그러니까 이게 상황이에요. 어, 그러니까 이게 그리고 마지막으로, 의식적인 것과 이것은 그러니까 상황인데, 그러니까 이게 상황이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3539,
+     "page": 12,
+     "en": "Э, то есть и другие факторы, то есть то есть то есть это ситуация. Э, то есть это как бы ситуация, то есть это ситуация.",
+     "ko": "어, 그러니까 그리고 다른 요인들, 그러니까 그러니까 그러니까 이게 상황이에요. 어, 그러니까 이게 그러니까 상황인데, 그러니까 이게 상황이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3560,
+     "page": 12,
+     "en": "Well, Harry, interesting. Nice presentation. What I appreciate from the presentation is that it's so transparent. So clear what you have done. So you're like, you know, she had summary table, right? So summary statistics, you must have it. And you have the presentation is always better to provide the information about, you know, the characteristic of the sample and the number of observation. Then we can think about what kind of characteristic of the sample you drew in the region.",
+     "ko": "음, 해리, 흥미롭네요. 발표 잘 들었어요. 제가 발표에서 감사하게 생각하는 건 정말 투명하다는 거예요. 아주 명확하게 무엇을 했는지 알 수 있어요. 그러니까, 뭐랄까, 그녀는 요약표가 있었고, 그렇죠? 그래서 요약 통계, 반드시 있어야 해요. 그리고 발표도 항상 더 나은 것 같아요. 제공하는 것은 정보를 제공하는 것이고, 다음은, 뭐랄까, 표본의 특성에 대한 정보와 관측 수입니다. 그러면 생각해 볼 수 있어요. 어떤 종류의 표본의 특성을 그 지역에서 뽑았는지.",
+     "src": "gemini"
+    },
+    {
+     "t": 3591,
+     "page": 12,
+     "en": "So I think that presentation was really nice. And then the question is very clearly defined and then you're",
+     "ko": "그래서 제 생각에는 그 발표가 정말 좋았어요. 그리고 그 다음 질문은 매우 명확하게 정의되어 있고,",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "en": "trying to you know, investigate based on the process of the data. Of course, country interesting. And then actually, can you go back to the main result by comparing model one and model two. We have a very nice thing to discuss. from this table. So she found that once we only include female education, then it reduces the gender gap in the labor force participation, right? Once we include fertility, the relationship disappears. And then actually, uh one thing is that you know, I think model one is better than model two. Because uh female education, like if we include fertility, in the regression, the effect on how education affects gender gap is absorbed. by fertility. Because the fertility is also uh result from the education. So I didn't have chance to talk about this. So I I appreciate that you did it and it's clear so I can tell everybody. So like sometimes fertility is called as like a bad control. Because the it absorb any effect of education on the gender gap. So actually, in your case, model one is better than this because you know, the reason why we don't see any significant level in the model two is a bit because we have fertility. That absorb everything. So we we can learn we can learn that sometimes when you add the control variables, uh I I'm not judging so it's a really good example. So if things, you know, like here we we now know that this clearly fertility explains more of the variation in the gender gap, right? So that is true. That is true. But then the way we interpret whether you know, model two, how much model two tells about the effect of education on the gap, is is less clear. That's what I'm saying. So what we can learn from model two is that gender gap in the labor force participation, right? is more uh fertility has more prediction power than gender female education in predicting the labor force participation, right? That is true in the model two. So like together, probably what we can learn from this research is that, oh, probably when it comes to understanding gender gap, education is and fertility and labor participation are all closely connected. They are jointly decided. So that's something we have that we can learn from here. So, and that's a very true because you are doing the cross-sectional variation in the looking at the cross-country differences. and if you look at the India, the reason why they don't get education is because they have early marriage. And then they have fertility from very young. So they are all very connected. So probably you can you know, if you this can be your motivation of the project that you can say that probably you know, in order to understand the relationship between we need to you know, think about how fertility and you know, education and labor force participation are all jointly determined. And then you can you know, then you can pick some countries uh depending on which margin you want to think about early marriage and you can think more like a countries or if you want to think about, you know, uh the education on the labor market outcome probably better to pick the more other countries. Uh so yeah, so I think this is great because it's very clear and then we can learn, you know, what types of variations in the data drive the result. So it can be a great uh where you relation and then yeah, this is interesting. Right? And then she she carefully discuss the potential reverse causality, so it's also very important. If the gender gap in the labor market, it affected their incentive. So there can be some reverse causality, and then if we don't have other Entonces, ya no, ni siquiera interesante. Ah, I think this is like one of the most discussed topic in development economics. So it can think about the narrow down the stuff, you know, which part do you want to like focus on? Uh it can be uh growth. Okay? Any components or questions from the audience? Yeah, so one practical tip we we learned from this",
+   "ko": "그리고 당신은 뭐랄까, 조사하려고 하고 있어요. 데이터 처리 과정을 바탕으로요. 물론, 나라도 흥미롭죠. 그리고 사실, 메인으로 돌아가서 메인 결과로 갈 수 있나요? 모델을 비교해서 모델 1과 모델 2를 비교해 보세요. 아주 좋은 논의거리가 있어요, 이 표에서. 그래서 그녀는 발견했어요, 우리가 오직 포함하면 여성 교육을 그러면 성별 격차가 노동 시장 참여에서 줄어들죠, 그렇죠? 우리가 출산율을 포함하면, 그 관계는 사라집니다. 그리고 사실, 어 한 가지 은 뭐냐면 있잖아요, 제 생각에 모델 1이 모델 2보다 나은 것 같아요. 왜냐하면 어 여성 교육을 포함하면, 만약 우리가 출산율을 포함하면, 회귀 분석에서 그 영향이 어떻게 교육이 성별 격차에 영향을 미치는지 흡수됩니다. 출산율에 의해. 왜냐하면 출산율도 어 결과이기 때문입니다. 교육의. 그래서 저는 이야기할 기회가 없었지만 그래서 저는 당신이 그렇게 한 것에 감사하고 명확해서 제가 모두에게 말할 수 있어요. 그래서 때로는 출산율이 마치 나쁜 통제라고 불리기도 해요. 왜냐하면 그 그것이 어떤 인과 관계의 효과도 교육이 성별에 미치는 영향을 흡수하기 때문이죠. 그래서 사실, 당신의 경우에 모델 1이 모델 2보다 나은데, 왜냐하면 아시다시피, 우리가 어떤 유의미한 수준을 보지 못하는 것은 모델 2가 약간 그런 이유인데, 우리가 출산율을 가지고 있기 때문이죠. 그게 모든 것을 흡수하니까요. 그래서 우리는 배울 수 있어요, 때로는 통제 변수를 추가하면, 어 저는 판단하는 게 아니라서 정말 좋은 예시예요. 그래서 만약 상황이, 그러니까 여기서는 우리가 이제 이게 분명히 출산율이 영향을 미친다는 것을 알 수 있어요. 변동의 더 많은 부분을 설명하죠, 그렇죠? 그래서 그건 사실이에요. 하지만 우리가 해석하는 방식은 어, 뭐랄까, 모델 2가, 모델 2가 얼마나 교육의 효과에 대해 말하는지는 그 격차에 대해 말하는 것은 덜 명확해요. 그게 제가 말하는 거예요. 그래서 우리가 모델 2에서 배울 수 있는 것은 성별 격차가 노동 시장 참여에서 줄어든다는 것이죠, 그렇죠? 더 많이 어 출산율이 더 많은 예측력을 가지고 있다는 것이죠, 성별 여성 교육보다. 여성 교육은 예측하는 데 있어서 노동 시장 참여를 더 잘하죠, 그렇죠? 그건 모델 2에서 사실이에요. 그래서 함께, 아마도 우리가 배울 수 있는 것은 이 연구에서 아, 아마도 뭐에 관해서라면 성별을 이해하는 데 있어서, 교육은 그리고 출산율은 그리고 노동 참여는 모두 밀접하게 연결되어 있습니다. 그것들은 공동으로 결정됩니다. 그래서 그건 우리가 배울 수 있는 점입니다. 그래서, 그리고 그건 매우 사실이에요, 왜냐하면 당신이 횡단면 분석을 하고 있기 때문에, 다른 것을 볼 때 국가 간의 차이를 보는 것이죠. 그리고 만약 당신이 인도를 본다면, 왜 그런지 그들이 교육을 받지 않는 이유는 그들이 조혼을 하기 때문입니다. 그리고 그들은 출산율이 매우 어릴 때부터 높습니다. 그래서 그들은 모두 매우 연결되어 있습니다. 그래서 아마도 당신이, 아시다시피, 이것이 당신의 동기가 될 수 있습니다. 당신이 하고 있는 프로젝트에 대해 말할 수 있습니다. 아마도 이해하기 위해서 관계를 우리는 필요합니다. 아시다시피, 어떻게 출산율이 그리고 아시다시피, 교육이 그리고 노동 시장 참여가 모두 공동으로 결정된다는 것입니다. 그리고 그런 다음 당신은 아시다시피, 그런 다음 당신은 몇몇 국가를 선택해서 어 상황에 따라 어떤 마진을 생각하고 싶은지에 따라 조혼에 대해 생각할 수 있고, 더 국가적인 관점에서 생각하거나, 아니면, 아시다시피, 어 교육이 노동 시장 결과에 미치는 영향에 대해 더 나은 것을 선택하는 것이 좋을 것입니다. 어, 그래서 네, 그래서 제 생각에 이건 훌륭해요, 왜냐하면 매우 명확하고 그리고 우리는 배울 수 있으니까요, 아시다시피, 어떤 종류의 데이터의 변동이 무엇을 이끄는지 알 수 있습니다. 그래서 이건 훌륭한 것이 될 수 있습니다. 어 우리가 관계를 그리고 나서 네, 이건 흥미롭네요. 그렇죠? 그리고 그녀는 신중하게 잠재적인 역인과 관계에 대해 논의하므로, 그것도 매우 중요합니다. 만약 노동 시장의 성별 격차가, 그들의 유인에 영향을 미쳤다면. 그래서 역인과 관계가 있을 수 있고, 그리고 만약 우리가 다른 데이터가 없다면 그래서 이제는, 별로 흥미롭지도 않아요. 아, 제 생각에 이건 가장 많이 논의되는 주제 중 하나인 것 같아요. 개발 경제학에서. 그래서 생각해 볼 수 있는 게 범위를 좁혀서 어떤 게 더 관심이 있는지 집중하고 싶은지 말이죠. 어, 그건 어, 뭐 성장일 수도 있고. 알겠죠? 어떤 구성 요소나 질문이 있으신가요? 청중분들? 네, 그래서 한 가지 실용적인 팁은 우리가 여기서 배운 건",
+   "pdf": "",
+   "pdfPage": 13,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 3600,
+     "page": 13,
+     "en": "trying to you know, investigate based on the process of the data. Of course, country interesting. And then actually, can you go back to the main result by comparing model one and model two. We have a very nice thing to discuss. from this table. So she found that once we only include female education, then it reduces the gender gap in the labor force participation, right?",
+     "ko": "그리고 당신은 뭐랄까, 조사하려고 하고 있어요. 데이터 처리 과정을 바탕으로요. 물론, 나라도 흥미롭죠. 그리고 사실, 메인으로 돌아가서 메인 결과로 갈 수 있나요? 모델을 비교해서 모델 1과 모델 2를 비교해 보세요. 아주 좋은 논의거리가 있어요, 이 표에서. 그래서 그녀는 발견했어요, 우리가 오직 포함하면 여성 교육을 그러면 성별 격차가 노동 시장 참여에서 줄어들죠, 그렇죠?",
+     "src": "gemini"
+    },
+    {
+     "t": 3626,
+     "page": 13,
+     "en": "Once we include fertility, the relationship disappears. And then actually, uh one thing is that you know, I think model one is better than model two. Because uh female education, like if we include fertility, in the regression, the effect on how education affects gender gap is absorbed.",
+     "ko": "우리가 출산율을 포함하면, 그 관계는 사라집니다. 그리고 사실, 어 한 가지 은 뭐냐면 있잖아요, 제 생각에 모델 1이 모델 2보다 나은 것 같아요. 왜냐하면 어 여성 교육을 포함하면, 만약 우리가 출산율을 포함하면, 회귀 분석에서 그 영향이 어떻게 교육이 성별 격차에 영향을 미치는지 흡수됩니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3652,
+     "page": 13,
+     "en": "by fertility. Because the fertility is also uh result from the education. So I didn't have chance to talk about this. So I I appreciate that you did it and it's clear so I can tell everybody. So like sometimes fertility is called as like a bad control. Because the it absorb any effect of education on the gender gap.",
+     "ko": "출산율에 의해. 왜냐하면 출산율도 어 결과이기 때문입니다. 교육의. 그래서 저는 이야기할 기회가 없었지만 그래서 저는 당신이 그렇게 한 것에 감사하고 명확해서 제가 모두에게 말할 수 있어요. 그래서 때로는 출산율이 마치 나쁜 통제라고 불리기도 해요. 왜냐하면 그 그것이 어떤 인과 관계의 효과도 교육이 성별에 미치는 영향을 흡수하기",
+     "src": "gemini"
+    },
+    {
+     "t": 3679,
+     "page": 13,
+     "en": "So actually, in your case, model one is better than this because you know, the reason why we don't see any significant level in the model two is a bit because we have fertility. That absorb everything. So we we can learn we can learn that sometimes when you add the control variables, uh I I'm not judging so it's a really good example.",
+     "ko": "때문이죠. 그래서 사실, 당신의 경우에 모델 1이 모델 2보다 나은데, 왜냐하면 아시다시피, 우리가 어떤 유의미한 수준을 보지 못하는 것은 모델 2가 약간 그런 이유인데, 우리가 출산율을 가지고 있기 때문이죠. 그게 모든 것을 흡수하니까요. 그래서 우리는 배울 수 있어요, 때로는 통제 변수를 추가하면, 어 저는 판단하는 게 아니라서 정말 좋은 예시예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3702,
+     "page": 13,
+     "en": "So if things, you know, like here we we now know that this clearly fertility explains more of the variation in the gender gap, right? So that is true. That is true. But then the way we interpret whether you know, model two, how much model two tells about the effect of education on the gap, is is less clear.",
+     "ko": "그래서 만약 상황이, 그러니까 여기서는 우리가 이제 이게 분명히 출산율이 영향을 미친다는 것을 알 수 있어요. 변동의 더 많은 부분을 설명하죠, 그렇죠? 그래서 그건 사실이에요. 하지만 우리가 해석하는 방식은 어, 뭐랄까, 모델 2가, 모델 2가 얼마나 교육의 효과에 대해 말하는지는 그 격차에 대해 말하는 것은 덜 명확해요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3726,
+     "page": 13,
+     "en": "That's what I'm saying. So what we can learn from model two is that gender gap in the labor force participation, right? is more uh fertility has more prediction power than gender female education in predicting the labor force participation, right? That is true in the model two.",
+     "ko": "그게 제가 말하는 거예요. 그래서 우리가 모델 2에서 배울 수 있는 것은 성별 격차가 노동 시장 참여에서 줄어든다는 것이죠, 그렇죠? 더 많이 어 출산율이 더 많은 예측력을 가지고 있다는 것이죠, 성별 여성 교육보다. 여성 교육은 예측하는 데 있어서 노동 시장 참여를 더 잘하죠, 그렇죠? 그건 모델 2에서 사실이에요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3747,
+     "page": 13,
+     "en": "So like together, probably what we can learn from this research is that, oh, probably when it comes to understanding gender gap, education is and fertility and labor participation are all closely connected. They are jointly decided. So that's something we have that we can learn from here.",
+     "ko": "그래서 함께, 아마도 우리가 배울 수 있는 것은 이 연구에서 아, 아마도 뭐에 관해서라면 성별을 이해하는 데 있어서, 교육은 그리고 출산율은 그리고 노동 참여는 모두 밀접하게 연결되어 있습니다. 그것들은 공동으로 결정됩니다. 그래서 그건 우리가 배울 수 있는 점입니다.",
+     "src": "gemini"
+    },
+    {
+     "t": 3771,
+     "page": 13,
+     "en": "So, and that's a very true because you are doing the cross-sectional variation in the looking at the cross-country differences. and if you look at the India, the reason why they don't get education is because they have early marriage. And then they have fertility from very young.",
+     "ko": "그래서, 그리고 그건 매우 사실이에요, 왜냐하면 당신이 횡단면 분석을 하고 있기 때문에, 다른 것을 볼 때 국가 간의 차이를 보는 것이죠. 그리고 만약 당신이 인도를 본다면, 왜 그런지 그들이 교육을 받지 않는 이유는 그들이 조혼을 하기 때문입니다. 그리고 그들은 출산율이 매우 어릴 때부터",
+     "src": "gemini"
+    },
+    {
+     "t": 3789,
+     "page": 13,
+     "en": "So they are all very connected. So probably you can you know, if you this can be your motivation of the project that you can say that probably you know, in order to understand the relationship between we need to you know, think about how fertility and you know, education and labor force participation are all jointly determined. And then you can you know, then you can pick some countries uh depending on which margin you want to think about early marriage and you can think more like a countries or if you want to think",
+     "ko": "높습니다. 그래서 그들은 모두 매우 연결되어 있습니다. 그래서 아마도 당신이, 아시다시피, 이것이 당신의 동기가 될 수 있습니다. 당신이 하고 있는 프로젝트에 대해 말할 수 있습니다. 아마도 이해하기 위해서 관계를 우리는 필요합니다. 아시다시피, 어떻게 출산율이 그리고 아시다시피, 교육이 그리고 노동 시장 참여가 모두 공동으로 결정된다는 것입니다. 그리고 그런 다음 당신은 아시다시피, 그런 다음 당신은 몇몇 국가를 선택해서 어 상황에 따라 어떤 마진을 생각하고 싶은지에 따라 조혼에 대해 생각할 수 있고, 더 국가적인 관점에서 생각하거나,",
+     "src": "gemini"
+    },
+    {
+     "t": 3824,
+     "page": 13,
+     "en": "about, you know, uh the education on the labor market outcome probably better to pick the more other countries. Uh so yeah, so I think this is great because it's very clear and then we can learn, you know, what types of variations in the data drive the result. So it can be a great uh where you relation and then yeah, this is interesting.",
+     "ko": "아니면, 아시다시피, 어 교육이 노동 시장 결과에 미치는 영향에 대해 더 나은 것을 선택하는 것이 좋을 것입니다. 어, 그래서 네, 그래서 제 생각에 이건 훌륭해요, 왜냐하면 매우 명확하고 그리고 우리는 배울 수 있으니까요, 아시다시피, 어떤 종류의 데이터의 변동이 무엇을 이끄는지 알 수 있습니다. 그래서 이건 훌륭한 것이 될 수 있습니다. 어 우리가 관계를 그리고 나서 네, 이건 흥미롭네요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3851,
+     "page": 13,
+     "en": "Right? And then she she carefully discuss the potential reverse causality, so it's also very important. If the gender gap in the labor market, it affected their incentive. So there can be some reverse causality, and then if we don't have other",
+     "ko": "그렇죠? 그리고 그녀는 신중하게 잠재적인 역인과 관계에 대해 논의하므로, 그것도 매우 중요합니다. 만약 노동 시장의 성별 격차가, 그들의 유인에 영향을 미쳤다면. 그래서 역인과 관계가 있을 수 있고, 그리고 만약 우리가 다른 데이터가 없다면",
+     "src": "gemini"
+    },
+    {
+     "t": 3870,
+     "page": 13,
+     "en": "Entonces, ya no, ni siquiera interesante. Ah, I think this is like one of the most discussed topic in development economics. So it can think about the narrow down the stuff, you know, which part do you want to like focus on? Uh it can be uh growth. Okay? Any components or questions from the audience?",
+     "ko": "그래서 이제는, 별로 흥미롭지도 않아요. 아, 제 생각에 이건 가장 많이 논의되는 주제 중 하나인 것 같아요. 개발 경제학에서. 그래서 생각해 볼 수 있는 게 범위를 좁혀서 어떤 게 더 관심이 있는지 집중하고 싶은지 말이죠. 어, 그건 어, 뭐 성장일 수도 있고. 알겠죠? 어떤 구성 요소나 질문이 있으신가요? 청중분들?",
+     "src": "gemini"
+    },
+    {
+     "t": 3896,
+     "page": 13,
+     "en": "Yeah, so one practical tip we we learned from this",
+     "ko": "네, 그래서 한 가지 실용적인 팁은 우리가 여기서 배운 건",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "en": "comparison is that when you include control variables, you can think about how much that control variable can absorb the further effect of on why. And then discuss that. Is it totally fine to include that and the report, we can discuss this additional point. So to depend why, you know, we don't have any conclusion. Right? Um, Yeah, but I I think that it's a very so nice in a way that she included both fertility and participation and at the same time, to discuss the gender wage gap. Uh gender, you know, labor supply gap, uh because fertility is such an important factor that explains the gender gap. And that that is a reason why you know, interesting, um, even though fertility decreased, the labor, and then so society observed that fertility decreased over time and now labor participation rate of women increased. Is that good or bad? I think if you only look at the fertility rate, it's a depressing issue. But actually we see that increase labor participation rate by females, so some people argue that you know, even though we have a low fertility, we can you know, uh use more female labor. to to fill the gap. So like interesting. So much. All right? I guess everybody had their own thought. And then they practice or kind of question to ask. Okay, so without further ado, we can we can stop here. Thank you very much, check in. Uh and raise your hands if you are important to grade. Right? If you are willing to you know, uh interview, I appreciate it because I personally are very interested in your career. project, right? But there's something interesting you know, agenda going on, you know, you know, I have a further discussion with you, right? Okay. So okay. So uh and I will check",
+   "ko": "이 비교에서 우리가 통제 변수를 포함할 때, 그게 어떻게 얼마나 그 통제 변수가 흡수할 수 있는지 생각해 볼 수 있어요. 왜 그런지에 대해서요. 그리고 그것에 대해 논의하는 거죠. 그게 완전히 괜찮은 건지, 그리고 보고서에서 우리가 논의할 수 있는 이 추가적인 점에 대해서요. 그래서 왜 그런지, 아시다시피 결론은 없어요. 그렇죠? 음, 네, 하지만 제 생각엔 그게 아주 그래서 좋은 것 같아요. 어떤 면에서 그녀가 두 가지를 모두 포함하고 출산율과 참여도를 동시에 다루면서, 성별 격차에 대해 논의했거든요. 어, 성별, 아시다시피 노동 공급 격차, 어, 왜냐하면 출산율은 설명하는 데 아주 중요한 요인이니까요. 그리고 그게 이유예요. 아시다시피, 흥미롭게도, 음, 비록 출산율이 감소했더라도, 노동은, 그리고 그래서 사회가 출산율이 감소한 것을 관찰했고, 이제 노동 참여율이 여성의 경우 증가했다는 것이죠. 그게 좋은 건가요 나쁜 건가요? 제 생각엔 출산율만 보면 우울한 문제예요. 하지만 실제로 우리는 노동 참여율이 증가하는 것을 볼 수 있고, 그래서 어떤 사람들은 비록 출산율이 낮더라도 우리는 뭐랄까, 더 많은 여성 노동력을 활용할 수 있다고 주장해요. 그래서 그 격차를 메우는 거죠. 그래서 흥미로워요. 정말요. 알겠죠? 저는 제 생각엔 모두가 각자의 생각을 가지고 있었던 것 같아요. 그리고 그들은 연습하거나 질문을 하거나 했어요. 알겠죠, 그래서 더 이상 지체하지 않고, 우리는 여기서 마칠게요. 정말 감사합니다, 체크인. 그리고 손을 들어주세요. 만약 성적이 중요하다면. 그렇죠? 만약 여러분이 기꺼이 어, 아시다시피, 어, 인터뷰를 하신다면, 감사하겠습니다. 왜냐하면 저는 개인적으로 여러분의 경력에 매우 관심이 많거든요, 그렇죠? 하지만 흥미로운 점이 있어요, 아시다시피, 진행 중인 안건이 있어요, 아시다시피, 어, 저는 더 논의할 게 있어요, 여러분과, 그렇죠? 알겠습니다. 그래서 알겠습니다. 그래서 어, 그리고",
+   "pdf": "",
+   "pdfPage": 14,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 3901,
+     "page": 14,
+     "en": "comparison is that when you include control variables, you can think about how much that control variable can absorb the further effect of on why. And then discuss that. Is it totally fine to include that and the report, we can discuss this additional point. So to depend why, you know, we don't have any conclusion.",
+     "ko": "이 비교에서 우리가 통제 변수를 포함할 때, 그게 어떻게 얼마나 그 통제 변수가 흡수할 수 있는지 생각해 볼 수 있어요. 왜 그런지에 대해서요. 그리고 그것에 대해 논의하는 거죠. 그게 완전히 괜찮은 건지, 그리고 보고서에서 우리가 논의할 수 있는 이 추가적인 점에 대해서요. 그래서 왜 그런지, 아시다시피 결론은 없어요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3926,
+     "page": 14,
+     "en": "Right? Um,",
+     "ko": "그렇죠? 음,",
+     "src": "gemini"
+    },
+    {
+     "t": 3931,
+     "page": 14,
+     "en": "Yeah, but I I think that it's a very so nice in a way that she included both fertility and participation and at the same time, to discuss the gender wage gap. Uh gender, you know, labor supply gap, uh because fertility is such an important factor that explains the gender gap.",
+     "ko": "네, 하지만 제 생각엔 그게 아주 그래서 좋은 것 같아요. 어떤 면에서 그녀가 두 가지를 모두 포함하고 출산율과 참여도를 동시에 다루면서, 성별 격차에 대해 논의했거든요. 어, 성별, 아시다시피 노동 공급 격차, 어, 왜냐하면 출산율은 설명하는 데 아주 중요한 요인이니까요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3950,
+     "page": 14,
+     "en": "And that that is a reason why you know, interesting, um, even though fertility decreased, the labor, and then so society observed that fertility decreased over time and now labor participation rate of women increased. Is that good or bad? I think if you only look at the fertility rate, it's a depressing issue.",
+     "ko": "그리고 그게 이유예요. 아시다시피, 흥미롭게도, 음, 비록 출산율이 감소했더라도, 노동은, 그리고 그래서 사회가 출산율이 감소한 것을 관찰했고, 이제 노동 참여율이 여성의 경우 증가했다는 것이죠. 그게 좋은 건가요 나쁜 건가요? 제 생각엔 출산율만 보면 우울한 문제예요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3972,
+     "page": 14,
+     "en": "But actually we see that increase labor participation rate by females, so some people argue that you know, even though we have a low fertility, we can you know, uh use more female labor. to to fill the gap. So like interesting. So much. All right? I guess everybody had their own thought.",
+     "ko": "하지만 실제로 우리는 노동 참여율이 증가하는 것을 볼 수 있고, 그래서 어떤 사람들은 비록 출산율이 낮더라도 우리는 뭐랄까, 더 많은 여성 노동력을 활용할 수 있다고 주장해요. 그래서 그 격차를 메우는 거죠. 그래서 흥미로워요. 정말요. 알겠죠? 저는 제 생각엔 모두가 각자의 생각을 가지고 있었던 것 같아요.",
+     "src": "gemini"
+    },
+    {
+     "t": 3996,
+     "page": 14,
+     "en": "And then they practice or kind of question to ask. Okay, so without further ado, we can we can stop here. Thank you very much, check in. Uh and raise your hands if you are important to grade. Right? If you are willing to you know, uh interview, I appreciate it because I personally are very interested in your career.",
+     "ko": "그리고 그들은 연습하거나 질문을 하거나 했어요. 알겠죠, 그래서 더 이상 지체하지 않고, 우리는 여기서 마칠게요. 정말 감사합니다, 체크인. 그리고 손을 들어주세요. 만약 성적이 중요하다면. 그렇죠? 만약 여러분이 기꺼이 어, 아시다시피, 어, 인터뷰를 하신다면, 감사하겠습니다. 왜냐하면 저는 개인적으로 여러분의 경력에 매우 관심이",
+     "src": "gemini"
+    },
+    {
+     "t": 4023,
+     "page": 14,
+     "en": "project, right? But there's something interesting you know, agenda going on, you know, you know, I have a further discussion with you, right? Okay. So okay. So uh and I will check",
+     "ko": "많거든요, 그렇죠? 하지만 흥미로운 점이 있어요, 아시다시피, 진행 중인 안건이 있어요, 아시다시피, 어, 저는 더 논의할 게 있어요, 여러분과, 그렇죠? 알겠습니다. 그래서 알겠습니다. 그래서 어, 그리고",
+     "src": "gemini"
+    }
+   ]
+  },
+  {
+   "page": 107,
+   "en": "Nhưng mà thực sự là thế Đúng không? Chứ",
+   "ko": "하지만 정말로 그래요 그렇죠? 아니면",
+   "pdf": "",
+   "pdfPage": 107,
+   "slideText": "",
+   "segs": [
+    {
+     "t": 88538,
+     "page": 107,
+     "en": "Nhưng mà thực sự là thế",
+     "ko": "하지만 정말로 그래요",
+     "src": "gemini"
+    },
+    {
+     "t": 88596,
+     "page": 107,
+     "en": "Đúng không? Chứ",
+     "ko": "그렇죠? 아니면",
+     "src": "gemini"
+    }
+   ]
+  }
+ ],
+ "savedAt": "2026-12-06T12:51:58.654Z"
+}
