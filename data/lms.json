@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:12:39.702Z",
+  "generatedAt": "2026-12-14T05:47:56.508Z",
   "source": "canvas",
   "user": "김주함(2025####72)",
   "courseFiles": {
@@ -2327,7 +2327,7 @@
       "course": "계량경제학",
       "title": "Presentation",
       "due": null,
-      "submitted": false,
+      "submitted": true,
       "url": "https://khcanvas.khu.ac.kr/courses/95551/assignments/1509355",
       "body": "",
       "files": []
