@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:53:26.217Z",
+  "generatedAt": "2026-12-17T13:53:37.396Z",
   "source": "canvas",
   "user": "김주함(2025####72)",
   "courseFiles": {
@@ -2036,7 +2036,7 @@
       "course": "계량경제학",
       "title": "Assignment2 (due 12/17)",
       "due": "2026-12-17T14:59:59Z",
-      "submitted": false,
+      "submitted": true,
       "url": "https://khcanvas.khu.ac.kr/courses/95551/assignments/1514333",
       "body": "Assignment2_followup_question_2026.pdf",
       "files": [
@@ -2362,6 +2362,16 @@
     }
   ],
   "notices": [
+    {
+      "id": "n504141",
+      "course": "거시경제학",
+      "title": "Letter Grades are ready in INFO21.",
+      "date": "2026-12-17T07:00:24Z",
+      "summary": "Dear Students, You can find your letter grade in INFO21. Have a nice winter break! Cheers, Sun",
+      "body": "Dear Students, You can find your letter grade in INFO21. Have a nice winter break! Cheers, Sun",
+      "url": "https://khcanvas.khu.ac.kr/courses/95555/discussion_topics/504141",
+      "files": []
+    },
     {
       "id": "n501886",
       "course": "거시경제학",
