@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:46:59.022Z",
+  "generatedAt": "2026-12-20T08:51:45.230Z",
   "source": "canvas",
   "user": "김주함(2025####72)",
   "courseFiles": {
@@ -2049,6 +2049,16 @@
           "text": "Individual Homework Introductory Econometrics Individual Homework A Follow-up Question from Your Team Project Introductory Econometrics This homework is done individually. Start from your team project and ask one new, more specific question that you would like to study further yourself. (a) State your follow-up question in one sentence. (b) In three to five sentences, explain the motivation: which result or puzzle in your team project led you to this question, and why the answer would be interesting or useful. (c) Which specific data set(s) would you use to answer the question? Name the data set, the unit of observation, the years covered, and the variables you would use. Be specific. (d) What would be the value added compared with previous studies on this topic? Name at least one previous study and explain what your question, data or design adds. Be specific. How specific is specific enough? Compare:  Too broad: “How does AI affect jobs?”  Specific: “After generative AI tools became widely available in 2023, did job postings for entry- level software developers in Korea fall more than postings for experienced developers?” The second question comes from a concrete starting point (AI tools can do many routine coding tasks), names who is compared, and suggests what you would look at. 1"
         }
       ]
+    },
+    {
+      "id": "a1516164",
+      "course": "계량경제학",
+      "title": "final",
+      "due": null,
+      "submitted": true,
+      "url": "https://khcanvas.khu.ac.kr/courses/95551/assignments/1516164",
+      "body": "",
+      "files": []
     },
     {
       "id": "a1505943",
